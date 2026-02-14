@@ -21,7 +21,7 @@ require_once $autoloadPath;
 // Database configuration
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'payslip');
-define('DB_USER', 'peterbif');
+define('DB_USER', 'root');
 define('DB_PASS', 'Pe12te34@r');
 
 // ==================================================================
