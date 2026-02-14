@@ -1,0 +1,512 @@
+[2026-02-07 07:33:53] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:53] User authenticated: 2 - superadmin
+[2026-02-07 07:33:53] Chunk upload request
+[2026-02-07 07:33:53] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 07:33:53] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:53] User authenticated: 2 - superadmin
+[2026-02-07 07:33:53] Chunk upload request
+[2026-02-07 07:33:53] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 07:33:53] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:53] User authenticated: 2 - superadmin
+[2026-02-07 07:33:53] Chunk upload request
+[2026-02-07 07:33:53] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 07:33:53] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:53] User authenticated: 2 - superadmin
+[2026-02-07 07:33:53] Chunk upload request
+[2026-02-07 07:33:53] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 07:33:53] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:53] User authenticated: 2 - superadmin
+[2026-02-07 07:33:53] Chunk upload request
+[2026-02-07 07:33:53] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 07:33:54] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:54] User authenticated: 2 - superadmin
+[2026-02-07 07:33:54] Chunk upload request
+[2026-02-07 07:33:54] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 07:33:55] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:55] User authenticated: 2 - superadmin
+[2026-02-07 07:33:55] Chunk upload request
+[2026-02-07 07:33:55] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 07:33:56] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:56] User authenticated: 2 - superadmin
+[2026-02-07 07:33:56] Chunk upload request
+[2026-02-07 07:33:56] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 07:33:57] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:57] User authenticated: 2 - superadmin
+[2026-02-07 07:33:57] Chunk upload request
+[2026-02-07 07:33:57] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 07:33:58] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:58] User authenticated: 2 - superadmin
+[2026-02-07 07:33:58] Chunk upload request
+[2026-02-07 07:33:58] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 07:33:59] Session status: 2, Session ID: hfc58pbh9jbns5qv9obd3ve16i
+[2026-02-07 07:33:59] User authenticated: 2 - superadmin
+[2026-02-07 07:33:59] Chunk upload request
+[2026-02-07 07:33:59] Missing parameter: chunkIndex
+[2026-02-07 07:39:19] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:39:19] User authenticated: 2 - superadmin
+[2026-02-07 07:39:19] Chunk upload request
+[2026-02-07 07:39:19] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 07:39:19] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:39:19] User authenticated: 2 - superadmin
+[2026-02-07 07:39:19] Chunk upload request
+[2026-02-07 07:39:19] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 07:39:20] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:39:20] User authenticated: 2 - superadmin
+[2026-02-07 07:39:20] Chunk upload request
+[2026-02-07 07:39:20] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 07:39:20] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:39:20] User authenticated: 2 - superadmin
+[2026-02-07 07:39:20] Chunk upload request
+[2026-02-07 07:39:20] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 07:39:21] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:39:21] User authenticated: 2 - superadmin
+[2026-02-07 07:39:21] Chunk upload request
+[2026-02-07 07:39:21] Missing parameter: chunkIndex
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 07:41:39] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:39] User authenticated: 2 - superadmin
+[2026-02-07 07:41:39] Chunk upload request
+[2026-02-07 07:41:39] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 10 saved: chunk_00010.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 11 saved: chunk_00011.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 12 saved: chunk_00012.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 13 saved: chunk_00013.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 14 saved: chunk_00014.tmp
+[2026-02-07 07:41:40] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:40] User authenticated: 2 - superadmin
+[2026-02-07 07:41:40] Chunk upload request
+[2026-02-07 07:41:40] Chunk 15 saved: chunk_00015.tmp
+[2026-02-07 07:41:41] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:41] User authenticated: 2 - superadmin
+[2026-02-07 07:41:41] Chunk upload request
+[2026-02-07 07:41:41] Chunk 16 saved: chunk_00016.tmp
+[2026-02-07 07:41:41] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:41] User authenticated: 2 - superadmin
+[2026-02-07 07:41:41] Chunk upload request
+[2026-02-07 07:41:41] Chunk 17 saved: chunk_00017.tmp
+[2026-02-07 07:41:41] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:41] User authenticated: 2 - superadmin
+[2026-02-07 07:41:41] Chunk upload request
+[2026-02-07 07:41:41] Chunk 18 saved: chunk_00018.tmp
+[2026-02-07 07:41:41] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:41] User authenticated: 2 - superadmin
+[2026-02-07 07:41:41] Chunk upload request
+[2026-02-07 07:41:41] Chunk 19 saved: chunk_00019.tmp
+[2026-02-07 07:41:41] Session status: 2, Session ID: 1a10mv5hle926ug4ej08q3v9gc
+[2026-02-07 07:41:41] User authenticated: 2 - superadmin
+[2026-02-07 07:41:41] Chunk upload request
+[2026-02-07 07:41:41] Missing parameter: chunkIndex
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 10 saved: chunk_00010.tmp
+[2026-02-07 08:09:30] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:30] User authenticated: 2 - superadmin
+[2026-02-07 08:09:30] Chunk upload request
+[2026-02-07 08:09:30] Chunk 11 saved: chunk_00011.tmp
+[2026-02-07 08:09:31] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:31] User authenticated: 2 - superadmin
+[2026-02-07 08:09:31] Chunk upload request
+[2026-02-07 08:09:31] Chunk 12 saved: chunk_00012.tmp
+[2026-02-07 08:09:31] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:09:31] User authenticated: 2 - superadmin
+[2026-02-07 08:09:31] Chunk upload request
+[2026-02-07 08:09:31] Missing parameter: chunkIndex
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 10 saved: chunk_00010.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 11 saved: chunk_00011.tmp
+[2026-02-07 08:15:24] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:24] User authenticated: 2 - superadmin
+[2026-02-07 08:15:24] Chunk upload request
+[2026-02-07 08:15:24] Chunk 12 saved: chunk_00012.tmp
+[2026-02-07 08:15:25] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:15:25] User authenticated: 2 - superadmin
+[2026-02-07 08:15:25] Chunk upload request
+[2026-02-07 08:15:25] Missing parameter: chunkIndex
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 10 saved: chunk_00010.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 11 saved: chunk_00011.tmp
+[2026-02-07 08:17:33] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:33] User authenticated: 2 - superadmin
+[2026-02-07 08:17:33] Chunk upload request
+[2026-02-07 08:17:33] Chunk 12 saved: chunk_00012.tmp
+[2026-02-07 08:17:34] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:34] User authenticated: 2 - superadmin
+[2026-02-07 08:17:34] Chunk upload request
+[2026-02-07 08:17:34] Chunk 13 saved: chunk_00013.tmp
+[2026-02-07 08:17:34] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:34] User authenticated: 2 - superadmin
+[2026-02-07 08:17:34] Chunk upload request
+[2026-02-07 08:17:34] Chunk 14 saved: chunk_00014.tmp
+[2026-02-07 08:17:34] Session status: 2, Session ID: 2h0riber12rsuva4urfb8m5fc5
+[2026-02-07 08:17:34] User authenticated: 2 - superadmin
+[2026-02-07 08:17:34] Chunk upload request
+[2026-02-07 08:17:34] Missing parameter: chunkIndex
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 08:18:46] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:46] User authenticated: 2 - superadmin
+[2026-02-07 08:18:46] Chunk upload request
+[2026-02-07 08:18:46] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 08:18:47] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:47] User authenticated: 2 - superadmin
+[2026-02-07 08:18:47] Chunk upload request
+[2026-02-07 08:18:47] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 08:18:47] Session status: 2, Session ID: lpvtn3c1a1opbs3129igeu4739
+[2026-02-07 08:18:47] User authenticated: 2 - superadmin
+[2026-02-07 08:18:47] Chunk upload request
+[2026-02-07 08:18:47] Missing parameter: chunkIndex
+[2026-02-07 08:30:06] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:06] User authenticated: 2 - superadmin
+[2026-02-07 08:30:06] Chunk upload request
+[2026-02-07 08:30:06] Chunk 0 saved: chunk_00000.tmp
+[2026-02-07 08:30:06] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:06] User authenticated: 2 - superadmin
+[2026-02-07 08:30:06] Chunk upload request
+[2026-02-07 08:30:06] Chunk 1 saved: chunk_00001.tmp
+[2026-02-07 08:30:06] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:06] User authenticated: 2 - superadmin
+[2026-02-07 08:30:06] Chunk upload request
+[2026-02-07 08:30:06] Chunk 2 saved: chunk_00002.tmp
+[2026-02-07 08:30:06] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:06] User authenticated: 2 - superadmin
+[2026-02-07 08:30:06] Chunk upload request
+[2026-02-07 08:30:06] Chunk 3 saved: chunk_00003.tmp
+[2026-02-07 08:30:06] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:06] User authenticated: 2 - superadmin
+[2026-02-07 08:30:06] Chunk upload request
+[2026-02-07 08:30:06] Chunk 4 saved: chunk_00004.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 5 saved: chunk_00005.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 6 saved: chunk_00006.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 7 saved: chunk_00007.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 8 saved: chunk_00008.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 9 saved: chunk_00009.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 10 saved: chunk_00010.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 11 saved: chunk_00011.tmp
+[2026-02-07 08:30:07] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:07] User authenticated: 2 - superadmin
+[2026-02-07 08:30:07] Chunk upload request
+[2026-02-07 08:30:07] Chunk 12 saved: chunk_00012.tmp
+[2026-02-07 08:30:08] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:08] User authenticated: 2 - superadmin
+[2026-02-07 08:30:08] Chunk upload request
+[2026-02-07 08:30:08] Chunk 13 saved: chunk_00013.tmp
+[2026-02-07 08:30:13] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:13] User authenticated: 2 - superadmin
+[2026-02-07 08:30:13] Chunk upload request
+[2026-02-07 08:30:13] Chunk 14 saved: chunk_00014.tmp
+[2026-02-07 08:30:13] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:13] User authenticated: 2 - superadmin
+[2026-02-07 08:30:13] Chunk upload request
+[2026-02-07 08:30:13] Chunk 15 saved: chunk_00015.tmp
+[2026-02-07 08:30:15] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:15] User authenticated: 2 - superadmin
+[2026-02-07 08:30:15] Chunk upload request
+[2026-02-07 08:30:15] Chunk 16 saved: chunk_00016.tmp
+[2026-02-07 08:30:25] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:25] User authenticated: 2 - superadmin
+[2026-02-07 08:30:25] Chunk upload request
+[2026-02-07 08:30:25] Chunk 17 saved: chunk_00017.tmp
+[2026-02-07 08:30:26] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:26] User authenticated: 2 - superadmin
+[2026-02-07 08:30:26] Chunk upload request
+[2026-02-07 08:30:26] Chunk 18 saved: chunk_00018.tmp
+[2026-02-07 08:30:26] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:26] User authenticated: 2 - superadmin
+[2026-02-07 08:30:26] Chunk upload request
+[2026-02-07 08:30:26] Chunk 19 saved: chunk_00019.tmp
+[2026-02-07 08:30:26] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:26] User authenticated: 2 - superadmin
+[2026-02-07 08:30:26] Chunk upload request
+[2026-02-07 08:30:26] Chunk 20 saved: chunk_00020.tmp
+[2026-02-07 08:30:27] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:27] User authenticated: 2 - superadmin
+[2026-02-07 08:30:27] Chunk upload request
+[2026-02-07 08:30:27] Chunk 21 saved: chunk_00021.tmp
+[2026-02-07 08:30:28] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:28] User authenticated: 2 - superadmin
+[2026-02-07 08:30:28] Chunk upload request
+[2026-02-07 08:30:28] Chunk 22 saved: chunk_00022.tmp
+[2026-02-07 08:30:28] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:28] User authenticated: 2 - superadmin
+[2026-02-07 08:30:28] Chunk upload request
+[2026-02-07 08:30:28] Chunk 23 saved: chunk_00023.tmp
+[2026-02-07 08:30:29] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:29] User authenticated: 2 - superadmin
+[2026-02-07 08:30:29] Chunk upload request
+[2026-02-07 08:30:29] Chunk 24 saved: chunk_00024.tmp
+[2026-02-07 08:30:29] Session status: 2, Session ID: v6i0ef5956h6uf954g6v4nrflo
+[2026-02-07 08:30:29] User authenticated: 2 - superadmin
+[2026-02-07 08:30:29] Finalization request started
+[2026-02-07 08:30:29] Processing upload ID: upload_1770449406692_c63z4wfir7r, Total chunks: 25
+[2026-02-07 08:30:29] Found 25 chunk files
+[2026-02-07 08:30:29] Direct database connection established
+[2026-02-07 08:30:29] Next document number: 356, Padded: 356
+[2026-02-07 08:30:29] Generated doc name: 356FEBRUARY2026
+[2026-02-07 08:30:29] Assembling file to: /opt/lampp/htdocs/payslip/admin/uploads/payslips/356FEBRUARY2026.pdf
+[2026-02-07 08:30:48] File assembled successfully. Size: 549.53 MB
+[2026-02-07 08:30:48] Inserting into database...
+[2026-02-07 08:30:48] Database insert successful, ID: 453
+[2026-02-07 09:26:38] Cleanup: Starting cleanup of chunks older than 6 hour(s)
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1769026975902_lirdr5v4th
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1769026975902_lirdr5v4th
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1769027004557_wmar4gjaxq
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1769027004557_wmar4gjaxq
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770411091177_14lc6u9y8os
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770411091177_14lc6u9y8os
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770411123250_a4661dn5p
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770411123250_a4661dn5p
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770411137722_vwtnjgzykae
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770411137722_vwtnjgzykae
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770411148090_3l0wwe0ai0r
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770411148090_3l0wwe0ai0r
+[2026-02-07 09:26:38] Cleanup: Deleted 40 old chunk files
+[2026-02-07 09:26:38] Session status: 2, Session ID: eof6ojk8qnkm1kdpds0ijk3iqp
+[2026-02-07 09:26:38] User authenticated: 2 - superadmin
+[2026-02-07 09:26:38] Cleanup: Starting cleanup of chunks older than 1 hour(s)
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770446033380_z0zsalc2zis
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770446033380_z0zsalc2zis
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770446359431_id8bl51se0m
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770446359431_id8bl51se0m
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770446498424_jz36txrtfeg
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770446498424_jz36txrtfeg
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770448170134_m322x717xxr
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770448170134_m322x717xxr
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770448524229_wph4k1ct8i
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770448524229_wph4k1ct8i
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770448653006_l1srp5hst1m
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770448653006_l1srp5hst1m
+[2026-02-07 09:26:38] Cleanup: Removing old upload directory: upload_1770448726199_92dg1u4er2f
+[2026-02-07 09:26:38] Cleanup: Removed directory: upload_1770448726199_92dg1u4er2f
+[2026-02-07 09:26:38] Cleanup: Deleted 85 old chunk files

@@ -1,0 +1,69 @@
+[2025-12-18 13:24:24] Chunk request: Array
+(
+    [POST] => Array
+        (
+            [chunkIndex] => 0
+            [totalChunks] => 25
+            [uploadId] => upload_1766064257380_9k10wg832gi
+            [originalName] => OCT PAYSLIP 2025.pdf
+            [fileSize] => 264533791
+            [year] => 2025
+            [month] => October
+            [category] => 1
+            [subCategory] => 7
+        )
+
+    [FILES] => File present
+)
+
+[2025-12-18 13:24:24] Chunk upload started
+Received POST: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766064257380_9k10wg832gi","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+Received FILES: {"chunk":{"name":"blob","full_path":"blob","type":"application\/octet-stream","tmp_name":"\/tmp\/phpuk5ijK","error":0,"size":10581352}}
+ERROR: Missing parameter: chunkIndex
+Chunk error: Missing parameters: chunkIndex
+[2025-12-18 13:24:36] Chunk request: Array
+(
+    [POST] => Array
+        (
+            [chunkIndex] => 0
+            [totalChunks] => 25
+            [uploadId] => upload_1766064257380_9k10wg832gi
+            [originalName] => OCT PAYSLIP 2025.pdf
+            [fileSize] => 264533791
+            [year] => 2025
+            [month] => October
+            [category] => 1
+            [subCategory] => 7
+        )
+
+    [FILES] => File present
+)
+
+[2025-12-18 13:24:36] Chunk upload started
+Received POST: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766064257380_9k10wg832gi","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+Received FILES: {"chunk":{"name":"blob","full_path":"blob","type":"application\/octet-stream","tmp_name":"\/tmp\/phpBFGRgB","error":0,"size":10581352}}
+ERROR: Missing parameter: chunkIndex
+Chunk error: Missing parameters: chunkIndex
+[2025-12-18 13:24:51] Chunk request: Array
+(
+    [POST] => Array
+        (
+            [chunkIndex] => 0
+            [totalChunks] => 25
+            [uploadId] => upload_1766064257380_9k10wg832gi
+            [originalName] => OCT PAYSLIP 2025.pdf
+            [fileSize] => 264533791
+            [year] => 2025
+            [month] => October
+            [category] => 1
+            [subCategory] => 7
+        )
+
+    [FILES] => File present
+)
+
+[2025-12-18 13:24:51] Chunk upload started
+Received POST: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766064257380_9k10wg832gi","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+Received FILES: {"chunk":{"name":"blob","full_path":"blob","type":"application\/octet-stream","tmp_name":"\/tmp\/phpma8Fir","error":0,"size":10581352}}
+ERROR: Missing parameter: chunkIndex
+Chunk error: Missing parameters: chunkIndex

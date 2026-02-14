@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Small Upload</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h2>Test with 1MB File</h2>
+    
+    <div id="chunk-info" style="display: block; border: 2px solid blue; padding: 20px; margin: 20px;">
+        <strong>Chunk Info Panel</strong>
+        <div>Total: <span id="total-chunks">0</span></div>
+        <div>Size: <span id="chunk-size">0 MB</span></div>
+        <div>Current: <span id="current-chunk">0/0</span></div>
+    </div>
+    
+    <form id="testForm">
+        <input type="file" id="testFile">
+        <button type="button" onclick="testUpload()">Test Upload</button>
+    </form>
+    
+    <script>
+    async function testUpload() {
+        const fileInput = document.getElementById('testFile');
+        const file = fileInput.files[0];
+        
+        if (!file) {
+            alert('Select a file first');
+            return;
+        }
+        
+        console.log('File selected:', file.name, file.size);
+        
+        // Show chunk info
+        $('#chunk-info').show();
+        $('#total-chunks').text('5');
+        $('#chunk-size').text((file.size / 1024 / 1024).toFixed(2) + ' MB');
+        
+        // Test if panel is visible
+        console.log('Panel visible:', $('#chunk-info').is(':visible'));
+        console.log('Panel display:', $('#chunk-info').css('display'));
+    }
+    </script>
+</body>
+</html>

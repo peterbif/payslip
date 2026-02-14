@@ -1,0 +1,107 @@
+[20-May-2025 21:54:53 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:53 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:57 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:58 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:58 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[20-May-2025 21:54:58 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[05-Jul-2025 03:50:55 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[05-Jul-2025 03:50:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[29-Jul-2025 03:08:55 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[29-Jul-2025 03:08:55 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[31-Jul-2025 01:52:52 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[31-Jul-2025 01:52:52 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[02-Aug-2025 01:56:01 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[02-Aug-2025 01:56:01 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[04-Aug-2025 01:52:21 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[04-Aug-2025 01:52:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[07-Aug-2025 02:11:14 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[07-Aug-2025 02:11:14 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[14-Oct-2025 22:51:32 UTC] DELETE PAYSLIP - POST data: Array
+(
+    [id] => 356
+)
+
+[14-Oct-2025 22:51:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Payslip::getPayslipById() in /home4/uchibada/public_html/payslip/admin/includes/delete_payslip.php:49
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/delete_payslip.php on line 49
+[14-Oct-2025 22:52:11 UTC] DELETE PAYSLIP - POST data: Array
+(
+    [id] => 356
+)
+
+[14-Oct-2025 22:52:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Payslip::getPayslipById() in /home4/uchibada/public_html/payslip/admin/includes/delete_payslip.php:49
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/delete_payslip.php on line 49
+[14-Oct-2025 22:53:42 UTC] DELETE PAYSLIP - POST data: Array
+(
+    [id] => 356
+)
+
+[14-Oct-2025 22:53:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Payslip::getPayslipById() in /home4/uchibada/public_html/payslip/admin/includes/delete_payslip.php:49
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/delete_payslip.php on line 49
+[14-Oct-2025 23:00:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Payslip::getPayslipById() in /home4/uchibada/public_html/payslip/admin/includes/ajax_delete_payslip.php:52
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/ajax_delete_payslip.php on line 52
+[14-Oct-2025 23:02:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Payslip::getPayslipById() in /home4/uchibada/public_html/payslip/admin/includes/ajax_delete_payslip.php:52
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/ajax_delete_payslip.php on line 52
+[14-Oct-2025 23:04:58 UTC] PHP Warning:  Undefined array key "Category" in /home4/uchibada/public_html/payslip/admin/includes/ajax_delete_payslip.php on line 73
+[14-Oct-2025 23:04:58 UTC] PHP Warning:  Undefined array key "Sub_Category" in /home4/uchibada/public_html/payslip/admin/includes/ajax_delete_payslip.php on line 74
+[27-Oct-2025 11:28:27 UTC] PHP Warning:  require_once(/opt/lampp/htdocs/payslip-app/vendor/autoload.php): Failed to open stream: No such file or directory in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2
+[27-Oct-2025 11:28:27 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/opt/lampp/htdocs/payslip-app/vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php:2
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/PayslipOLD.php on line 2

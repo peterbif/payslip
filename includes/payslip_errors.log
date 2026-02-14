@@ -1,0 +1,16 @@
+[20-Apr-2025 08:07:56 UTC] === Payslip System Started ===
+[20-Apr-2025 08:07:56 UTC] DEBUG: Inputs - Year=2025, Month=March, Cat_Id=1, Sub_Cat_Id=, Identifier=396405
+[20-Apr-2025 08:07:56 UTC] Executing query: SELECT Doc_Upload FROM upload_payslip 
+              WHERE Year = ? AND Month = ? AND Cat_Id = ? AND Sub_Cat_Id = ? with params: 2025, March, 1, 
+[20-Apr-2025 08:07:56 UTC] [PHP Error] Undefined variable $errorMsg in /home4/uchibada/public_html/sendpayslip.uch-ibadan.org.ng/admin/includes/Payslip.php on line 321
+[20-Apr-2025 08:07:56 UTC] [PHP Error] error_log(): Passing null to parameter #1 ($message) of type string is deprecated in /home4/uchibada/public_html/sendpayslip.uch-ibadan.org.ng/admin/includes/Payslip.php on line 321
+[20-Apr-2025 08:07:56 UTC] 
+[20-Apr-2025 08:07:56 UTC] Payslip document not found for 2025/March
+[20-Apr-2025 08:08:52 UTC] === Payslip System Started ===
+[20-Apr-2025 08:08:52 UTC] DEBUG: Inputs - Year=2025, Month=March, Cat_Id=1, Sub_Cat_Id=, Identifier=396405
+[20-Apr-2025 08:08:52 UTC] Executing query: SELECT Doc_Upload FROM upload_payslip 
+              WHERE Year = ? AND Month = ? AND Cat_Id = ? AND Sub_Cat_Id = ? with params: 2025, March, 1, 
+[20-Apr-2025 08:08:52 UTC] [PHP Error] Undefined variable $errorMsg in /home4/uchibada/public_html/sendpayslip.uch-ibadan.org.ng/admin/includes/Payslip.php on line 321
+[20-Apr-2025 08:08:52 UTC] [PHP Error] error_log(): Passing null to parameter #1 ($message) of type string is deprecated in /home4/uchibada/public_html/sendpayslip.uch-ibadan.org.ng/admin/includes/Payslip.php on line 321
+[20-Apr-2025 08:08:52 UTC] 
+[20-Apr-2025 08:08:52 UTC] Payslip document not found for 2025/March

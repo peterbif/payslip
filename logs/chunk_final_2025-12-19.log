@@ -1,0 +1,159 @@
+[2025-12-19 19:50:47] === NEW REQUEST START ===
+[2025-12-19 19:50:47] REQUEST_METHOD: POST
+[2025-12-19 19:50:47] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:50:47] FILES: chunk present
+[2025-12-19 19:50:47] handle_chunk_upload called
+[2025-12-19 19:50:47] Chunk 0 saved successfully
+[2025-12-19 19:51:53] === NEW REQUEST START ===
+[2025-12-19 19:51:53] REQUEST_METHOD: POST
+[2025-12-19 19:51:53] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:51:53] FILES: chunk present
+[2025-12-19 19:51:53] handle_chunk_upload called
+[2025-12-19 19:51:53] Chunk 1 saved successfully
+[2025-12-19 19:52:36] === NEW REQUEST START ===
+[2025-12-19 19:52:36] REQUEST_METHOD: POST
+[2025-12-19 19:52:36] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:52:36] FILES: chunk present
+[2025-12-19 19:52:36] handle_chunk_upload called
+[2025-12-19 19:52:36] Chunk 2 saved successfully
+[2025-12-19 19:53:43] === NEW REQUEST START ===
+[2025-12-19 19:53:43] REQUEST_METHOD: POST
+[2025-12-19 19:53:43] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:53:43] FILES: chunk present
+[2025-12-19 19:53:43] handle_chunk_upload called
+[2025-12-19 19:53:43] Chunk 3 saved successfully
+[2025-12-19 19:54:31] === NEW REQUEST START ===
+[2025-12-19 19:54:31] REQUEST_METHOD: POST
+[2025-12-19 19:54:31] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:54:31] FILES: chunk present
+[2025-12-19 19:54:31] handle_chunk_upload called
+[2025-12-19 19:54:31] Chunk 4 saved successfully
+[2025-12-19 19:57:15] === NEW REQUEST START ===
+[2025-12-19 19:57:15] REQUEST_METHOD: POST
+[2025-12-19 19:57:15] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:57:15] FILES: chunk present
+[2025-12-19 19:57:15] handle_chunk_upload called
+[2025-12-19 19:57:15] Chunk 5 saved successfully
+[2025-12-19 19:58:02] === NEW REQUEST START ===
+[2025-12-19 19:58:02] REQUEST_METHOD: POST
+[2025-12-19 19:58:02] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:58:02] FILES: chunk present
+[2025-12-19 19:58:02] handle_chunk_upload called
+[2025-12-19 19:58:02] Chunk 6 saved successfully
+[2025-12-19 19:58:49] === NEW REQUEST START ===
+[2025-12-19 19:58:49] REQUEST_METHOD: POST
+[2025-12-19 19:58:49] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:58:49] FILES: chunk present
+[2025-12-19 19:58:49] handle_chunk_upload called
+[2025-12-19 19:58:49] Chunk 7 saved successfully
+[2025-12-19 19:59:35] === NEW REQUEST START ===
+[2025-12-19 19:59:35] REQUEST_METHOD: POST
+[2025-12-19 19:59:35] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 19:59:35] FILES: chunk present
+[2025-12-19 19:59:35] handle_chunk_upload called
+[2025-12-19 19:59:35] Chunk 8 saved successfully
+[2025-12-19 20:00:19] === NEW REQUEST START ===
+[2025-12-19 20:00:19] REQUEST_METHOD: POST
+[2025-12-19 20:00:19] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:00:19] FILES: chunk present
+[2025-12-19 20:00:19] handle_chunk_upload called
+[2025-12-19 20:00:19] Chunk 9 saved successfully
+[2025-12-19 20:01:07] === NEW REQUEST START ===
+[2025-12-19 20:01:07] REQUEST_METHOD: POST
+[2025-12-19 20:01:07] POST keys: 
+[2025-12-19 20:01:07] FILES: no file
+[2025-12-19 20:02:00] === NEW REQUEST START ===
+[2025-12-19 20:02:00] REQUEST_METHOD: POST
+[2025-12-19 20:02:00] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:02:00] FILES: chunk present
+[2025-12-19 20:02:00] handle_chunk_upload called
+[2025-12-19 20:02:00] Chunk 10 saved successfully
+[2025-12-19 20:02:44] === NEW REQUEST START ===
+[2025-12-19 20:02:44] REQUEST_METHOD: POST
+[2025-12-19 20:02:44] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:02:44] FILES: chunk present
+[2025-12-19 20:02:44] handle_chunk_upload called
+[2025-12-19 20:02:44] Chunk 11 saved successfully
+[2025-12-19 20:03:43] === NEW REQUEST START ===
+[2025-12-19 20:03:43] REQUEST_METHOD: POST
+[2025-12-19 20:03:43] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:03:43] FILES: chunk present
+[2025-12-19 20:03:43] handle_chunk_upload called
+[2025-12-19 20:03:43] Chunk 12 saved successfully
+[2025-12-19 20:04:37] === NEW REQUEST START ===
+[2025-12-19 20:04:37] REQUEST_METHOD: POST
+[2025-12-19 20:04:37] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:04:37] FILES: chunk present
+[2025-12-19 20:04:37] handle_chunk_upload called
+[2025-12-19 20:04:37] Chunk 13 saved successfully
+[2025-12-19 20:05:29] === NEW REQUEST START ===
+[2025-12-19 20:05:29] REQUEST_METHOD: POST
+[2025-12-19 20:05:29] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:05:29] FILES: chunk present
+[2025-12-19 20:05:29] handle_chunk_upload called
+[2025-12-19 20:05:29] Chunk 14 saved successfully
+[2025-12-19 20:06:58] === NEW REQUEST START ===
+[2025-12-19 20:06:58] REQUEST_METHOD: POST
+[2025-12-19 20:06:58] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:06:58] FILES: chunk present
+[2025-12-19 20:06:58] handle_chunk_upload called
+[2025-12-19 20:06:58] Chunk 15 saved successfully
+[2025-12-19 20:07:48] === NEW REQUEST START ===
+[2025-12-19 20:07:48] REQUEST_METHOD: POST
+[2025-12-19 20:07:48] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:07:48] FILES: chunk present
+[2025-12-19 20:07:48] handle_chunk_upload called
+[2025-12-19 20:07:48] Chunk 16 saved successfully
+[2025-12-19 20:08:30] === NEW REQUEST START ===
+[2025-12-19 20:08:30] REQUEST_METHOD: POST
+[2025-12-19 20:08:30] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:08:30] FILES: chunk present
+[2025-12-19 20:08:30] handle_chunk_upload called
+[2025-12-19 20:08:30] Chunk 17 saved successfully
+[2025-12-19 20:09:12] === NEW REQUEST START ===
+[2025-12-19 20:09:12] REQUEST_METHOD: POST
+[2025-12-19 20:09:12] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:09:12] FILES: chunk present
+[2025-12-19 20:09:12] handle_chunk_upload called
+[2025-12-19 20:09:12] Chunk 18 saved successfully
+[2025-12-19 20:09:57] === NEW REQUEST START ===
+[2025-12-19 20:09:57] REQUEST_METHOD: POST
+[2025-12-19 20:09:57] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:09:57] FILES: chunk present
+[2025-12-19 20:09:57] handle_chunk_upload called
+[2025-12-19 20:09:57] Chunk 19 saved successfully
+[2025-12-19 20:10:40] === NEW REQUEST START ===
+[2025-12-19 20:10:40] REQUEST_METHOD: POST
+[2025-12-19 20:10:40] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:10:40] FILES: chunk present
+[2025-12-19 20:10:40] handle_chunk_upload called
+[2025-12-19 20:10:40] Chunk 20 saved successfully
+[2025-12-19 20:11:27] === NEW REQUEST START ===
+[2025-12-19 20:11:27] REQUEST_METHOD: POST
+[2025-12-19 20:11:27] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:11:27] FILES: chunk present
+[2025-12-19 20:11:27] handle_chunk_upload called
+[2025-12-19 20:11:27] Chunk 21 saved successfully
+[2025-12-19 20:12:08] === NEW REQUEST START ===
+[2025-12-19 20:12:08] REQUEST_METHOD: POST
+[2025-12-19 20:12:08] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:12:08] FILES: chunk present
+[2025-12-19 20:12:08] handle_chunk_upload called
+[2025-12-19 20:12:08] Chunk 22 saved successfully
+[2025-12-19 20:12:52] === NEW REQUEST START ===
+[2025-12-19 20:12:52] REQUEST_METHOD: POST
+[2025-12-19 20:12:52] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:12:52] FILES: chunk present
+[2025-12-19 20:12:52] handle_chunk_upload called
+[2025-12-19 20:12:52] Chunk 23 saved successfully
+[2025-12-19 20:13:36] === NEW REQUEST START ===
+[2025-12-19 20:13:36] REQUEST_METHOD: POST
+[2025-12-19 20:13:36] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-19 20:13:36] FILES: chunk present
+[2025-12-19 20:13:36] handle_chunk_upload called
+[2025-12-19 20:13:36] Chunk 24 saved successfully
+[2025-12-19 20:13:36] === NEW REQUEST START ===
+[2025-12-19 20:13:36] REQUEST_METHOD: POST
+[2025-12-19 20:13:36] POST keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-19 20:13:36] FILES: no file
+[2025-12-19 20:13:36] Creating Database instance...

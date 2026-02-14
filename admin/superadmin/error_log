@@ -1,0 +1,727 @@
+[16-May-2025 21:13:54 UTC] Not logged in - redirecting to login
+[16-May-2025 21:17:39 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:20:17 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:20:20 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:20:56 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:21:00 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:21:34 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:22:11 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:24:13 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:24:19 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:25:21 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:25:22 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:29:59 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:30:32 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:31:14 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:31:34 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:31:36 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 21:32:27 UTC] PHP Fatal error:  Uncaught TypeError: htmlspecialchars(): Argument #1 ($string) must be of type string, array given in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php:77
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(77): htmlspecialchars(Array)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 77
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:00:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 79
+[16-May-2025 22:04:17 UTC] PHP Parse error:  syntax error, unexpected token "{" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 7
+[16-May-2025 22:04:21 UTC] PHP Parse error:  syntax error, unexpected token "{" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 7
+[16-May-2025 22:11:54 UTC] PHP Parse error:  Unmatched '}' in /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php on line 75
+[16-May-2025 22:31:00 UTC] PHP Fatal error:  Cannot redeclare ActivityLogger::getActivityLogs() in /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php on line 92
+[16-May-2025 22:32:01 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'uchibada_payslip_db.activity_logs' doesn't exist in /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php:88
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php(88): PDOStatement->execute()
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(23): ActivityLogger->countActivityLogs('')
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php on line 88
+[16-May-2025 22:33:12 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'uchibada_payslip_db.activity_logs' doesn't exist in /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php:88
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php(88): PDOStatement->execute()
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php(23): ActivityLogger->countActivityLogs('')
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/ActivityLogger.php on line 88
+[17-May-2025 12:30:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::bind_param() in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:147
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(349): Admin->getRecentActivities(5)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 147
+[17-May-2025 12:31:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method PDOStatement::bind_param() in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:147
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(349): Admin->getRecentActivities(5)
+#1 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 147
+[17-May-2025 12:34:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'timestamp' in 'order clause' in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:148
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(148): PDOStatement->execute()
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(349): Admin->getRecentActivities(5)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 148
+[17-May-2025 12:35:57 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'timestamp' in 'order clause' in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:148
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(148): PDOStatement->execute()
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(349): Admin->getRecentActivities(5)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 148
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "action" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "timestamp" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "details" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "action" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "timestamp" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "details" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "action" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "timestamp" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "details" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "action" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "timestamp" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "details" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "action" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 354
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "timestamp" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  strtotime(): Passing null to parameter #1 ($datetime) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 355
+[17-May-2025 12:38:37 UTC] PHP Warning:  Undefined array key "details" in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 12:38:37 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 357
+[17-May-2025 20:08:15 UTC] PHP Parse error:  syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 197
+[17-May-2025 20:08:19 UTC] PHP Parse error:  syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 197
+[17-May-2025 20:09:04 UTC] PHP Parse error:  syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 197
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "old" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 20:33:40 UTC] PHP Warning:  Undefined array key "new" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 235
+[17-May-2025 21:00:39 UTC] PHP Warning:  Undefined array key "staff" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Undefined array key "staff" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Undefined array key "staff" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Undefined array key "staff" in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:00:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 254
+[17-May-2025 21:08:43 UTC] PHP Parse error:  Unmatched ')' in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 272
+[17-May-2025 21:08:47 UTC] PHP Parse error:  Unmatched ')' in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 272
+[17-May-2025 21:08:49 UTC] PHP Parse error:  Unmatched ')' in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 272
+[17-May-2025 21:09:08 UTC] PHP Parse error:  Unmatched ')' in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 272
+[17-May-2025 21:26:46 UTC] PHP Parse error:  Unmatched ')' in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 273
+[17-May-2025 21:26:51 UTC] PHP Parse error:  Unmatched ')' in /home4/uchibada/public_html/payslip/admin/superadmin/activity_log.php on line 273
+[18-May-2025 19:32:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/superadmin/deactivate_admin.php on line 7
+[18-May-2025 19:32:26 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home4/uchibada/public_html/payslip/admin/superadmin/deactivate_admin.php:7) in /home4/uchibada/public_html/payslip/admin/superadmin/deactivate_admin.php on line 30
+[18-May-2025 21:17:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Admin::deleteAdmin() in /home4/uchibada/public_html/payslip/admin/superadmin/delete_admin.php:71
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/delete_admin.php on line 71
+[18-May-2025 21:19:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method Admin::deleteAdmin() in /home4/uchibada/public_html/payslip/admin/superadmin/delete_admin.php:71
+Stack trace:
+#0 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/superadmin/delete_admin.php on line 71
+[18-May-2025 21:24:53 UTC] PHP Parse error:  syntax error, unexpected token "public" in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 221
+[19-May-2025 12:42:11 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''10'' at line 6 in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:269
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(269): PDOStatement->execute(Array)
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(472): Admin->getRecentPayslipEmails(10)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 269
+[19-May-2025 12:50:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''10'' at line 6 in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:269
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(269): PDOStatement->execute(Array)
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(472): Admin->getRecentPayslipEmails(10)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 269
+[19-May-2025 12:51:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''10'' at line 6 in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:269
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(269): PDOStatement->execute(Array)
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(472): Admin->getRecentPayslipEmails(10)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 269
+[19-May-2025 12:52:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''10'' at line 6 in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:269
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(269): PDOStatement->execute(Array)
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(472): Admin->getRecentPayslipEmails(10)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 269
+[19-May-2025 12:56:22 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''10'' at line 6 in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:269
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(269): PDOStatement->execute(Array)
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(472): Admin->getRecentPayslipEmails(10)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 269
+[19-May-2025 13:23:19 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near ''10'' at line 6 in /home4/uchibada/public_html/payslip/admin/includes/Admin.php:269
+Stack trace:
+#0 /home4/uchibada/public_html/payslip/admin/includes/Admin.php(269): PDOStatement->execute(Array)
+#1 /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php(472): Admin->getRecentPayslipEmails(10)
+#2 {main}
+  thrown in /home4/uchibada/public_html/payslip/admin/includes/Admin.php on line 269
+[19-May-2025 15:08:17 UTC] Recent Payslip Emails Query Results: Array
+(
+    [0] => Array
+        (
+            [id] => 32
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => femhopeadeuja@gmail.com
+            [sent_at] => 2025-05-19 16:05:35
+            [status] => success
+            [error_message] => 
+            [month] => February
+            [year] => 2022
+            [identifier] => 231072
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [1] => Array
+        (
+            [id] => 31
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => borisamuel@gmail.com
+            [sent_at] => 2025-05-19 15:35:52
+            [status] => success
+            [error_message] => 
+            [month] => April
+            [year] => 2025
+            [identifier] => 574872
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [2] => Array
+        (
+            [id] => 30
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => larrybab9900@gmail.com
+            [sent_at] => 2025-05-19 15:32:17
+            [status] => success
+            [error_message] => 
+            [month] => March
+            [year] => 2025
+            [identifier] => 433219
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [3] => Array
+        (
+            [id] => 29
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => adesojigideon@gmail.com
+            [sent_at] => 2025-05-19 15:26:11
+            [status] => success
+            [error_message] => 
+            [month] => April
+            [year] => 2025
+            [identifier] => 230523
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [4] => Array
+        (
+            [id] => 28
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => oladelefatimat48@gmail.com
+            [sent_at] => 2025-05-19 14:57:20
+            [status] => success
+            [error_message] => 
+            [month] => April
+            [year] => 2025
+            [identifier] => 282216
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [5] => Array
+        (
+            [id] => 27
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => sadiqadetunji2016@gmail.com
+            [sent_at] => 2025-05-19 14:51:35
+            [status] => success
+            [error_message] => 
+            [month] => January
+            [year] => 2025
+            [identifier] => 396405
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [6] => Array
+        (
+            [id] => 26
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => larrybab9900@gmail.com
+            [sent_at] => 2025-05-19 14:49:25
+            [status] => success
+            [error_message] => 
+            [month] => March
+            [year] => 2025
+            [identifier] => 433219
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [7] => Array
+        (
+            [id] => 25
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => larrybab9900@gmail.com
+            [sent_at] => 2025-05-19 14:49:16
+            [status] => success
+            [error_message] => 
+            [month] => February
+            [year] => 2025
+            [identifier] => 433219
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [8] => Array
+        (
+            [id] => 24
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => larrybab9900@gmail.com
+            [sent_at] => 2025-05-19 14:49:04
+            [status] => success
+            [error_message] => 
+            [month] => January
+            [year] => 2025
+            [identifier] => 433219
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+    [9] => Array
+        (
+            [id] => 23
+            [payslip_id] => 
+            [staff_id] => 
+            [email] => larrybab9900@gmail.com
+            [sent_at] => 2025-05-19 14:48:31
+            [status] => success
+            [error_message] => 
+            [month] => December
+            [year] => 2024
+            [identifier] => 433219
+            [FullName] => 
+            [staff_email] => 
+            [Month] => 
+            [Year] => 
+        )
+
+)
+
+[19-May-2025 20:44:37 UTC] Not logged in - redirecting to login
+[19-May-2025 20:45:49 UTC] Not logged in - redirecting to login
+[20-May-2025 06:01:13 UTC] Not logged in - redirecting to login
+[20-May-2025 07:49:34 UTC] Not logged in - redirecting to login
+[20-May-2025 08:01:19 UTC] Not logged in - redirecting to login
+[20-May-2025 21:54:56 UTC] Not logged in - redirecting to login
+[20-May-2025 21:55:02 UTC] Not logged in - redirecting to login
+[20-May-2025 21:55:02 UTC] Not logged in - redirecting to login
+[20-May-2025 21:55:02 UTC] Not logged in - redirecting to login
+[20-May-2025 21:55:02 UTC] Not logged in - redirecting to login
+[20-May-2025 21:55:03 UTC] Not logged in - redirecting to login
+[20-May-2025 21:55:03 UTC] Not logged in - redirecting to login
+[21-May-2025 06:03:33 UTC] Not logged in - redirecting to login
+[22-May-2025 09:42:30 UTC] PHP Parse error:  syntax error, unexpected token "," in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 571
+[22-May-2025 09:42:32 UTC] PHP Parse error:  syntax error, unexpected token "," in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 571
+[22-May-2025 09:42:37 UTC] PHP Parse error:  syntax error, unexpected token "," in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 571
+[22-May-2025 09:42:51 UTC] PHP Parse error:  syntax error, unexpected token "," in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 571
+[22-May-2025 20:00:35 UTC] Not logged in - redirecting to login
+[23-May-2025 08:14:28 UTC] Not logged in - redirecting to login
+[23-May-2025 10:31:32 UTC] Not logged in - redirecting to login
+[23-May-2025 12:03:25 UTC] Not logged in - redirecting to login
+[25-May-2025 09:40:33 UTC] Not logged in - redirecting to login
+[25-May-2025 21:04:11 UTC] Not logged in - redirecting to login
+[26-May-2025 08:19:03 UTC] Not logged in - redirecting to login
+[27-May-2025 09:08:47 UTC] Not logged in - redirecting to login
+[28-May-2025 06:18:01 UTC] Not logged in - redirecting to login
+[01-Jun-2025 13:10:19 UTC] Not logged in - redirecting to login
+[02-Jun-2025 10:58:24 UTC] Not logged in - redirecting to login
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:00:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 11:25:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:11:20 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:58:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 14:59:25 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[16-Jun-2025 15:01:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 08:33:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 09:32:24 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:19:54 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 12:50:59 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:02 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:03:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:07:03 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:23:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 13:27:12 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:22:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[17-Jun-2025 18:35:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[18-Jun-2025 09:47:33 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:56:51 UTC] Not logged in - redirecting to login
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 07:58:46 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 08:09:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home4/uchibada/public_html/payslip/admin/superadmin/dashboard.php on line 576
+[20-Jun-2025 09:58:19 UTC] Not logged in - redirecting to login
+[20-Jun-2025 10:49:29 UTC] Not logged in - redirecting to login
+[30-Jun-2025 10:22:42 UTC] Not logged in - redirecting to login
+[01-Jul-2025 12:18:36 UTC] Not logged in - redirecting to login
+[03-Jul-2025 09:47:55 UTC] Update affected 0 rows, expected 1
+[03-Jul-2025 09:47:55 UTC] Admin update error: Failed to update admin
+[03-Jul-2025 09:54:41 UTC] PHP Warning:  Undefined variable $adminData in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 291
+[03-Jul-2025 09:54:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 291
+[03-Jul-2025 09:54:41 UTC] PHP Warning:  Undefined variable $adminData in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 295
+[03-Jul-2025 09:54:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 295
+[03-Jul-2025 10:01:20 UTC] PHP Warning:  Undefined variable $admins in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 208
+[03-Jul-2025 10:01:20 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 208
+[03-Jul-2025 10:02:05 UTC] PHP Warning:  Undefined variable $admindata in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 208
+[03-Jul-2025 10:02:05 UTC] PHP Warning:  foreach() argument must be of type array|object, null given in /home4/uchibada/public_html/payslip/admin/superadmin/add_admin.php on line 208
+[03-Jul-2025 14:45:46 UTC] Not logged in - redirecting to login
+[08-Jul-2025 12:01:29 UTC] Not logged in - redirecting to login
+[11-Jul-2025 15:09:28 UTC] Not logged in - redirecting to login
+[18-Jul-2025 13:50:41 UTC] Not logged in - redirecting to login
+[24-Jul-2025 15:02:54 UTC] Not logged in - redirecting to login
+[05-Aug-2025 13:27:57 UTC] Not logged in - redirecting to login
+[14-Aug-2025 10:49:26 UTC] Not logged in - redirecting to login
+[14-Aug-2025 19:00:46 UTC] Not logged in - redirecting to login
+[19-Aug-2025 09:57:49 UTC] Not logged in - redirecting to login
+[21-Aug-2025 08:59:47 UTC] Not logged in - redirecting to login
+[01-Sep-2025 15:51:38 UTC] Not logged in - redirecting to login
+[02-Sep-2025 05:18:48 UTC] Not logged in - redirecting to login
+[19-Sep-2025 13:09:20 UTC] Not logged in - redirecting to login
+[19-Sep-2025 16:00:48 UTC] Not logged in - redirecting to login
+[08-Oct-2025 17:06:02 UTC] Not logged in - redirecting to login
+[09-Oct-2025 22:43:29 UTC] Not logged in - redirecting to login
+[05-Nov-2025 10:02:32 UTC] Not logged in - redirecting to login
+[05-Nov-2025 10:02:32 UTC] Not logged in - redirecting to login
+[07-Nov-2025 11:15:39 UTC] Not logged in - redirecting to login
+[10-Nov-2025 12:43:35 UTC] Not logged in - redirecting to login
+[11-Nov-2025 08:06:51 UTC] Not logged in - redirecting to login
+[23-Nov-2025 18:43:38 UTC] Not logged in - redirecting to login
+[26-Nov-2025 09:50:38 UTC] Not logged in - redirecting to login
+[26-Nov-2025 13:29:07 UTC] Not logged in - redirecting to login
+[06-Dec-2025 05:40:37 UTC] Not logged in - redirecting to login
+[10-Dec-2025 16:27:22 UTC] Not logged in - redirecting to login

@@ -1,0 +1,15 @@
+[2025-12-21 06:42:07] START send | 396405 | October 2025
+[2025-12-21 06:42:07] Using PDF: /home4/uchibada/public_html/payslip/admin/uploads/payslips/355OCTOBER2025.pdf
+[2025-12-21 06:42:07] CRITICAL: This PDF document probably uses a compression technique which is not supported by the free parser shipped with FPDI. (See https://www.setasign.com/fpdi-pdf-parser for more details)
+[2025-12-21 06:42:51] START send | 396405 | July 2025
+[2025-12-21 06:42:51] Using PDF: /home4/uchibada/public_html/payslip/admin/uploads/payslips/293JULY2025.pdf
+[2025-12-21 06:42:51] Searching identifier | 396405
+[2025-12-21 06:42:51] Total pages: 9498
+[2025-12-21 06:43:17] Scanning page 50
+[2025-12-21 06:43:45] Scanning page 100
+[2025-12-21 06:44:13] Scanning page 150
+[2025-12-21 06:44:42] Scanning page 200
+[2025-12-21 06:45:10] Scanning page 250
+[2025-12-21 06:45:38] Scanning page 300
+[2025-12-21 06:46:05] Scanning page 350
+[2025-12-21 06:46:32] Scanning page 400

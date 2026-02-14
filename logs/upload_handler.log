@@ -1,0 +1,486 @@
+[2025-12-19 20:31:10] Normal upload started
+[19-Dec-2025 20:31:10 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/includes/config.php on line 2
+[2025-12-19 20:31:26] Normal upload started
+[19-Dec-2025 20:31:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/includes/config.php on line 2
+Normal upload error: Failed to save payslip to database
+[2025-12-19 20:31:36] Normal upload started
+[19-Dec-2025 20:31:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/includes/config.php on line 2
+Normal upload error: Failed to save payslip to database
+[2025-12-19 20:32:58] Normal upload started
+[19-Dec-2025 20:32:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/includes/config.php on line 2
+Normal upload error: Failed to save payslip to database
+[2025-12-19 20:36:37] Normal upload started
+[19-Dec-2025 20:36:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/includes/config.php on line 2
+Normal upload error: Failed to save payslip to database
+[2025-12-19 20:38:52] Session status: 2, Admin ID: NOT SET
+[2025-12-19 20:38:52] Unauthorized access attempt. Session data: Array
+(
+)
+
+[2025-12-19 20:43:52] Session check - Status: 2, ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 20:43:52] Normal upload started
+[19-Dec-2025 20:43:52 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home4/uchibada/public_html/payslip/admin/includes/config.php on line 2
+Normal upload error: Failed to save payslip to database
+[2025-12-19 20:54:22] BEFORE config include - Session status: 1
+[2025-12-19 20:54:22] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 20:54:22] Normal upload started
+Normal upload error: Failed to save payslip to database
+[2025-12-19 20:57:53] BEFORE config include - Session status: 1
+[2025-12-19 20:57:53] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 20:57:53] Normal upload started
+Normal upload error: Failed to save payslip to database
+[2025-12-19 21:05:12] BEFORE config include - Session status: 1
+[2025-12-19 21:05:12] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 21:05:12] ===== NORMAL UPLOAD STARTED =====
+[2025-12-19 21:05:12] Step 1: Validating inputs
+[2025-12-19 21:05:12] File info: Array
+(
+    [name] => DEC.pdf
+    [full_path] => DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /tmp/phpYgbv54
+    [error] => 0
+    [size] => 343037
+)
+
+[2025-12-19 21:05:12] Step 2: Inputs sanitized - Year: 2025, Month: October, Cat: 1, SubCat: 7
+[2025-12-19 21:05:12] Step 3: Setting up database
+[2025-12-19 21:11:27] BEFORE config include - Session status: 1
+[2025-12-19 21:11:27] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 21:11:27] ===== NORMAL UPLOAD STARTED =====
+[2025-12-19 21:11:27] Step 1: Validating inputs
+[2025-12-19 21:11:27] File info: Array
+(
+    [name] => DEC.pdf
+    [full_path] => DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /tmp/phpgdnKDv
+    [error] => 0
+    [size] => 343037
+)
+
+[2025-12-19 21:11:27] Step 2: Inputs sanitized - Year: 2025, Month: October, Cat: 1, SubCat: 7
+[2025-12-19 21:11:27] Step 3: Setting up database
+[2025-12-19 21:11:27] Config already loaded (DB_HOST is defined)
+[2025-12-19 21:11:27] Database instance created
+[2025-12-19 21:11:27] Database connection established
+[2025-12-19 21:11:27] Database test query successful: 1
+[2025-12-19 21:11:27] Step 4: Generating document name
+[2025-12-19 21:11:27] Generated doc name: OCT2025_19122025_211127
+[2025-12-19 21:11:27] Step 5: Checking for duplicates
+[2025-12-19 21:11:27] No duplicates found
+[2025-12-19 21:11:27] Step 6: Preparing file upload
+[2025-12-19 21:11:27] Upload directory: /home4/uchibada/public_html/payslip/admin/uploads/payslips/
+[2025-12-19 21:11:27] Target path: /home4/uchibada/public_html/payslip/admin/uploads/payslips/OCT2025_19122025_211127.pdf
+[2025-12-19 21:11:27] Moving uploaded file...
+[2025-12-19 21:11:27] File moved successfully. Size: 0.33 MB
+[2025-12-19 21:11:27] Step 7: Inserting into database
+[2025-12-19 21:11:27] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2025
+    [:month] => October
+    [:doc_upload] => /home4/uchibada/public_html/payslip/admin/uploads/payslips/OCT2025_19122025_211127.pdf
+    [:doc_name] => OCT2025_19122025_211127
+)
+
+[2025-12-19 21:11:27] PDO Exception: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'Upload_Date' in 'field list'
+[2025-12-19 21:11:27] Error Code: 42S22
+[2025-12-19 21:11:27] Cleaned up file after database failure
+[2025-12-19 21:11:27] ===== UPLOAD FAILED =====
+[2025-12-19 21:11:27] Error: Database error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'Upload_Date' in 'field list'
+[2025-12-19 21:11:27] Stack trace: #0 /home4/uchibada/public_html/payslip/admin/payslip/upload_payslip_handler.php(47): handleNormalUpload()
+#1 {main}
+[2025-12-19 21:13:47] BEFORE config include - Session status: 1
+[2025-12-19 21:13:47] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 21:13:47] ===== NORMAL UPLOAD STARTED =====
+[2025-12-19 21:13:47] Step 1: Validating inputs
+[2025-12-19 21:13:47] File info: Array
+(
+    [name] => DEC.pdf
+    [full_path] => DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /tmp/php5OxAoF
+    [error] => 0
+    [size] => 343037
+)
+
+[2025-12-19 21:13:47] Step 2: Inputs sanitized - Year: 2025, Month: October, Cat: 1, SubCat: 7
+[2025-12-19 21:13:47] Step 3: Setting up database
+[2025-12-19 21:13:47] Config already loaded (DB_HOST is defined)
+[2025-12-19 21:13:47] Database instance created
+[2025-12-19 21:13:47] Database connection established
+[2025-12-19 21:13:47] Database test query successful: 1
+[2025-12-19 21:13:47] Step 4: Generating document name
+[2025-12-19 21:13:47] Generated doc name: OCT2025_19122025_211347
+[2025-12-19 21:13:47] Step 5: Checking for duplicates
+[2025-12-19 21:13:47] No duplicates found
+[2025-12-19 21:13:47] Step 6: Preparing file upload
+[2025-12-19 21:13:47] Upload directory: /home4/uchibada/public_html/payslip/admin/uploads/payslips/
+[2025-12-19 21:13:47] Target path: /home4/uchibada/public_html/payslip/admin/uploads/payslips/OCT2025_19122025_211347.pdf
+[2025-12-19 21:13:47] Moving uploaded file...
+[2025-12-19 21:13:47] File moved successfully. Size: 0.33 MB
+[2025-12-19 21:13:47] Step 7: Inserting into database
+[2025-12-19 21:13:47] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2025
+    [:month] => October
+    [:doc_upload] => /home4/uchibada/public_html/payslip/admin/uploads/payslips/OCT2025_19122025_211347.pdf
+    [:doc_name] => OCT2025_19122025_211347
+)
+
+[2025-12-19 21:13:47] PDO Exception: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-7-2025-October' for key 'upload_payslip.uc_payslip_unique'
+[2025-12-19 21:13:47] Error Code: 23000
+[2025-12-19 21:13:47] Cleaned up file after database failure
+[2025-12-19 21:13:47] ===== UPLOAD FAILED =====
+[2025-12-19 21:13:47] Error: Database error: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '1-7-2025-October' for key 'upload_payslip.uc_payslip_unique'
+[2025-12-19 21:13:47] Stack trace: #0 /home4/uchibada/public_html/payslip/admin/payslip/upload_payslip_handler.php(47): handleNormalUpload()
+#1 {main}
+[2025-12-19 21:18:37] BEFORE config include - Session status: 1
+[2025-12-19 21:18:37] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 21:18:37] ===== NORMAL UPLOAD STARTED =====
+[2025-12-19 21:18:37] Step 1: Validating inputs
+[2025-12-19 21:18:37] File info: Array
+(
+    [name] => DEC.pdf
+    [full_path] => DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /tmp/php0xxVJ1
+    [error] => 0
+    [size] => 343037
+)
+
+[2025-12-19 21:18:37] Step 2: Inputs sanitized - Year: 2025, Month: December, Cat: 1, SubCat: 7
+[2025-12-19 21:18:37] Step 3: Setting up database
+[2025-12-19 21:18:37] Config already loaded (DB_HOST is defined)
+[2025-12-19 21:18:37] Database instance created
+[2025-12-19 21:18:37] Database connection established
+[2025-12-19 21:18:37] Database test query successful: 1
+[2025-12-19 21:18:37] Step 4: Generating document name
+[2025-12-19 21:18:37] Generated doc name: DEC2025_19122025_211837
+[2025-12-19 21:18:37] Step 5: Checking for duplicates
+[2025-12-19 21:18:37] No duplicates found
+[2025-12-19 21:18:37] Step 6: Preparing file upload
+[2025-12-19 21:18:37] Upload directory: /home4/uchibada/public_html/payslip/admin/uploads/payslips/
+[2025-12-19 21:18:37] Target path: /home4/uchibada/public_html/payslip/admin/uploads/payslips/DEC2025_19122025_211837.pdf
+[2025-12-19 21:18:37] Moving uploaded file...
+[2025-12-19 21:18:37] File moved successfully. Size: 0.33 MB
+[2025-12-19 21:18:37] Step 7: Inserting into database
+[2025-12-19 21:18:37] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2025
+    [:month] => December
+    [:doc_upload] => /home4/uchibada/public_html/payslip/admin/uploads/payslips/DEC2025_19122025_211837.pdf
+    [:doc_name] => DEC2025_19122025_211837
+)
+
+[2025-12-19 21:18:37] Database insert SUCCESS! ID: 437
+[2025-12-19 21:18:37] Step 8: Logging activity
+[2025-12-19 21:18:37] Activity logged successfully
+[2025-12-19 21:18:37] ===== UPLOAD COMPLETED SUCCESSFULLY =====
+[2025-12-19 21:33:09] BEFORE config include - Session status: 1
+[2025-12-19 21:33:09] AFTER config include - Session status: 2, Session ID: 1de5a9ef64ca6a5b53409eb996a4cb06, Admin ID in session: 2
+[2025-12-19 21:33:09] ===== NORMAL UPLOAD STARTED =====
+[2025-12-19 21:33:09] Step 1: Validating inputs
+[2025-12-19 21:33:09] File info: Array
+(
+    [name] => DEC.pdf
+    [full_path] => DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /tmp/phprZNdRo
+    [error] => 0
+    [size] => 343037
+)
+
+[2025-12-19 21:33:09] Step 2: Inputs sanitized - Year: 2025, Month: October, Cat: 1, SubCat: 7
+[2025-12-19 21:33:09] Step 3: Setting up database
+[2025-12-19 21:33:09] Config already loaded (DB_HOST is defined)
+[2025-12-19 21:33:09] Database instance created
+[2025-12-19 21:33:09] Database connection established
+[2025-12-19 21:33:09] Database test query successful: 1
+[2025-12-19 21:33:09] Step 4: Generating document name
+[2025-12-19 21:33:09] Next document number: 355, Padded: 355
+[2025-12-19 21:33:09] Generated doc name: 355OCTOBER2025
+[2025-12-19 21:33:09] Step 5: Checking for duplicates
+[2025-12-19 21:33:09] No duplicates found
+[2025-12-19 21:33:09] Step 6: Preparing file upload
+[2025-12-19 21:33:09] Upload directory: /home4/uchibada/public_html/payslip/admin/uploads/payslips/
+[2025-12-19 21:33:09] Target path: /home4/uchibada/public_html/payslip/admin/uploads/payslips/355OCTOBER2025.pdf
+[2025-12-19 21:33:09] Moving uploaded file...
+[2025-12-19 21:33:09] File moved successfully. Size: 0.33 MB
+[2025-12-19 21:33:09] Step 7: Inserting into database
+[2025-12-19 21:33:09] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2025
+    [:month] => October
+    [:doc_upload] => /home4/uchibada/public_html/payslip/admin/uploads/payslips/355OCTOBER2025.pdf
+    [:doc_name] => 355OCTOBER2025
+)
+
+[2025-12-19 21:33:09] Database insert SUCCESS! ID: 438
+[2025-12-19 21:33:09] Step 8: Logging activity
+[2025-12-19 21:33:09] Activity logged successfully
+[2025-12-19 21:33:09] ===== UPLOAD COMPLETED SUCCESSFULLY =====
+[2026-01-21 21:05:33] BEFORE config include - Session status: 1
+[2026-01-21 21:05:33] AFTER config include - Session status: 2, Session ID: 7li201a69hnr5oo3p0d8c89ukb, Admin ID in session: 2
+[2026-01-21 21:05:33] ===== NORMAL UPLOAD STARTED =====
+[2026-01-21 21:05:33] Step 1: Validating inputs
+[2026-01-21 21:05:33] File info: Array
+(
+    [name] => IPPIS_PAYSLIP_UCH.pdf
+    [full_path] => IPPIS_PAYSLIP_UCH.pdf
+    [type] => application/pdf
+    [tmp_name] => /opt/lampp/temp/phpFsEAKY
+    [error] => 0
+    [size] => 17870275
+)
+
+[2026-01-21 21:05:33] Step 2: Inputs sanitized - Year: 2026, Month: January, Cat: 1, SubCat: 7
+[2026-01-21 21:05:33] Step 3: Setting up database
+[2026-01-21 21:05:33] Config already loaded (DB_HOST is defined)
+[2026-01-21 21:05:33] Database instance created
+[2026-01-21 21:05:33] Database connection established
+[2026-01-21 21:05:33] Database test query successful: 1
+[2026-01-21 21:05:33] Step 4: Generating document name
+[2026-01-21 21:05:33] Next document number: 356, Padded: 356
+[2026-01-21 21:05:33] Generated doc name: 356JANUARY2026
+[2026-01-21 21:05:33] Step 5: Checking for duplicates
+[2026-01-21 21:05:33] No duplicates found
+[2026-01-21 21:05:33] Step 6: Preparing file upload
+[2026-01-21 21:05:33] Upload directory: /opt/lampp/htdocs/payslip/admin/uploads/payslips/
+[2026-01-21 21:05:33] ===== UPLOAD FAILED =====
+[2026-01-21 21:05:33] Error: Upload directory is not writable. Permissions: 0775
+[2026-01-21 21:05:33] Stack trace: #0 /opt/lampp/htdocs/payslip/admin/payslip/upload_payslip_handler.php(47): handleNormalUpload()
+#1 {main}
+[2026-01-21 21:09:04] BEFORE config include - Session status: 1
+[2026-01-21 21:09:04] AFTER config include - Session status: 2, Session ID: 7li201a69hnr5oo3p0d8c89ukb, Admin ID in session: 2
+[2026-01-21 21:09:04] ===== NORMAL UPLOAD STARTED =====
+[2026-01-21 21:09:04] Step 1: Validating inputs
+[2026-01-21 21:09:04] File info: Array
+(
+    [name] => IPPIS_PAYSLIP_UCH.pdf
+    [full_path] => IPPIS_PAYSLIP_UCH.pdf
+    [type] => application/pdf
+    [tmp_name] => /opt/lampp/temp/phpYjT2me
+    [error] => 0
+    [size] => 17870275
+)
+
+[2026-01-21 21:09:04] Step 2: Inputs sanitized - Year: 2026, Month: January, Cat: 1, SubCat: 7
+[2026-01-21 21:09:04] Step 3: Setting up database
+[2026-01-21 21:09:04] Config already loaded (DB_HOST is defined)
+[2026-01-21 21:09:04] Database instance created
+[2026-01-21 21:09:04] Database connection established
+[2026-01-21 21:09:04] Database test query successful: 1
+[2026-01-21 21:09:04] Step 4: Generating document name
+[2026-01-21 21:09:04] Next document number: 356, Padded: 356
+[2026-01-21 21:09:04] Generated doc name: 356JANUARY2026
+[2026-01-21 21:09:04] Step 5: Checking for duplicates
+[2026-01-21 21:09:04] No duplicates found
+[2026-01-21 21:09:04] Step 6: Preparing file upload
+[2026-01-21 21:09:04] Upload directory: /opt/lampp/htdocs/payslip/admin/uploads/payslips/
+[2026-01-21 21:09:04] Target path: /opt/lampp/htdocs/payslip/admin/uploads/payslips/356JANUARY2026.pdf
+[2026-01-21 21:09:04] Moving uploaded file...
+[2026-01-21 21:09:04] File moved successfully. Size: 17.04 MB
+[2026-01-21 21:09:04] Step 7: Inserting into database
+[2026-01-21 21:09:04] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2026
+    [:month] => January
+    [:doc_upload] => /opt/lampp/htdocs/payslip/admin/uploads/payslips/356JANUARY2026.pdf
+    [:doc_name] => 356JANUARY2026
+)
+
+[2026-01-21 21:09:04] Database insert SUCCESS! ID: 440
+[2026-01-21 21:09:04] Step 8: Logging activity
+[2026-01-21 21:09:04] Activity logged successfully
+[2026-01-21 21:09:04] ===== UPLOAD COMPLETED SUCCESSFULLY =====
+[2026-01-21 21:10:55] BEFORE config include - Session status: 1
+[2026-01-21 21:10:55] AFTER config include - Session status: 2, Session ID: 7li201a69hnr5oo3p0d8c89ukb, Admin ID in session: 2
+[2026-01-21 21:10:55] ===== NORMAL UPLOAD STARTED =====
+[2026-01-21 21:10:55] Step 1: Validating inputs
+[2026-01-21 21:10:55] File info: Array
+(
+    [name] => jan2026.pdf
+    [full_path] => jan2026.pdf
+    [type] => application/pdf
+    [tmp_name] => /opt/lampp/temp/phpeq8jQK
+    [error] => 0
+    [size] => 47824440
+)
+
+[2026-01-21 21:10:55] Step 2: Inputs sanitized - Year: 2026, Month: February, Cat: 1, SubCat: 7
+[2026-01-21 21:10:55] Step 3: Setting up database
+[2026-01-21 21:10:55] Config already loaded (DB_HOST is defined)
+[2026-01-21 21:10:55] Database instance created
+[2026-01-21 21:10:55] Database connection established
+[2026-01-21 21:10:55] Database test query successful: 1
+[2026-01-21 21:10:55] Step 4: Generating document name
+[2026-01-21 21:10:55] Next document number: 357, Padded: 357
+[2026-01-21 21:10:55] Generated doc name: 357FEBRUARY2026
+[2026-01-21 21:10:55] Step 5: Checking for duplicates
+[2026-01-21 21:10:55] No duplicates found
+[2026-01-21 21:10:55] Step 6: Preparing file upload
+[2026-01-21 21:10:55] Upload directory: /opt/lampp/htdocs/payslip/admin/uploads/payslips/
+[2026-01-21 21:10:55] Target path: /opt/lampp/htdocs/payslip/admin/uploads/payslips/357FEBRUARY2026.pdf
+[2026-01-21 21:10:55] Moving uploaded file...
+[2026-01-21 21:10:55] File moved successfully. Size: 45.61 MB
+[2026-01-21 21:10:55] Step 7: Inserting into database
+[2026-01-21 21:10:55] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2026
+    [:month] => February
+    [:doc_upload] => /opt/lampp/htdocs/payslip/admin/uploads/payslips/357FEBRUARY2026.pdf
+    [:doc_name] => 357FEBRUARY2026
+)
+
+[2026-01-21 21:10:55] Database insert SUCCESS! ID: 441
+[2026-01-21 21:10:55] Step 8: Logging activity
+[2026-01-21 21:10:55] Activity logged successfully
+[2026-01-21 21:10:55] ===== UPLOAD COMPLETED SUCCESSFULLY =====
+[2026-01-21 21:16:27] BEFORE config include - Session status: 1
+[2026-01-21 21:16:27] AFTER config include - Session status: 2, Session ID: 7li201a69hnr5oo3p0d8c89ukb, Admin ID in session: 2
+[2026-01-21 21:16:27] ===== NORMAL UPLOAD STARTED =====
+[2026-01-21 21:16:27] Step 1: Validating inputs
+[2026-01-21 21:16:27] File info: Array
+(
+    [name] => TIJANI DEC.pdf
+    [full_path] => TIJANI DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /opt/lampp/temp/phpV2pYUa
+    [error] => 0
+    [size] => 101072
+)
+
+[2026-01-21 21:16:27] Step 2: Inputs sanitized - Year: 2026, Month: March, Cat: 1, SubCat: 7
+[2026-01-21 21:16:27] Step 3: Setting up database
+[2026-01-21 21:16:27] Config already loaded (DB_HOST is defined)
+[2026-01-21 21:16:27] Database instance created
+[2026-01-21 21:16:27] Database connection established
+[2026-01-21 21:16:27] Database test query successful: 1
+[2026-01-21 21:16:27] Step 4: Generating document name
+[2026-01-21 21:16:27] Next document number: 357, Padded: 357
+[2026-01-21 21:16:27] Generated doc name: 357MARCH2026
+[2026-01-21 21:16:27] Step 5: Checking for duplicates
+[2026-01-21 21:16:27] No duplicates found
+[2026-01-21 21:16:27] Step 6: Preparing file upload
+[2026-01-21 21:16:27] Upload directory: /opt/lampp/htdocs/payslip/admin/uploads/payslips/
+[2026-01-21 21:16:27] Target path: /opt/lampp/htdocs/payslip/admin/uploads/payslips/357MARCH2026.pdf
+[2026-01-21 21:16:27] Moving uploaded file...
+[2026-01-21 21:16:27] File moved successfully. Size: 0.1 MB
+[2026-01-21 21:16:27] Step 7: Inserting into database
+[2026-01-21 21:16:27] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2026
+    [:month] => March
+    [:doc_upload] => /opt/lampp/htdocs/payslip/admin/uploads/payslips/357MARCH2026.pdf
+    [:doc_name] => 357MARCH2026
+)
+
+[2026-01-21 21:16:27] Database insert SUCCESS! ID: 442
+[2026-01-21 21:16:27] Step 8: Logging activity
+[2026-01-21 21:16:27] Activity logged successfully
+[2026-01-21 21:16:27] ===== UPLOAD COMPLETED SUCCESSFULLY =====
+[2026-02-06 21:45:11] BEFORE config include - Session status: 1
+[2026-02-06 21:45:11] AFTER config include - Session status: 2, Session ID: 17pmjbnoq19rc9c3ejccudsefo, Admin ID in session: 2
+[2026-02-06 21:45:11] ===== NORMAL UPLOAD STARTED =====
+[2026-02-06 21:45:11] Step 1: Validating inputs
+[2026-02-06 21:45:11] File info: Array
+(
+    [name] => ActiveReports_PDF.pdf 14-07-2025_11-04-07.pdf
+    [full_path] => ActiveReports_PDF.pdf 14-07-2025_11-04-07.pdf
+    [type] => application/pdf
+    [tmp_name] => /opt/lampp/temp/phpP3hRTA
+    [error] => 0
+    [size] => 702735
+)
+
+[2026-02-06 21:45:11] Step 2: Inputs sanitized - Year: 2026, Month: February, Cat: 2, SubCat: 6
+[2026-02-06 21:45:11] Step 3: Setting up database
+[2026-02-06 21:45:11] Config already loaded (DB_HOST is defined)
+[2026-02-06 21:45:11] Database instance created
+[2026-02-06 21:45:11] Database connection established
+[2026-02-06 21:45:11] Database test query successful: 1
+[2026-02-06 21:45:11] Step 4: Generating document name
+[2026-02-06 21:45:11] Next document number: 356, Padded: 356
+[2026-02-06 21:45:11] Generated doc name: 356FEBRUARY2026
+[2026-02-06 21:45:11] Step 5: Checking for duplicates
+[2026-02-06 21:45:11] No duplicates found
+[2026-02-06 21:45:11] Step 6: Preparing file upload
+[2026-02-06 21:45:11] Upload directory: /opt/lampp/htdocs/payslip/admin/uploads/payslips/
+[2026-02-06 21:45:11] Target path: /opt/lampp/htdocs/payslip/admin/uploads/payslips/356FEBRUARY2026.pdf
+[2026-02-06 21:45:11] Moving uploaded file...
+[2026-02-06 21:45:11] File moved successfully. Size: 0.67 MB
+[2026-02-06 21:45:11] Step 7: Inserting into database
+[2026-02-06 21:45:11] Insert parameters: Array
+(
+    [:cat_id] => 2
+    [:sub_cat_id] => 6
+    [:year] => 2026
+    [:month] => February
+    [:doc_upload] => /opt/lampp/htdocs/payslip/admin/uploads/payslips/356FEBRUARY2026.pdf
+    [:doc_name] => 356FEBRUARY2026
+)
+
+[2026-02-06 21:45:11] Database insert SUCCESS! ID: 448
+[2026-02-06 21:45:11] Step 8: Logging activity
+[2026-02-06 21:45:11] Activity logged successfully
+[2026-02-06 21:45:11] ===== UPLOAD COMPLETED SUCCESSFULLY =====
+[2026-02-06 22:35:43] BEFORE config include - Session status: 1
+[2026-02-06 22:35:43] AFTER config include - Session status: 2, Session ID: d7dcrnilrje2hi9lp94focrbkq, Admin ID in session: 2
+[2026-02-06 22:35:43] ===== NORMAL UPLOAD STARTED =====
+[2026-02-06 22:35:43] Step 1: Validating inputs
+[2026-02-06 22:35:43] File info: Array
+(
+    [name] => DEC.pdf
+    [full_path] => DEC.pdf
+    [type] => application/pdf
+    [tmp_name] => /opt/lampp/temp/php5MwVvh
+    [error] => 0
+    [size] => 343037
+)
+
+[2026-02-06 22:35:43] Step 2: Inputs sanitized - Year: 2026, Month: April, Cat: 1, SubCat: 7
+[2026-02-06 22:35:43] Step 3: Setting up database
+[2026-02-06 22:35:43] Config already loaded (DB_HOST is defined)
+[2026-02-06 22:35:43] Database instance created
+[2026-02-06 22:35:43] Database connection established
+[2026-02-06 22:35:43] Database test query successful: 1
+[2026-02-06 22:35:43] Step 4: Generating document name
+[2026-02-06 22:35:43] Next document number: 358, Padded: 358
+[2026-02-06 22:35:43] Generated doc name: 358APRIL2026
+[2026-02-06 22:35:43] Step 5: Checking for duplicates
+[2026-02-06 22:35:43] No duplicates found
+[2026-02-06 22:35:43] Step 6: Preparing file upload
+[2026-02-06 22:35:43] Upload directory: /opt/lampp/htdocs/payslip/admin/uploads/payslips/
+[2026-02-06 22:35:43] Target path: /opt/lampp/htdocs/payslip/admin/uploads/payslips/358APRIL2026.pdf
+[2026-02-06 22:35:43] Moving uploaded file...
+[2026-02-06 22:35:43] File moved successfully. Size: 0.33 MB
+[2026-02-06 22:35:43] Step 7: Inserting into database
+[2026-02-06 22:35:43] Insert parameters: Array
+(
+    [:cat_id] => 1
+    [:sub_cat_id] => 7
+    [:year] => 2026
+    [:month] => April
+    [:doc_upload] => /opt/lampp/htdocs/payslip/admin/uploads/payslips/358APRIL2026.pdf
+    [:doc_name] => 358APRIL2026
+)
+
+[2026-02-06 22:35:43] Database insert SUCCESS! ID: 451
+[2026-02-06 22:35:43] Step 8: Logging activity
+[2026-02-06 22:35:43] Activity logged successfully
+[2026-02-06 22:35:43] ===== UPLOAD COMPLETED SUCCESSFULLY =====

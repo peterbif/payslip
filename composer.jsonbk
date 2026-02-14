@@ -1,0 +1,12 @@
+{
+    "require": {
+        "smalot/pdfparser": "^2.12",
+        "setasign/fpdi-fpdf": "^2.3",
+        "phpmailer/phpmailer": "^6.9",
+        "vlucas/phpdotenv": "^5.6",
+        "phpoffice/phpspreadsheet": "^4.2",
+        "tecnickcom/tcpdf": "^6.10",
+        "setasign/fpdi": "^2.6",
+        "spatie/pdf-to-text": "^1.55"
+    }
+}

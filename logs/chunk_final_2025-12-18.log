@@ -1,0 +1,2492 @@
+[2025-12-18 14:26:05] === REQUEST START ===
+[2025-12-18 14:26:05] Method: POST
+[2025-12-18 14:26:05] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 14:26:30] === REQUEST START ===
+[2025-12-18 14:26:30] Method: POST
+[2025-12-18 14:26:30] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 14:26:39] === REQUEST START ===
+[2025-12-18 14:26:39] Method: POST
+[2025-12-18 14:26:39] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 17:58:33] === REQUEST START ===
+[2025-12-18 17:58:33] Method: POST
+[2025-12-18 17:58:33] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 17:58:33] Chunk upload request received
+[2025-12-18 17:59:19] === REQUEST START ===
+[2025-12-18 17:59:19] Method: POST
+[2025-12-18 17:59:19] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 17:59:19] Chunk upload request received
+[2025-12-18 18:14:58] === REQUEST START ===
+[2025-12-18 18:14:58] Method: POST
+[2025-12-18 18:14:58] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:14:58] Chunk upload request received
+[2025-12-18 18:15:44] === REQUEST START ===
+[2025-12-18 18:15:44] Method: POST
+[2025-12-18 18:15:44] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:15:44] Chunk upload request received
+[2025-12-18 18:16:35] === REQUEST START ===
+[2025-12-18 18:16:35] Method: POST
+[2025-12-18 18:16:35] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:16:35] Chunk upload request received
+[2025-12-18 18:20:34] === REQUEST START ===
+[2025-12-18 18:20:34] Method: POST
+[2025-12-18 18:20:34] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:20:34] Chunk upload request received
+[2025-12-18 18:22:03] === REQUEST START ===
+[2025-12-18 18:22:03] Method: POST
+[2025-12-18 18:22:03] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:22:03] Chunk upload request received
+[2025-12-18 18:22:48] === REQUEST START ===
+[2025-12-18 18:22:48] Method: POST
+[2025-12-18 18:22:48] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:22:48] Chunk upload request received
+[2025-12-18 18:23:50] === REQUEST START ===
+[2025-12-18 18:23:50] Method: POST
+[2025-12-18 18:23:50] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:23:50] Chunk upload request received
+[2025-12-18 18:29:45] === REQUEST START ===
+[2025-12-18 18:29:45] Method: POST
+[2025-12-18 18:29:45] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:29:45] Chunk upload request received
+[2025-12-18 18:29:45] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:29:45] chunkIndex: '0'
+[2025-12-18 18:29:45] totalChunks: '25'
+[2025-12-18 18:29:45] uploadId: 'upload_1766082543055_nfl5w5tuemj'
+[2025-12-18 18:29:45] Fallback parse from php://input succeeded: no
+[2025-12-18 18:29:45] Still missing parameters after fallback
+[2025-12-18 18:30:30] === REQUEST START ===
+[2025-12-18 18:30:30] Method: POST
+[2025-12-18 18:30:30] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:30:30] Chunk upload request received
+[2025-12-18 18:30:30] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:30:30] chunkIndex: '0'
+[2025-12-18 18:30:30] totalChunks: '25'
+[2025-12-18 18:30:30] uploadId: 'upload_1766082543055_nfl5w5tuemj'
+[2025-12-18 18:30:30] Fallback parse from php://input succeeded: no
+[2025-12-18 18:30:30] Still missing parameters after fallback
+[2025-12-18 18:31:16] === REQUEST START ===
+[2025-12-18 18:31:16] Method: POST
+[2025-12-18 18:31:16] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:31:16] Chunk upload request received
+[2025-12-18 18:31:16] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:31:16] chunkIndex: '0'
+[2025-12-18 18:31:16] totalChunks: '25'
+[2025-12-18 18:31:16] uploadId: 'upload_1766082543055_nfl5w5tuemj'
+[2025-12-18 18:31:16] Fallback parse from php://input succeeded: no
+[2025-12-18 18:31:16] Still missing parameters after fallback
+[2025-12-18 18:33:33] === REQUEST START ===
+[2025-12-18 18:33:33] Method: POST
+[2025-12-18 18:33:33] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:33:33] Chunk upload request received
+[2025-12-18 18:33:33] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:33:33] chunkIndex: '0'
+[2025-12-18 18:33:33] totalChunks: '25'
+[2025-12-18 18:33:33] uploadId: 'upload_1766082768836_8afwtb5sf1h'
+[2025-12-18 18:33:33] Fallback parse from php://input succeeded: no
+[2025-12-18 18:33:33] Validated: chunk 0 of 25, upload_id: upload_1766082768836_8afwtb5sf1h
+[2025-12-18 18:33:33] Valid chunk 0/25 for upload_id: upload_1766082768836_8afwtb5sf1h
+[2025-12-18 18:33:33] Received chunk size: 10581352 bytes
+[2025-12-18 18:33:33] Chunk 0 saved successfully
+[2025-12-18 18:34:30] === REQUEST START ===
+[2025-12-18 18:34:30] Method: POST
+[2025-12-18 18:34:30] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:34:30] Chunk upload request received
+[2025-12-18 18:34:30] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:34:30] chunkIndex: '0'
+[2025-12-18 18:34:30] totalChunks: '25'
+[2025-12-18 18:34:30] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:34:30] Fallback parse from php://input succeeded: no
+[2025-12-18 18:34:30] Validated: chunk 0 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:34:30] Valid chunk 0/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:34:30] Received chunk size: 10581352 bytes
+[2025-12-18 18:34:30] Chunk 0 saved successfully
+[2025-12-18 18:35:12] === REQUEST START ===
+[2025-12-18 18:35:12] Method: POST
+[2025-12-18 18:35:12] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:35:12] Chunk upload request received
+[2025-12-18 18:35:12] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:35:12] chunkIndex: '1'
+[2025-12-18 18:35:12] totalChunks: '25'
+[2025-12-18 18:35:12] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:35:12] Validated: chunk 1 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:35:12] Valid chunk 1/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:35:12] Received chunk size: 10581352 bytes
+[2025-12-18 18:35:12] Chunk 1 saved successfully
+[2025-12-18 18:35:55] === REQUEST START ===
+[2025-12-18 18:35:55] Method: POST
+[2025-12-18 18:35:55] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:35:55] Chunk upload request received
+[2025-12-18 18:35:55] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:35:55] chunkIndex: '2'
+[2025-12-18 18:35:55] totalChunks: '25'
+[2025-12-18 18:35:55] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:35:55] Validated: chunk 2 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:35:55] Valid chunk 2/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:35:55] Received chunk size: 10581352 bytes
+[2025-12-18 18:35:55] Chunk 2 saved successfully
+[2025-12-18 18:36:36] === REQUEST START ===
+[2025-12-18 18:36:36] Method: POST
+[2025-12-18 18:36:36] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:36:36] Chunk upload request received
+[2025-12-18 18:36:36] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:36:36] chunkIndex: '3'
+[2025-12-18 18:36:36] totalChunks: '25'
+[2025-12-18 18:36:36] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:36:36] Validated: chunk 3 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:36:36] Valid chunk 3/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:36:36] Received chunk size: 10581352 bytes
+[2025-12-18 18:36:36] Chunk 3 saved successfully
+[2025-12-18 18:37:14] === REQUEST START ===
+[2025-12-18 18:37:14] Method: POST
+[2025-12-18 18:37:14] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:37:14] Chunk upload request received
+[2025-12-18 18:37:14] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:37:14] chunkIndex: '4'
+[2025-12-18 18:37:14] totalChunks: '25'
+[2025-12-18 18:37:14] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:37:14] Validated: chunk 4 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:37:14] Valid chunk 4/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:37:14] Received chunk size: 10581352 bytes
+[2025-12-18 18:37:14] Chunk 4 saved successfully
+[2025-12-18 18:37:56] === REQUEST START ===
+[2025-12-18 18:37:56] Method: POST
+[2025-12-18 18:37:56] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:37:56] Chunk upload request received
+[2025-12-18 18:37:56] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:37:56] chunkIndex: '5'
+[2025-12-18 18:37:56] totalChunks: '25'
+[2025-12-18 18:37:56] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:37:56] Validated: chunk 5 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:37:56] Valid chunk 5/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:37:56] Received chunk size: 10581352 bytes
+[2025-12-18 18:37:56] Chunk 5 saved successfully
+[2025-12-18 18:38:36] === REQUEST START ===
+[2025-12-18 18:38:36] Method: POST
+[2025-12-18 18:38:36] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:38:36] Chunk upload request received
+[2025-12-18 18:38:36] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:38:36] chunkIndex: '6'
+[2025-12-18 18:38:36] totalChunks: '25'
+[2025-12-18 18:38:36] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:38:36] Validated: chunk 6 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:38:36] Valid chunk 6/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:38:36] Received chunk size: 10581352 bytes
+[2025-12-18 18:38:36] Chunk 6 saved successfully
+[2025-12-18 18:39:18] === REQUEST START ===
+[2025-12-18 18:39:18] Method: POST
+[2025-12-18 18:39:18] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:39:18] Chunk upload request received
+[2025-12-18 18:39:18] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:39:18] chunkIndex: '7'
+[2025-12-18 18:39:18] totalChunks: '25'
+[2025-12-18 18:39:18] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:39:18] Validated: chunk 7 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:39:18] Valid chunk 7/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:39:18] Received chunk size: 10581352 bytes
+[2025-12-18 18:39:18] Chunk 7 saved successfully
+[2025-12-18 18:40:01] === REQUEST START ===
+[2025-12-18 18:40:01] Method: POST
+[2025-12-18 18:40:01] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:40:01] Chunk upload request received
+[2025-12-18 18:40:01] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:40:01] chunkIndex: '8'
+[2025-12-18 18:40:01] totalChunks: '25'
+[2025-12-18 18:40:01] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:40:01] Validated: chunk 8 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:40:01] Valid chunk 8/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:40:01] Received chunk size: 10581352 bytes
+[2025-12-18 18:40:01] Chunk 8 saved successfully
+[2025-12-18 18:40:44] === REQUEST START ===
+[2025-12-18 18:40:44] Method: POST
+[2025-12-18 18:40:44] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:40:44] Chunk upload request received
+[2025-12-18 18:40:44] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:40:44] chunkIndex: '9'
+[2025-12-18 18:40:44] totalChunks: '25'
+[2025-12-18 18:40:44] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:40:44] Validated: chunk 9 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:40:44] Valid chunk 9/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:40:44] Received chunk size: 10581352 bytes
+[2025-12-18 18:40:44] Chunk 9 saved successfully
+[2025-12-18 18:41:28] === REQUEST START ===
+[2025-12-18 18:41:28] Method: POST
+[2025-12-18 18:41:28] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:41:28] Chunk upload request received
+[2025-12-18 18:41:28] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:41:28] chunkIndex: '10'
+[2025-12-18 18:41:28] totalChunks: '25'
+[2025-12-18 18:41:28] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:41:28] Validated: chunk 10 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:41:28] Valid chunk 10/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:41:28] Received chunk size: 10581352 bytes
+[2025-12-18 18:41:28] Chunk 10 saved successfully
+[2025-12-18 18:42:09] === REQUEST START ===
+[2025-12-18 18:42:09] Method: POST
+[2025-12-18 18:42:09] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:42:09] Chunk upload request received
+[2025-12-18 18:42:09] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:42:09] chunkIndex: '11'
+[2025-12-18 18:42:09] totalChunks: '25'
+[2025-12-18 18:42:09] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:42:09] Validated: chunk 11 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:42:09] Valid chunk 11/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:42:09] Received chunk size: 10581352 bytes
+[2025-12-18 18:42:09] Chunk 11 saved successfully
+[2025-12-18 18:42:50] === REQUEST START ===
+[2025-12-18 18:42:50] Method: POST
+[2025-12-18 18:42:50] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:42:50] Chunk upload request received
+[2025-12-18 18:42:50] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:42:50] chunkIndex: '12'
+[2025-12-18 18:42:50] totalChunks: '25'
+[2025-12-18 18:42:50] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:42:50] Validated: chunk 12 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:42:50] Valid chunk 12/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:42:50] Received chunk size: 10581352 bytes
+[2025-12-18 18:42:50] Chunk 12 saved successfully
+[2025-12-18 18:43:32] === REQUEST START ===
+[2025-12-18 18:43:32] Method: POST
+[2025-12-18 18:43:32] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:43:32] Chunk upload request received
+[2025-12-18 18:43:32] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:43:32] chunkIndex: '13'
+[2025-12-18 18:43:32] totalChunks: '25'
+[2025-12-18 18:43:32] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:43:32] Validated: chunk 13 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:43:32] Valid chunk 13/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:43:32] Received chunk size: 10581352 bytes
+[2025-12-18 18:43:32] Chunk 13 saved successfully
+[2025-12-18 18:44:18] === REQUEST START ===
+[2025-12-18 18:44:18] Method: POST
+[2025-12-18 18:44:18] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:44:18] Chunk upload request received
+[2025-12-18 18:44:18] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:44:18] chunkIndex: '14'
+[2025-12-18 18:44:18] totalChunks: '25'
+[2025-12-18 18:44:18] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:44:18] Validated: chunk 14 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:44:18] Valid chunk 14/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:44:18] Received chunk size: 10581352 bytes
+[2025-12-18 18:44:18] Chunk 14 saved successfully
+[2025-12-18 18:45:11] === REQUEST START ===
+[2025-12-18 18:45:11] Method: POST
+[2025-12-18 18:45:11] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:45:11] Chunk upload request received
+[2025-12-18 18:45:11] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:45:11] chunkIndex: '15'
+[2025-12-18 18:45:11] totalChunks: '25'
+[2025-12-18 18:45:11] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:45:11] Validated: chunk 15 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:45:11] Valid chunk 15/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:45:11] Received chunk size: 10581352 bytes
+[2025-12-18 18:45:11] Chunk 15 saved successfully
+[2025-12-18 18:46:00] === REQUEST START ===
+[2025-12-18 18:46:00] Method: POST
+[2025-12-18 18:46:00] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:46:00] Chunk upload request received
+[2025-12-18 18:46:00] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:46:00] chunkIndex: '16'
+[2025-12-18 18:46:00] totalChunks: '25'
+[2025-12-18 18:46:00] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:46:00] Validated: chunk 16 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:46:00] Valid chunk 16/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:46:00] Received chunk size: 10581352 bytes
+[2025-12-18 18:46:00] Chunk 16 saved successfully
+[2025-12-18 18:46:54] === REQUEST START ===
+[2025-12-18 18:46:54] Method: POST
+[2025-12-18 18:46:54] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:46:54] Chunk upload request received
+[2025-12-18 18:46:54] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:46:54] chunkIndex: '17'
+[2025-12-18 18:46:54] totalChunks: '25'
+[2025-12-18 18:46:54] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:46:54] Validated: chunk 17 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:46:54] Valid chunk 17/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:46:54] Received chunk size: 10581352 bytes
+[2025-12-18 18:46:54] Chunk 17 saved successfully
+[2025-12-18 18:47:35] === REQUEST START ===
+[2025-12-18 18:47:35] Method: POST
+[2025-12-18 18:47:35] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:47:35] Chunk upload request received
+[2025-12-18 18:47:35] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:47:35] chunkIndex: '18'
+[2025-12-18 18:47:35] totalChunks: '25'
+[2025-12-18 18:47:35] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:47:35] Validated: chunk 18 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:47:35] Valid chunk 18/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:47:35] Received chunk size: 10581352 bytes
+[2025-12-18 18:47:35] Chunk 18 saved successfully
+[2025-12-18 18:48:17] === REQUEST START ===
+[2025-12-18 18:48:17] Method: POST
+[2025-12-18 18:48:17] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:48:17] Chunk upload request received
+[2025-12-18 18:48:17] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:48:17] chunkIndex: '19'
+[2025-12-18 18:48:17] totalChunks: '25'
+[2025-12-18 18:48:17] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:48:17] Validated: chunk 19 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:48:17] Valid chunk 19/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:48:17] Received chunk size: 10581352 bytes
+[2025-12-18 18:48:17] Chunk 19 saved successfully
+[2025-12-18 18:48:59] === REQUEST START ===
+[2025-12-18 18:48:59] Method: POST
+[2025-12-18 18:48:59] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:48:59] Chunk upload request received
+[2025-12-18 18:48:59] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:48:59] chunkIndex: '20'
+[2025-12-18 18:48:59] totalChunks: '25'
+[2025-12-18 18:48:59] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:48:59] Validated: chunk 20 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:48:59] Valid chunk 20/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:48:59] Received chunk size: 10581352 bytes
+[2025-12-18 18:48:59] Chunk 20 saved successfully
+[2025-12-18 18:49:40] === REQUEST START ===
+[2025-12-18 18:49:40] Method: POST
+[2025-12-18 18:49:40] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:49:40] Chunk upload request received
+[2025-12-18 18:49:40] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:49:40] chunkIndex: '21'
+[2025-12-18 18:49:40] totalChunks: '25'
+[2025-12-18 18:49:40] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:49:40] Validated: chunk 21 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:49:40] Valid chunk 21/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:49:40] Received chunk size: 10581352 bytes
+[2025-12-18 18:49:40] Chunk 21 saved successfully
+[2025-12-18 18:50:27] === REQUEST START ===
+[2025-12-18 18:50:27] Method: POST
+[2025-12-18 18:50:27] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:50:27] Chunk upload request received
+[2025-12-18 18:50:27] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:50:27] chunkIndex: '22'
+[2025-12-18 18:50:27] totalChunks: '25'
+[2025-12-18 18:50:27] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:50:27] Validated: chunk 22 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:50:27] Valid chunk 22/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:50:27] Received chunk size: 10581352 bytes
+[2025-12-18 18:50:27] Chunk 22 saved successfully
+[2025-12-18 18:51:20] === REQUEST START ===
+[2025-12-18 18:51:20] Method: POST
+[2025-12-18 18:51:20] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:51:20] Chunk upload request received
+[2025-12-18 18:51:20] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:51:20] chunkIndex: '23'
+[2025-12-18 18:51:20] totalChunks: '25'
+[2025-12-18 18:51:20] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:51:20] Validated: chunk 23 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:51:20] Valid chunk 23/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:51:20] Received chunk size: 10581352 bytes
+[2025-12-18 18:51:20] Chunk 23 saved successfully
+[2025-12-18 18:52:05] === REQUEST START ===
+[2025-12-18 18:52:05] Method: POST
+[2025-12-18 18:52:05] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:52:05] Chunk upload request received
+[2025-12-18 18:52:05] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 18:52:05] chunkIndex: '24'
+[2025-12-18 18:52:05] totalChunks: '25'
+[2025-12-18 18:52:05] uploadId: 'upload_1766082827106_4vu68wgelth'
+[2025-12-18 18:52:05] Validated: chunk 24 of 25, upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:52:05] Valid chunk 24/25 for upload_id: upload_1766082827106_4vu68wgelth
+[2025-12-18 18:52:05] Received chunk size: 10581343 bytes
+[2025-12-18 18:52:05] Chunk 24 saved successfully
+[2025-12-18 18:52:05] === REQUEST START ===
+[2025-12-18 18:52:05] Method: POST
+[2025-12-18 18:52:05] POST data keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 18:52:05] Finalizing upload...
+[2025-12-18 18:52:05] Upload ID: upload_1766082827106_4vu68wgelth, Total chunks: 25
+[2025-12-18 18:52:05] Looking in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/
+[2025-12-18 18:52:05] All files in directory: Array
+(
+    [0] => .
+    [1] => ..
+    [2] => chunk_00000.tmp
+    [3] => chunk_00001.tmp
+    [4] => chunk_00002.tmp
+    [5] => chunk_00003.tmp
+    [6] => chunk_00004.tmp
+    [7] => chunk_00005.tmp
+    [8] => chunk_00006.tmp
+    [9] => chunk_00007.tmp
+    [10] => chunk_00008.tmp
+    [11] => chunk_00009.tmp
+    [12] => chunk_00010.tmp
+    [13] => chunk_00011.tmp
+    [14] => chunk_00012.tmp
+    [15] => chunk_00013.tmp
+    [16] => chunk_00014.tmp
+    [17] => chunk_00015.tmp
+    [18] => chunk_00016.tmp
+    [19] => chunk_00017.tmp
+    [20] => chunk_00018.tmp
+    [21] => chunk_00019.tmp
+    [22] => chunk_00020.tmp
+    [23] => chunk_00021.tmp
+    [24] => chunk_00022.tmp
+    [25] => chunk_00023.tmp
+    [26] => chunk_00024.tmp
+    [27] => meta.json
+)
+
+[2025-12-18 18:52:05] Found 25 chunk files
+[2025-12-18 18:52:05] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_185205_OCT_PAYSLIP_2025.pdf
+[2025-12-18 18:52:05] Processing chunk 0: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00000.tmp
+[2025-12-18 18:52:05] Chunk 0: 10581352 bytes, total: 10581352 bytes
+[2025-12-18 18:52:05] Processing chunk 1: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00001.tmp
+[2025-12-18 18:52:05] Chunk 1: 10581352 bytes, total: 21162704 bytes
+[2025-12-18 18:52:05] Processing chunk 2: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00002.tmp
+[2025-12-18 18:52:05] Chunk 2: 10581352 bytes, total: 31744056 bytes
+[2025-12-18 18:52:05] Processing chunk 3: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00003.tmp
+[2025-12-18 18:52:05] Chunk 3: 10581352 bytes, total: 42325408 bytes
+[2025-12-18 18:52:05] Processing chunk 4: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00004.tmp
+[2025-12-18 18:52:05] Chunk 4: 10581352 bytes, total: 52906760 bytes
+[2025-12-18 18:52:05] Processing chunk 5: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00005.tmp
+[2025-12-18 18:52:05] Chunk 5: 10581352 bytes, total: 63488112 bytes
+[2025-12-18 18:52:05] Processing chunk 6: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00006.tmp
+[2025-12-18 18:52:05] Chunk 6: 10581352 bytes, total: 74069464 bytes
+[2025-12-18 18:52:05] Processing chunk 7: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00007.tmp
+[2025-12-18 18:52:05] Chunk 7: 10581352 bytes, total: 84650816 bytes
+[2025-12-18 18:52:05] Processing chunk 8: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00008.tmp
+[2025-12-18 18:52:05] Chunk 8: 10581352 bytes, total: 95232168 bytes
+[2025-12-18 18:52:05] Processing chunk 9: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00009.tmp
+[2025-12-18 18:52:05] Chunk 9: 10581352 bytes, total: 105813520 bytes
+[2025-12-18 18:52:05] Processing chunk 10: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00010.tmp
+[2025-12-18 18:52:05] Chunk 10: 10581352 bytes, total: 116394872 bytes
+[2025-12-18 18:52:05] Processing chunk 11: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00011.tmp
+[2025-12-18 18:52:05] Chunk 11: 10581352 bytes, total: 126976224 bytes
+[2025-12-18 18:52:05] Processing chunk 12: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00012.tmp
+[2025-12-18 18:52:05] Chunk 12: 10581352 bytes, total: 137557576 bytes
+[2025-12-18 18:52:05] Processing chunk 13: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00013.tmp
+[2025-12-18 18:52:05] Chunk 13: 10581352 bytes, total: 148138928 bytes
+[2025-12-18 18:52:05] Processing chunk 14: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00014.tmp
+[2025-12-18 18:52:05] Chunk 14: 10581352 bytes, total: 158720280 bytes
+[2025-12-18 18:52:05] Processing chunk 15: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00015.tmp
+[2025-12-18 18:52:05] Chunk 15: 10581352 bytes, total: 169301632 bytes
+[2025-12-18 18:52:05] Processing chunk 16: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00016.tmp
+[2025-12-18 18:52:05] Chunk 16: 10581352 bytes, total: 179882984 bytes
+[2025-12-18 18:52:05] Processing chunk 17: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00017.tmp
+[2025-12-18 18:52:05] Chunk 17: 10581352 bytes, total: 190464336 bytes
+[2025-12-18 18:52:05] Processing chunk 18: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00018.tmp
+[2025-12-18 18:52:05] Chunk 18: 10581352 bytes, total: 201045688 bytes
+[2025-12-18 18:52:05] Processing chunk 19: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00019.tmp
+[2025-12-18 18:52:05] Chunk 19: 10581352 bytes, total: 211627040 bytes
+[2025-12-18 18:52:05] Processing chunk 20: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00020.tmp
+[2025-12-18 18:52:05] Chunk 20: 10581352 bytes, total: 222208392 bytes
+[2025-12-18 18:52:05] Processing chunk 21: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00021.tmp
+[2025-12-18 18:52:05] Chunk 21: 10581352 bytes, total: 232789744 bytes
+[2025-12-18 18:52:05] Processing chunk 22: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00022.tmp
+[2025-12-18 18:52:05] Chunk 22: 10581352 bytes, total: 243371096 bytes
+[2025-12-18 18:52:05] Processing chunk 23: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00023.tmp
+[2025-12-18 18:52:05] Chunk 23: 10581352 bytes, total: 253952448 bytes
+[2025-12-18 18:52:05] Processing chunk 24: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766082827106_4vu68wgelth/chunk_00024.tmp
+[2025-12-18 18:52:05] Chunk 24: 10581343 bytes, total: 264533791 bytes
+[2025-12-18 18:52:05] Final file created: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_185205_OCT_PAYSLIP_2025.pdf (264533791 bytes)
+[2025-12-18 18:52:05] Database warning: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'uchibada_payslip_db.payslips' doesn't exist
+[2025-12-18 18:52:05] === FINALIZATION SUCCESS ===
+[2025-12-18 19:30:11] === REQUEST START ===
+[2025-12-18 19:30:11] Method: POST
+[2025-12-18 19:30:11] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:30:11] Chunk upload request received
+[2025-12-18 19:30:11] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:30:11] chunkIndex: '0'
+[2025-12-18 19:30:11] totalChunks: '25'
+[2025-12-18 19:30:11] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:30:11] Fallback parse from php://input succeeded: no
+[2025-12-18 19:30:11] Validated: chunk 0 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:30:11] Valid chunk 0/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:30:11] Received chunk size: 10581352 bytes
+[2025-12-18 19:30:11] Chunk 0 saved successfully
+[2025-12-18 19:30:54] === REQUEST START ===
+[2025-12-18 19:30:54] Method: POST
+[2025-12-18 19:30:54] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:30:54] Chunk upload request received
+[2025-12-18 19:30:54] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:30:54] chunkIndex: '1'
+[2025-12-18 19:30:54] totalChunks: '25'
+[2025-12-18 19:30:54] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:30:54] Validated: chunk 1 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:30:54] Valid chunk 1/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:30:54] Received chunk size: 10581352 bytes
+[2025-12-18 19:30:54] Chunk 1 saved successfully
+[2025-12-18 19:31:38] === REQUEST START ===
+[2025-12-18 19:31:38] Method: POST
+[2025-12-18 19:31:38] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:31:38] Chunk upload request received
+[2025-12-18 19:31:38] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:31:38] chunkIndex: '2'
+[2025-12-18 19:31:38] totalChunks: '25'
+[2025-12-18 19:31:38] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:31:38] Validated: chunk 2 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:31:38] Valid chunk 2/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:31:38] Received chunk size: 10581352 bytes
+[2025-12-18 19:31:38] Chunk 2 saved successfully
+[2025-12-18 19:32:19] === REQUEST START ===
+[2025-12-18 19:32:19] Method: POST
+[2025-12-18 19:32:19] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:32:19] Chunk upload request received
+[2025-12-18 19:32:19] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:32:19] chunkIndex: '3'
+[2025-12-18 19:32:19] totalChunks: '25'
+[2025-12-18 19:32:19] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:32:19] Validated: chunk 3 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:32:19] Valid chunk 3/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:32:19] Received chunk size: 10581352 bytes
+[2025-12-18 19:32:19] Chunk 3 saved successfully
+[2025-12-18 19:33:27] === REQUEST START ===
+[2025-12-18 19:33:27] Method: POST
+[2025-12-18 19:33:27] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:33:27] Chunk upload request received
+[2025-12-18 19:33:27] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:33:27] chunkIndex: '4'
+[2025-12-18 19:33:27] totalChunks: '25'
+[2025-12-18 19:33:27] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:33:27] Validated: chunk 4 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:33:27] Valid chunk 4/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:33:27] Received chunk size: 10581352 bytes
+[2025-12-18 19:33:27] Chunk 4 saved successfully
+[2025-12-18 19:34:11] === REQUEST START ===
+[2025-12-18 19:34:11] Method: POST
+[2025-12-18 19:34:11] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:34:11] Chunk upload request received
+[2025-12-18 19:34:11] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:34:11] chunkIndex: '5'
+[2025-12-18 19:34:11] totalChunks: '25'
+[2025-12-18 19:34:11] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:34:11] Validated: chunk 5 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:34:11] Valid chunk 5/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:34:11] Received chunk size: 10581352 bytes
+[2025-12-18 19:34:11] Chunk 5 saved successfully
+[2025-12-18 19:35:01] === REQUEST START ===
+[2025-12-18 19:35:01] Method: POST
+[2025-12-18 19:35:01] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:35:01] Chunk upload request received
+[2025-12-18 19:35:01] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:35:01] chunkIndex: '6'
+[2025-12-18 19:35:01] totalChunks: '25'
+[2025-12-18 19:35:01] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:35:01] Validated: chunk 6 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:35:01] Valid chunk 6/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:35:01] Received chunk size: 10581352 bytes
+[2025-12-18 19:35:01] Chunk 6 saved successfully
+[2025-12-18 19:35:52] === REQUEST START ===
+[2025-12-18 19:35:52] Method: POST
+[2025-12-18 19:35:52] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:35:52] Chunk upload request received
+[2025-12-18 19:35:52] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:35:52] chunkIndex: '7'
+[2025-12-18 19:35:52] totalChunks: '25'
+[2025-12-18 19:35:52] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:35:52] Validated: chunk 7 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:35:52] Valid chunk 7/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:35:52] Received chunk size: 10581352 bytes
+[2025-12-18 19:35:52] Chunk 7 saved successfully
+[2025-12-18 19:36:36] === REQUEST START ===
+[2025-12-18 19:36:36] Method: POST
+[2025-12-18 19:36:36] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:36:36] Chunk upload request received
+[2025-12-18 19:36:36] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:36:36] chunkIndex: '8'
+[2025-12-18 19:36:36] totalChunks: '25'
+[2025-12-18 19:36:36] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:36:36] Validated: chunk 8 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:36:36] Valid chunk 8/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:36:36] Received chunk size: 10581352 bytes
+[2025-12-18 19:36:36] Chunk 8 saved successfully
+[2025-12-18 19:37:17] === REQUEST START ===
+[2025-12-18 19:37:17] Method: POST
+[2025-12-18 19:37:17] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:37:17] Chunk upload request received
+[2025-12-18 19:37:17] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:37:17] chunkIndex: '9'
+[2025-12-18 19:37:17] totalChunks: '25'
+[2025-12-18 19:37:17] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:37:17] Validated: chunk 9 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:37:17] Valid chunk 9/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:37:17] Received chunk size: 10581352 bytes
+[2025-12-18 19:37:17] Chunk 9 saved successfully
+[2025-12-18 19:37:59] === REQUEST START ===
+[2025-12-18 19:37:59] Method: POST
+[2025-12-18 19:37:59] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:37:59] Chunk upload request received
+[2025-12-18 19:37:59] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:37:59] chunkIndex: '10'
+[2025-12-18 19:37:59] totalChunks: '25'
+[2025-12-18 19:37:59] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:37:59] Validated: chunk 10 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:37:59] Valid chunk 10/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:37:59] Received chunk size: 10581352 bytes
+[2025-12-18 19:37:59] Chunk 10 saved successfully
+[2025-12-18 19:38:43] === REQUEST START ===
+[2025-12-18 19:38:43] Method: POST
+[2025-12-18 19:38:43] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:38:43] Chunk upload request received
+[2025-12-18 19:38:43] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:38:43] chunkIndex: '11'
+[2025-12-18 19:38:43] totalChunks: '25'
+[2025-12-18 19:38:43] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:38:43] Validated: chunk 11 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:38:43] Valid chunk 11/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:38:43] Received chunk size: 10581352 bytes
+[2025-12-18 19:38:43] Chunk 11 saved successfully
+[2025-12-18 19:39:25] === REQUEST START ===
+[2025-12-18 19:39:25] Method: POST
+[2025-12-18 19:39:25] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:39:25] Chunk upload request received
+[2025-12-18 19:39:25] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:39:25] chunkIndex: '12'
+[2025-12-18 19:39:25] totalChunks: '25'
+[2025-12-18 19:39:25] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:39:25] Validated: chunk 12 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:39:25] Valid chunk 12/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:39:25] Received chunk size: 10581352 bytes
+[2025-12-18 19:39:25] Chunk 12 saved successfully
+[2025-12-18 19:40:09] === REQUEST START ===
+[2025-12-18 19:40:09] Method: POST
+[2025-12-18 19:40:09] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:40:09] Chunk upload request received
+[2025-12-18 19:40:09] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:40:09] chunkIndex: '13'
+[2025-12-18 19:40:09] totalChunks: '25'
+[2025-12-18 19:40:09] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:40:09] Validated: chunk 13 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:40:09] Valid chunk 13/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:40:09] Received chunk size: 10581352 bytes
+[2025-12-18 19:40:09] Chunk 13 saved successfully
+[2025-12-18 19:40:51] === REQUEST START ===
+[2025-12-18 19:40:51] Method: POST
+[2025-12-18 19:40:51] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:40:51] Chunk upload request received
+[2025-12-18 19:40:51] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:40:51] chunkIndex: '14'
+[2025-12-18 19:40:51] totalChunks: '25'
+[2025-12-18 19:40:51] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:40:51] Validated: chunk 14 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:40:51] Valid chunk 14/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:40:51] Received chunk size: 10581352 bytes
+[2025-12-18 19:40:51] Chunk 14 saved successfully
+[2025-12-18 19:41:37] === REQUEST START ===
+[2025-12-18 19:41:37] Method: POST
+[2025-12-18 19:41:37] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:41:37] Chunk upload request received
+[2025-12-18 19:41:37] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:41:37] chunkIndex: '15'
+[2025-12-18 19:41:37] totalChunks: '25'
+[2025-12-18 19:41:37] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:41:37] Validated: chunk 15 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:41:37] Valid chunk 15/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:41:37] Received chunk size: 10581352 bytes
+[2025-12-18 19:41:37] Chunk 15 saved successfully
+[2025-12-18 19:42:19] === REQUEST START ===
+[2025-12-18 19:42:19] Method: POST
+[2025-12-18 19:42:19] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:42:19] Chunk upload request received
+[2025-12-18 19:42:19] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:42:19] chunkIndex: '16'
+[2025-12-18 19:42:19] totalChunks: '25'
+[2025-12-18 19:42:19] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:42:19] Validated: chunk 16 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:42:19] Valid chunk 16/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:42:19] Received chunk size: 10581352 bytes
+[2025-12-18 19:42:19] Chunk 16 saved successfully
+[2025-12-18 19:43:02] === REQUEST START ===
+[2025-12-18 19:43:02] Method: POST
+[2025-12-18 19:43:02] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:43:02] Chunk upload request received
+[2025-12-18 19:43:02] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:43:02] chunkIndex: '17'
+[2025-12-18 19:43:02] totalChunks: '25'
+[2025-12-18 19:43:02] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:43:02] Validated: chunk 17 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:43:02] Valid chunk 17/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:43:02] Received chunk size: 10581352 bytes
+[2025-12-18 19:43:02] Chunk 17 saved successfully
+[2025-12-18 19:43:51] === REQUEST START ===
+[2025-12-18 19:43:51] Method: POST
+[2025-12-18 19:43:51] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:43:51] Chunk upload request received
+[2025-12-18 19:43:51] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:43:51] chunkIndex: '18'
+[2025-12-18 19:43:51] totalChunks: '25'
+[2025-12-18 19:43:51] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:43:51] Validated: chunk 18 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:43:51] Valid chunk 18/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:43:51] Received chunk size: 10581352 bytes
+[2025-12-18 19:43:51] Chunk 18 saved successfully
+[2025-12-18 19:44:40] === REQUEST START ===
+[2025-12-18 19:44:40] Method: POST
+[2025-12-18 19:44:40] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:44:40] Chunk upload request received
+[2025-12-18 19:44:40] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:44:40] chunkIndex: '19'
+[2025-12-18 19:44:40] totalChunks: '25'
+[2025-12-18 19:44:40] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:44:40] Validated: chunk 19 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:44:40] Valid chunk 19/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:44:40] Received chunk size: 10581352 bytes
+[2025-12-18 19:44:40] Chunk 19 saved successfully
+[2025-12-18 19:45:23] === REQUEST START ===
+[2025-12-18 19:45:23] Method: POST
+[2025-12-18 19:45:23] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:45:23] Chunk upload request received
+[2025-12-18 19:45:23] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:45:23] chunkIndex: '20'
+[2025-12-18 19:45:23] totalChunks: '25'
+[2025-12-18 19:45:23] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:45:23] Validated: chunk 20 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:45:23] Valid chunk 20/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:45:23] Received chunk size: 10581352 bytes
+[2025-12-18 19:45:23] Chunk 20 saved successfully
+[2025-12-18 19:46:06] === REQUEST START ===
+[2025-12-18 19:46:06] Method: POST
+[2025-12-18 19:46:06] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:46:06] Chunk upload request received
+[2025-12-18 19:46:06] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:46:06] chunkIndex: '21'
+[2025-12-18 19:46:06] totalChunks: '25'
+[2025-12-18 19:46:06] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:46:06] Validated: chunk 21 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:46:06] Valid chunk 21/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:46:06] Received chunk size: 10581352 bytes
+[2025-12-18 19:46:06] Chunk 21 saved successfully
+[2025-12-18 19:46:49] === REQUEST START ===
+[2025-12-18 19:46:49] Method: POST
+[2025-12-18 19:46:49] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:46:49] Chunk upload request received
+[2025-12-18 19:46:49] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:46:49] chunkIndex: '22'
+[2025-12-18 19:46:49] totalChunks: '25'
+[2025-12-18 19:46:49] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:46:49] Validated: chunk 22 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:46:49] Valid chunk 22/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:46:49] Received chunk size: 10581352 bytes
+[2025-12-18 19:46:49] Chunk 22 saved successfully
+[2025-12-18 19:47:42] === REQUEST START ===
+[2025-12-18 19:47:42] Method: POST
+[2025-12-18 19:47:42] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:47:42] Chunk upload request received
+[2025-12-18 19:47:42] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:47:42] chunkIndex: '23'
+[2025-12-18 19:47:42] totalChunks: '25'
+[2025-12-18 19:47:42] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:47:42] Validated: chunk 23 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:47:42] Valid chunk 23/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:47:42] Received chunk size: 10581352 bytes
+[2025-12-18 19:47:42] Chunk 23 saved successfully
+[2025-12-18 19:48:38] === REQUEST START ===
+[2025-12-18 19:48:38] Method: POST
+[2025-12-18 19:48:38] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:48:38] Chunk upload request received
+[2025-12-18 19:48:38] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:48:38] chunkIndex: '24'
+[2025-12-18 19:48:38] totalChunks: '25'
+[2025-12-18 19:48:38] uploadId: 'upload_1766086169965_dbxht8k54a5'
+[2025-12-18 19:48:38] Validated: chunk 24 of 25, upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:48:38] Valid chunk 24/25 for upload_id: upload_1766086169965_dbxht8k54a5
+[2025-12-18 19:48:38] Received chunk size: 10581343 bytes
+[2025-12-18 19:48:38] Chunk 24 saved successfully
+[2025-12-18 19:48:38] === REQUEST START ===
+[2025-12-18 19:48:38] Method: POST
+[2025-12-18 19:48:38] POST data keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 19:48:38] Finalizing upload...
+[2025-12-18 19:48:38] Upload ID: upload_1766086169965_dbxht8k54a5, Total chunks: 25
+[2025-12-18 19:48:38] Looking in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/
+[2025-12-18 19:48:38] All files in directory: Array
+(
+    [0] => .
+    [1] => ..
+    [2] => chunk_00000.tmp
+    [3] => chunk_00001.tmp
+    [4] => chunk_00002.tmp
+    [5] => chunk_00003.tmp
+    [6] => chunk_00004.tmp
+    [7] => chunk_00005.tmp
+    [8] => chunk_00006.tmp
+    [9] => chunk_00007.tmp
+    [10] => chunk_00008.tmp
+    [11] => chunk_00009.tmp
+    [12] => chunk_00010.tmp
+    [13] => chunk_00011.tmp
+    [14] => chunk_00012.tmp
+    [15] => chunk_00013.tmp
+    [16] => chunk_00014.tmp
+    [17] => chunk_00015.tmp
+    [18] => chunk_00016.tmp
+    [19] => chunk_00017.tmp
+    [20] => chunk_00018.tmp
+    [21] => chunk_00019.tmp
+    [22] => chunk_00020.tmp
+    [23] => chunk_00021.tmp
+    [24] => chunk_00022.tmp
+    [25] => chunk_00023.tmp
+    [26] => chunk_00024.tmp
+    [27] => meta.json
+)
+
+[2025-12-18 19:48:38] Found 25 chunk files
+[2025-12-18 19:48:38] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_194838_OCT_PAYSLIP_2025.pdf
+[2025-12-18 19:48:38] Processing chunk 0: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00000.tmp
+[2025-12-18 19:48:38] Chunk 0: 10581352 bytes, total: 10581352 bytes
+[2025-12-18 19:48:38] Processing chunk 1: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00001.tmp
+[2025-12-18 19:48:38] Chunk 1: 10581352 bytes, total: 21162704 bytes
+[2025-12-18 19:48:38] Processing chunk 2: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00002.tmp
+[2025-12-18 19:48:38] Chunk 2: 10581352 bytes, total: 31744056 bytes
+[2025-12-18 19:48:38] Processing chunk 3: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00003.tmp
+[2025-12-18 19:48:38] Chunk 3: 10581352 bytes, total: 42325408 bytes
+[2025-12-18 19:48:38] Processing chunk 4: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00004.tmp
+[2025-12-18 19:48:38] Chunk 4: 10581352 bytes, total: 52906760 bytes
+[2025-12-18 19:48:38] Processing chunk 5: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00005.tmp
+[2025-12-18 19:48:38] Chunk 5: 10581352 bytes, total: 63488112 bytes
+[2025-12-18 19:48:38] Processing chunk 6: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00006.tmp
+[2025-12-18 19:48:38] Chunk 6: 10581352 bytes, total: 74069464 bytes
+[2025-12-18 19:48:38] Processing chunk 7: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00007.tmp
+[2025-12-18 19:48:38] Chunk 7: 10581352 bytes, total: 84650816 bytes
+[2025-12-18 19:48:38] Processing chunk 8: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00008.tmp
+[2025-12-18 19:48:38] Chunk 8: 10581352 bytes, total: 95232168 bytes
+[2025-12-18 19:48:38] Processing chunk 9: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00009.tmp
+[2025-12-18 19:48:38] Chunk 9: 10581352 bytes, total: 105813520 bytes
+[2025-12-18 19:48:38] Processing chunk 10: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00010.tmp
+[2025-12-18 19:48:38] Chunk 10: 10581352 bytes, total: 116394872 bytes
+[2025-12-18 19:48:38] Processing chunk 11: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00011.tmp
+[2025-12-18 19:48:38] Chunk 11: 10581352 bytes, total: 126976224 bytes
+[2025-12-18 19:48:38] Processing chunk 12: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00012.tmp
+[2025-12-18 19:48:38] Chunk 12: 10581352 bytes, total: 137557576 bytes
+[2025-12-18 19:48:38] Processing chunk 13: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00013.tmp
+[2025-12-18 19:48:38] Chunk 13: 10581352 bytes, total: 148138928 bytes
+[2025-12-18 19:48:38] Processing chunk 14: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00014.tmp
+[2025-12-18 19:48:38] Chunk 14: 10581352 bytes, total: 158720280 bytes
+[2025-12-18 19:48:38] Processing chunk 15: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00015.tmp
+[2025-12-18 19:48:38] Chunk 15: 10581352 bytes, total: 169301632 bytes
+[2025-12-18 19:48:38] Processing chunk 16: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00016.tmp
+[2025-12-18 19:48:38] Chunk 16: 10581352 bytes, total: 179882984 bytes
+[2025-12-18 19:48:38] Processing chunk 17: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00017.tmp
+[2025-12-18 19:48:39] Chunk 17: 10581352 bytes, total: 190464336 bytes
+[2025-12-18 19:48:39] Processing chunk 18: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00018.tmp
+[2025-12-18 19:48:39] Chunk 18: 10581352 bytes, total: 201045688 bytes
+[2025-12-18 19:48:39] Processing chunk 19: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00019.tmp
+[2025-12-18 19:48:39] Chunk 19: 10581352 bytes, total: 211627040 bytes
+[2025-12-18 19:48:39] Processing chunk 20: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00020.tmp
+[2025-12-18 19:48:39] Chunk 20: 10581352 bytes, total: 222208392 bytes
+[2025-12-18 19:48:39] Processing chunk 21: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00021.tmp
+[2025-12-18 19:48:39] Chunk 21: 10581352 bytes, total: 232789744 bytes
+[2025-12-18 19:48:39] Processing chunk 22: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00022.tmp
+[2025-12-18 19:48:39] Chunk 22: 10581352 bytes, total: 243371096 bytes
+[2025-12-18 19:48:39] Processing chunk 23: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00023.tmp
+[2025-12-18 19:48:39] Chunk 23: 10581352 bytes, total: 253952448 bytes
+[2025-12-18 19:48:39] Processing chunk 24: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766086169965_dbxht8k54a5/chunk_00024.tmp
+[2025-12-18 19:48:39] Chunk 24: 10581343 bytes, total: 264533791 bytes
+[2025-12-18 19:48:39] Final file created: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_194838_OCT_PAYSLIP_2025.pdf (264533791 bytes)
+[2025-12-18 19:51:56] === REQUEST START ===
+[2025-12-18 19:51:56] Method: POST
+[2025-12-18 19:51:56] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:51:56] Chunk upload request received
+[2025-12-18 19:51:56] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:51:56] chunkIndex: '0'
+[2025-12-18 19:51:56] totalChunks: '25'
+[2025-12-18 19:51:56] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:51:56] Fallback parse from php://input succeeded: no
+[2025-12-18 19:51:56] Validated: chunk 0 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:51:56] Valid chunk 0/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:51:56] Received chunk size: 10581352 bytes
+[2025-12-18 19:51:57] Chunk 0 saved successfully
+[2025-12-18 19:52:51] === REQUEST START ===
+[2025-12-18 19:52:51] Method: POST
+[2025-12-18 19:52:51] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:52:51] Chunk upload request received
+[2025-12-18 19:52:51] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:52:51] chunkIndex: '1'
+[2025-12-18 19:52:51] totalChunks: '25'
+[2025-12-18 19:52:51] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:52:51] Validated: chunk 1 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:52:51] Valid chunk 1/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:52:51] Received chunk size: 10581352 bytes
+[2025-12-18 19:52:51] Chunk 1 saved successfully
+[2025-12-18 19:53:46] === REQUEST START ===
+[2025-12-18 19:53:46] Method: POST
+[2025-12-18 19:53:46] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:53:46] Chunk upload request received
+[2025-12-18 19:53:46] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:53:46] chunkIndex: '2'
+[2025-12-18 19:53:46] totalChunks: '25'
+[2025-12-18 19:53:46] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:53:46] Validated: chunk 2 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:53:46] Valid chunk 2/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:53:46] Received chunk size: 10581352 bytes
+[2025-12-18 19:53:46] Chunk 2 saved successfully
+[2025-12-18 19:54:31] === REQUEST START ===
+[2025-12-18 19:54:31] Method: POST
+[2025-12-18 19:54:31] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:54:31] Chunk upload request received
+[2025-12-18 19:54:31] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:54:31] chunkIndex: '3'
+[2025-12-18 19:54:31] totalChunks: '25'
+[2025-12-18 19:54:31] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:54:31] Validated: chunk 3 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:54:31] Valid chunk 3/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:54:31] Received chunk size: 10581352 bytes
+[2025-12-18 19:54:31] Chunk 3 saved successfully
+[2025-12-18 19:55:17] === REQUEST START ===
+[2025-12-18 19:55:17] Method: POST
+[2025-12-18 19:55:17] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:55:17] Chunk upload request received
+[2025-12-18 19:55:17] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:55:17] chunkIndex: '4'
+[2025-12-18 19:55:17] totalChunks: '25'
+[2025-12-18 19:55:17] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:55:17] Validated: chunk 4 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:55:17] Valid chunk 4/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:55:17] Received chunk size: 10581352 bytes
+[2025-12-18 19:55:17] Chunk 4 saved successfully
+[2025-12-18 19:56:10] === REQUEST START ===
+[2025-12-18 19:56:10] Method: POST
+[2025-12-18 19:56:10] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:56:10] Chunk upload request received
+[2025-12-18 19:56:10] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:56:10] chunkIndex: '5'
+[2025-12-18 19:56:10] totalChunks: '25'
+[2025-12-18 19:56:10] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:56:10] Validated: chunk 5 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:56:10] Valid chunk 5/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:56:10] Received chunk size: 10581352 bytes
+[2025-12-18 19:56:10] Chunk 5 saved successfully
+[2025-12-18 19:56:56] === REQUEST START ===
+[2025-12-18 19:56:56] Method: POST
+[2025-12-18 19:56:56] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:56:56] Chunk upload request received
+[2025-12-18 19:56:56] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:56:56] chunkIndex: '6'
+[2025-12-18 19:56:56] totalChunks: '25'
+[2025-12-18 19:56:56] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:56:56] Validated: chunk 6 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:56:56] Valid chunk 6/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:56:56] Received chunk size: 10581352 bytes
+[2025-12-18 19:56:56] Chunk 6 saved successfully
+[2025-12-18 19:57:37] === REQUEST START ===
+[2025-12-18 19:57:37] Method: POST
+[2025-12-18 19:57:37] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:57:37] Chunk upload request received
+[2025-12-18 19:57:37] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:57:37] chunkIndex: '7'
+[2025-12-18 19:57:37] totalChunks: '25'
+[2025-12-18 19:57:37] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:57:37] Validated: chunk 7 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:57:37] Valid chunk 7/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:57:37] Received chunk size: 10581352 bytes
+[2025-12-18 19:57:37] Chunk 7 saved successfully
+[2025-12-18 19:58:25] === REQUEST START ===
+[2025-12-18 19:58:25] Method: POST
+[2025-12-18 19:58:25] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:58:25] Chunk upload request received
+[2025-12-18 19:58:25] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:58:25] chunkIndex: '8'
+[2025-12-18 19:58:25] totalChunks: '25'
+[2025-12-18 19:58:25] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:58:25] Validated: chunk 8 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:58:25] Valid chunk 8/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:58:25] Received chunk size: 10581352 bytes
+[2025-12-18 19:58:25] Chunk 8 saved successfully
+[2025-12-18 19:59:09] === REQUEST START ===
+[2025-12-18 19:59:09] Method: POST
+[2025-12-18 19:59:09] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:59:09] Chunk upload request received
+[2025-12-18 19:59:09] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:59:09] chunkIndex: '9'
+[2025-12-18 19:59:09] totalChunks: '25'
+[2025-12-18 19:59:09] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:59:09] Validated: chunk 9 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:59:09] Valid chunk 9/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:59:09] Received chunk size: 10581352 bytes
+[2025-12-18 19:59:09] Chunk 9 saved successfully
+[2025-12-18 19:59:51] === REQUEST START ===
+[2025-12-18 19:59:51] Method: POST
+[2025-12-18 19:59:51] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:59:51] Chunk upload request received
+[2025-12-18 19:59:51] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 19:59:51] chunkIndex: '10'
+[2025-12-18 19:59:51] totalChunks: '25'
+[2025-12-18 19:59:51] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 19:59:51] Validated: chunk 10 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:59:51] Valid chunk 10/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 19:59:51] Received chunk size: 10581352 bytes
+[2025-12-18 19:59:51] Chunk 10 saved successfully
+[2025-12-18 20:00:33] === REQUEST START ===
+[2025-12-18 20:00:33] Method: POST
+[2025-12-18 20:00:33] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:00:33] Chunk upload request received
+[2025-12-18 20:00:33] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:00:33] chunkIndex: '11'
+[2025-12-18 20:00:33] totalChunks: '25'
+[2025-12-18 20:00:33] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:00:33] Validated: chunk 11 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:00:33] Valid chunk 11/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:00:33] Received chunk size: 10581352 bytes
+[2025-12-18 20:00:33] Chunk 11 saved successfully
+[2025-12-18 20:01:30] === REQUEST START ===
+[2025-12-18 20:01:30] Method: POST
+[2025-12-18 20:01:30] POST data keys: 
+[2025-12-18 20:02:13] === REQUEST START ===
+[2025-12-18 20:02:13] Method: POST
+[2025-12-18 20:02:13] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:02:13] Chunk upload request received
+[2025-12-18 20:02:13] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:02:13] chunkIndex: '12'
+[2025-12-18 20:02:13] totalChunks: '25'
+[2025-12-18 20:02:13] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:02:13] Validated: chunk 12 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:02:13] Valid chunk 12/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:02:13] Received chunk size: 10581352 bytes
+[2025-12-18 20:02:13] Chunk 12 saved successfully
+[2025-12-18 20:02:53] === REQUEST START ===
+[2025-12-18 20:02:53] Method: POST
+[2025-12-18 20:02:53] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:02:53] Chunk upload request received
+[2025-12-18 20:02:53] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:02:53] chunkIndex: '13'
+[2025-12-18 20:02:53] totalChunks: '25'
+[2025-12-18 20:02:53] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:02:53] Validated: chunk 13 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:02:53] Valid chunk 13/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:02:53] Received chunk size: 10581352 bytes
+[2025-12-18 20:02:53] Chunk 13 saved successfully
+[2025-12-18 20:03:33] === REQUEST START ===
+[2025-12-18 20:03:33] Method: POST
+[2025-12-18 20:03:33] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:03:33] Chunk upload request received
+[2025-12-18 20:03:33] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:03:33] chunkIndex: '14'
+[2025-12-18 20:03:33] totalChunks: '25'
+[2025-12-18 20:03:33] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:03:33] Validated: chunk 14 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:03:33] Valid chunk 14/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:03:33] Received chunk size: 10581352 bytes
+[2025-12-18 20:03:33] Chunk 14 saved successfully
+[2025-12-18 20:04:13] === REQUEST START ===
+[2025-12-18 20:04:13] Method: POST
+[2025-12-18 20:04:13] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:04:13] Chunk upload request received
+[2025-12-18 20:04:13] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:04:13] chunkIndex: '15'
+[2025-12-18 20:04:13] totalChunks: '25'
+[2025-12-18 20:04:13] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:04:13] Validated: chunk 15 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:04:13] Valid chunk 15/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:04:13] Received chunk size: 10581352 bytes
+[2025-12-18 20:04:13] Chunk 15 saved successfully
+[2025-12-18 20:04:57] === REQUEST START ===
+[2025-12-18 20:04:57] Method: POST
+[2025-12-18 20:04:57] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:04:57] Chunk upload request received
+[2025-12-18 20:04:57] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:04:57] chunkIndex: '16'
+[2025-12-18 20:04:57] totalChunks: '25'
+[2025-12-18 20:04:57] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:04:57] Validated: chunk 16 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:04:57] Valid chunk 16/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:04:57] Received chunk size: 10581352 bytes
+[2025-12-18 20:04:57] Chunk 16 saved successfully
+[2025-12-18 20:05:48] === REQUEST START ===
+[2025-12-18 20:05:48] Method: POST
+[2025-12-18 20:05:48] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:05:48] Chunk upload request received
+[2025-12-18 20:05:48] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:05:48] chunkIndex: '17'
+[2025-12-18 20:05:48] totalChunks: '25'
+[2025-12-18 20:05:48] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:05:48] Validated: chunk 17 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:05:48] Valid chunk 17/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:05:48] Received chunk size: 10581352 bytes
+[2025-12-18 20:05:48] Chunk 17 saved successfully
+[2025-12-18 20:06:39] === REQUEST START ===
+[2025-12-18 20:06:39] Method: POST
+[2025-12-18 20:06:39] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:06:39] Chunk upload request received
+[2025-12-18 20:06:39] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:06:39] chunkIndex: '18'
+[2025-12-18 20:06:39] totalChunks: '25'
+[2025-12-18 20:06:39] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:06:39] Validated: chunk 18 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:06:39] Valid chunk 18/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:06:39] Received chunk size: 10581352 bytes
+[2025-12-18 20:06:39] Chunk 18 saved successfully
+[2025-12-18 20:07:24] === REQUEST START ===
+[2025-12-18 20:07:24] Method: POST
+[2025-12-18 20:07:24] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:07:24] Chunk upload request received
+[2025-12-18 20:07:24] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:07:24] chunkIndex: '19'
+[2025-12-18 20:07:24] totalChunks: '25'
+[2025-12-18 20:07:24] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:07:24] Validated: chunk 19 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:07:24] Valid chunk 19/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:07:24] Received chunk size: 10581352 bytes
+[2025-12-18 20:07:24] Chunk 19 saved successfully
+[2025-12-18 20:08:07] === REQUEST START ===
+[2025-12-18 20:08:07] Method: POST
+[2025-12-18 20:08:07] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:08:07] Chunk upload request received
+[2025-12-18 20:08:07] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:08:07] chunkIndex: '20'
+[2025-12-18 20:08:07] totalChunks: '25'
+[2025-12-18 20:08:07] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:08:07] Validated: chunk 20 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:08:07] Valid chunk 20/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:08:07] Received chunk size: 10581352 bytes
+[2025-12-18 20:08:07] Chunk 20 saved successfully
+[2025-12-18 20:08:48] === REQUEST START ===
+[2025-12-18 20:08:48] Method: POST
+[2025-12-18 20:08:48] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:08:48] Chunk upload request received
+[2025-12-18 20:08:48] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:08:48] chunkIndex: '21'
+[2025-12-18 20:08:48] totalChunks: '25'
+[2025-12-18 20:08:48] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:08:48] Validated: chunk 21 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:08:48] Valid chunk 21/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:08:48] Received chunk size: 10581352 bytes
+[2025-12-18 20:08:48] Chunk 21 saved successfully
+[2025-12-18 20:09:28] === REQUEST START ===
+[2025-12-18 20:09:28] Method: POST
+[2025-12-18 20:09:28] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:09:28] Chunk upload request received
+[2025-12-18 20:09:28] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:09:28] chunkIndex: '22'
+[2025-12-18 20:09:28] totalChunks: '25'
+[2025-12-18 20:09:28] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:09:28] Validated: chunk 22 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:09:28] Valid chunk 22/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:09:28] Received chunk size: 10581352 bytes
+[2025-12-18 20:09:28] Chunk 22 saved successfully
+[2025-12-18 20:10:11] === REQUEST START ===
+[2025-12-18 20:10:11] Method: POST
+[2025-12-18 20:10:11] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:10:11] Chunk upload request received
+[2025-12-18 20:10:11] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:10:11] chunkIndex: '23'
+[2025-12-18 20:10:11] totalChunks: '25'
+[2025-12-18 20:10:11] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:10:11] Validated: chunk 23 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:10:11] Valid chunk 23/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:10:11] Received chunk size: 10581352 bytes
+[2025-12-18 20:10:11] Chunk 23 saved successfully
+[2025-12-18 20:10:55] === REQUEST START ===
+[2025-12-18 20:10:55] Method: POST
+[2025-12-18 20:10:55] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:10:55] Chunk upload request received
+[2025-12-18 20:10:55] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:10:55] chunkIndex: '24'
+[2025-12-18 20:10:55] totalChunks: '25'
+[2025-12-18 20:10:55] uploadId: 'upload_1766087466207_k3n95635sw'
+[2025-12-18 20:10:55] Validated: chunk 24 of 25, upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:10:55] Valid chunk 24/25 for upload_id: upload_1766087466207_k3n95635sw
+[2025-12-18 20:10:55] Received chunk size: 10581343 bytes
+[2025-12-18 20:10:55] Chunk 24 saved successfully
+[2025-12-18 20:10:55] === REQUEST START ===
+[2025-12-18 20:10:55] Method: POST
+[2025-12-18 20:10:55] POST data keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 20:10:55] Finalizing upload...
+[2025-12-18 20:10:55] Upload ID: upload_1766087466207_k3n95635sw, Total chunks: 25
+[2025-12-18 20:10:55] Looking in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/
+[2025-12-18 20:10:55] All files in directory: Array
+(
+    [0] => .
+    [1] => ..
+    [2] => chunk_00000.tmp
+    [3] => chunk_00001.tmp
+    [4] => chunk_00002.tmp
+    [5] => chunk_00003.tmp
+    [6] => chunk_00004.tmp
+    [7] => chunk_00005.tmp
+    [8] => chunk_00006.tmp
+    [9] => chunk_00007.tmp
+    [10] => chunk_00008.tmp
+    [11] => chunk_00009.tmp
+    [12] => chunk_00010.tmp
+    [13] => chunk_00011.tmp
+    [14] => chunk_00012.tmp
+    [15] => chunk_00013.tmp
+    [16] => chunk_00014.tmp
+    [17] => chunk_00015.tmp
+    [18] => chunk_00016.tmp
+    [19] => chunk_00017.tmp
+    [20] => chunk_00018.tmp
+    [21] => chunk_00019.tmp
+    [22] => chunk_00020.tmp
+    [23] => chunk_00021.tmp
+    [24] => chunk_00022.tmp
+    [25] => chunk_00023.tmp
+    [26] => chunk_00024.tmp
+    [27] => meta.json
+)
+
+[2025-12-18 20:10:55] Found 25 chunk files
+[2025-12-18 20:10:55] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_201055_OCT_PAYSLIP_2025.pdf
+[2025-12-18 20:10:55] Processing chunk 0: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00000.tmp
+[2025-12-18 20:10:55] Chunk 0: 10581352 bytes, total: 10581352 bytes
+[2025-12-18 20:10:55] Processing chunk 1: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00001.tmp
+[2025-12-18 20:10:55] Chunk 1: 10581352 bytes, total: 21162704 bytes
+[2025-12-18 20:10:55] Processing chunk 2: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00002.tmp
+[2025-12-18 20:10:55] Chunk 2: 10581352 bytes, total: 31744056 bytes
+[2025-12-18 20:10:55] Processing chunk 3: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00003.tmp
+[2025-12-18 20:10:55] Chunk 3: 10581352 bytes, total: 42325408 bytes
+[2025-12-18 20:10:55] Processing chunk 4: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00004.tmp
+[2025-12-18 20:10:55] Chunk 4: 10581352 bytes, total: 52906760 bytes
+[2025-12-18 20:10:55] Processing chunk 5: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00005.tmp
+[2025-12-18 20:10:55] Chunk 5: 10581352 bytes, total: 63488112 bytes
+[2025-12-18 20:10:55] Processing chunk 6: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00006.tmp
+[2025-12-18 20:10:55] Chunk 6: 10581352 bytes, total: 74069464 bytes
+[2025-12-18 20:10:55] Processing chunk 7: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00007.tmp
+[2025-12-18 20:10:55] Chunk 7: 10581352 bytes, total: 84650816 bytes
+[2025-12-18 20:10:55] Processing chunk 8: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00008.tmp
+[2025-12-18 20:10:55] Chunk 8: 10581352 bytes, total: 95232168 bytes
+[2025-12-18 20:10:55] Processing chunk 9: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00009.tmp
+[2025-12-18 20:10:55] Chunk 9: 10581352 bytes, total: 105813520 bytes
+[2025-12-18 20:10:55] Processing chunk 10: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00010.tmp
+[2025-12-18 20:10:55] Chunk 10: 10581352 bytes, total: 116394872 bytes
+[2025-12-18 20:10:55] Processing chunk 11: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00011.tmp
+[2025-12-18 20:10:55] Chunk 11: 10581352 bytes, total: 126976224 bytes
+[2025-12-18 20:10:55] Processing chunk 12: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00012.tmp
+[2025-12-18 20:10:55] Chunk 12: 10581352 bytes, total: 137557576 bytes
+[2025-12-18 20:10:55] Processing chunk 13: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00013.tmp
+[2025-12-18 20:10:55] Chunk 13: 10581352 bytes, total: 148138928 bytes
+[2025-12-18 20:10:55] Processing chunk 14: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00014.tmp
+[2025-12-18 20:10:55] Chunk 14: 10581352 bytes, total: 158720280 bytes
+[2025-12-18 20:10:55] Processing chunk 15: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00015.tmp
+[2025-12-18 20:10:55] Chunk 15: 10581352 bytes, total: 169301632 bytes
+[2025-12-18 20:10:55] Processing chunk 16: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00016.tmp
+[2025-12-18 20:10:55] Chunk 16: 10581352 bytes, total: 179882984 bytes
+[2025-12-18 20:10:55] Processing chunk 17: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00017.tmp
+[2025-12-18 20:10:56] Chunk 17: 10581352 bytes, total: 190464336 bytes
+[2025-12-18 20:10:56] Processing chunk 18: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00018.tmp
+[2025-12-18 20:10:56] Chunk 18: 10581352 bytes, total: 201045688 bytes
+[2025-12-18 20:10:56] Processing chunk 19: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00019.tmp
+[2025-12-18 20:10:56] Chunk 19: 10581352 bytes, total: 211627040 bytes
+[2025-12-18 20:10:56] Processing chunk 20: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00020.tmp
+[2025-12-18 20:10:56] Chunk 20: 10581352 bytes, total: 222208392 bytes
+[2025-12-18 20:10:56] Processing chunk 21: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00021.tmp
+[2025-12-18 20:10:56] Chunk 21: 10581352 bytes, total: 232789744 bytes
+[2025-12-18 20:10:56] Processing chunk 22: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00022.tmp
+[2025-12-18 20:10:56] Chunk 22: 10581352 bytes, total: 243371096 bytes
+[2025-12-18 20:10:56] Processing chunk 23: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00023.tmp
+[2025-12-18 20:10:56] Chunk 23: 10581352 bytes, total: 253952448 bytes
+[2025-12-18 20:10:56] Processing chunk 24: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766087466207_k3n95635sw/chunk_00024.tmp
+[2025-12-18 20:10:56] Chunk 24: 10581343 bytes, total: 264533791 bytes
+[2025-12-18 20:10:56] Final file created: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_201055_OCT_PAYSLIP_2025.pdf (264533791 bytes)
+[2025-12-18 20:26:23] === REQUEST START ===
+[2025-12-18 20:26:23] Method: POST
+[2025-12-18 20:26:23] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:26:23] Chunk upload request received
+[2025-12-18 20:26:23] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:26:23] chunkIndex: '0'
+[2025-12-18 20:26:23] totalChunks: '25'
+[2025-12-18 20:26:23] uploadId: 'upload_1766089485851_2yr4cf2la3y'
+[2025-12-18 20:26:23] Fallback parse from php://input succeeded: no
+[2025-12-18 20:26:23] Validated: chunk 0 of 25, upload_id: upload_1766089485851_2yr4cf2la3y
+[2025-12-18 20:26:23] Valid chunk 0/25 for upload_id: upload_1766089485851_2yr4cf2la3y
+[2025-12-18 20:26:23] Received chunk size: 10581352 bytes
+[2025-12-18 20:26:23] Chunk 0 saved successfully
+[2025-12-18 20:27:15] === REQUEST START ===
+[2025-12-18 20:27:15] Method: POST
+[2025-12-18 20:27:15] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:27:15] Chunk upload request received
+[2025-12-18 20:27:15] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:27:15] chunkIndex: '0'
+[2025-12-18 20:27:15] totalChunks: '25'
+[2025-12-18 20:27:15] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:27:15] Fallback parse from php://input succeeded: no
+[2025-12-18 20:27:15] Validated: chunk 0 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:27:15] Valid chunk 0/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:27:15] Received chunk size: 10581352 bytes
+[2025-12-18 20:27:15] Chunk 0 saved successfully
+[2025-12-18 20:27:56] === REQUEST START ===
+[2025-12-18 20:27:56] Method: POST
+[2025-12-18 20:27:56] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:27:56] Chunk upload request received
+[2025-12-18 20:27:56] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:27:56] chunkIndex: '1'
+[2025-12-18 20:27:56] totalChunks: '25'
+[2025-12-18 20:27:56] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:27:56] Validated: chunk 1 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:27:56] Valid chunk 1/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:27:56] Received chunk size: 10581352 bytes
+[2025-12-18 20:27:56] Chunk 1 saved successfully
+[2025-12-18 20:28:38] === REQUEST START ===
+[2025-12-18 20:28:38] Method: POST
+[2025-12-18 20:28:38] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:28:38] Chunk upload request received
+[2025-12-18 20:28:38] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:28:38] chunkIndex: '2'
+[2025-12-18 20:28:38] totalChunks: '25'
+[2025-12-18 20:28:38] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:28:38] Validated: chunk 2 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:28:38] Valid chunk 2/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:28:38] Received chunk size: 10581352 bytes
+[2025-12-18 20:28:38] Chunk 2 saved successfully
+[2025-12-18 20:29:24] === REQUEST START ===
+[2025-12-18 20:29:24] Method: POST
+[2025-12-18 20:29:24] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:29:24] Chunk upload request received
+[2025-12-18 20:29:24] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:29:24] chunkIndex: '3'
+[2025-12-18 20:29:24] totalChunks: '25'
+[2025-12-18 20:29:24] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:29:24] Validated: chunk 3 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:29:24] Valid chunk 3/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:29:24] Received chunk size: 10581352 bytes
+[2025-12-18 20:29:24] Chunk 3 saved successfully
+[2025-12-18 20:30:12] === REQUEST START ===
+[2025-12-18 20:30:12] Method: POST
+[2025-12-18 20:30:12] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:30:12] Chunk upload request received
+[2025-12-18 20:30:12] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:30:12] chunkIndex: '4'
+[2025-12-18 20:30:12] totalChunks: '25'
+[2025-12-18 20:30:12] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:30:12] Validated: chunk 4 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:30:12] Valid chunk 4/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:30:12] Received chunk size: 10581352 bytes
+[2025-12-18 20:30:12] Chunk 4 saved successfully
+[2025-12-18 20:30:55] === REQUEST START ===
+[2025-12-18 20:30:55] Method: POST
+[2025-12-18 20:30:55] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:30:55] Chunk upload request received
+[2025-12-18 20:30:55] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:30:55] chunkIndex: '5'
+[2025-12-18 20:30:55] totalChunks: '25'
+[2025-12-18 20:30:55] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:30:55] Validated: chunk 5 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:30:55] Valid chunk 5/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:30:55] Received chunk size: 10581352 bytes
+[2025-12-18 20:30:55] Chunk 5 saved successfully
+[2025-12-18 20:31:37] === REQUEST START ===
+[2025-12-18 20:31:37] Method: POST
+[2025-12-18 20:31:37] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:31:37] Chunk upload request received
+[2025-12-18 20:31:37] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:31:37] chunkIndex: '6'
+[2025-12-18 20:31:37] totalChunks: '25'
+[2025-12-18 20:31:37] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:31:37] Validated: chunk 6 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:31:37] Valid chunk 6/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:31:37] Received chunk size: 10581352 bytes
+[2025-12-18 20:31:37] Chunk 6 saved successfully
+[2025-12-18 20:32:27] === REQUEST START ===
+[2025-12-18 20:32:27] Method: POST
+[2025-12-18 20:32:27] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:32:27] Chunk upload request received
+[2025-12-18 20:32:27] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:32:27] chunkIndex: '7'
+[2025-12-18 20:32:27] totalChunks: '25'
+[2025-12-18 20:32:27] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:32:27] Validated: chunk 7 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:32:27] Valid chunk 7/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:32:27] Received chunk size: 10581352 bytes
+[2025-12-18 20:32:27] Chunk 7 saved successfully
+[2025-12-18 20:33:13] === REQUEST START ===
+[2025-12-18 20:33:13] Method: POST
+[2025-12-18 20:33:13] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:33:13] Chunk upload request received
+[2025-12-18 20:33:13] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:33:13] chunkIndex: '8'
+[2025-12-18 20:33:13] totalChunks: '25'
+[2025-12-18 20:33:13] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:33:13] Validated: chunk 8 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:33:13] Valid chunk 8/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:33:13] Received chunk size: 10581352 bytes
+[2025-12-18 20:33:13] Chunk 8 saved successfully
+[2025-12-18 20:33:55] === REQUEST START ===
+[2025-12-18 20:33:55] Method: POST
+[2025-12-18 20:33:55] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:33:55] Chunk upload request received
+[2025-12-18 20:33:55] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:33:55] chunkIndex: '9'
+[2025-12-18 20:33:55] totalChunks: '25'
+[2025-12-18 20:33:55] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:33:55] Validated: chunk 9 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:33:55] Valid chunk 9/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:33:55] Received chunk size: 10581352 bytes
+[2025-12-18 20:33:55] Chunk 9 saved successfully
+[2025-12-18 20:34:38] === REQUEST START ===
+[2025-12-18 20:34:38] Method: POST
+[2025-12-18 20:34:38] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:34:38] Chunk upload request received
+[2025-12-18 20:34:38] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:34:38] chunkIndex: '10'
+[2025-12-18 20:34:38] totalChunks: '25'
+[2025-12-18 20:34:38] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:34:38] Validated: chunk 10 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:34:38] Valid chunk 10/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:34:38] Received chunk size: 10581352 bytes
+[2025-12-18 20:34:38] Chunk 10 saved successfully
+[2025-12-18 20:35:22] === REQUEST START ===
+[2025-12-18 20:35:22] Method: POST
+[2025-12-18 20:35:22] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:35:22] Chunk upload request received
+[2025-12-18 20:35:22] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:35:22] chunkIndex: '11'
+[2025-12-18 20:35:22] totalChunks: '25'
+[2025-12-18 20:35:22] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:35:22] Validated: chunk 11 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:35:22] Valid chunk 11/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:35:22] Received chunk size: 10581352 bytes
+[2025-12-18 20:35:22] Chunk 11 saved successfully
+[2025-12-18 20:36:04] === REQUEST START ===
+[2025-12-18 20:36:04] Method: POST
+[2025-12-18 20:36:04] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:36:04] Chunk upload request received
+[2025-12-18 20:36:04] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:36:04] chunkIndex: '12'
+[2025-12-18 20:36:04] totalChunks: '25'
+[2025-12-18 20:36:04] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:36:04] Validated: chunk 12 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:36:04] Valid chunk 12/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:36:04] Received chunk size: 10581352 bytes
+[2025-12-18 20:36:04] Chunk 12 saved successfully
+[2025-12-18 20:36:47] === REQUEST START ===
+[2025-12-18 20:36:47] Method: POST
+[2025-12-18 20:36:47] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:36:47] Chunk upload request received
+[2025-12-18 20:36:47] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:36:47] chunkIndex: '13'
+[2025-12-18 20:36:47] totalChunks: '25'
+[2025-12-18 20:36:47] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:36:47] Validated: chunk 13 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:36:47] Valid chunk 13/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:36:47] Received chunk size: 10581352 bytes
+[2025-12-18 20:36:47] Chunk 13 saved successfully
+[2025-12-18 20:37:32] === REQUEST START ===
+[2025-12-18 20:37:32] Method: POST
+[2025-12-18 20:37:32] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:37:32] Chunk upload request received
+[2025-12-18 20:37:32] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:37:32] chunkIndex: '14'
+[2025-12-18 20:37:32] totalChunks: '25'
+[2025-12-18 20:37:32] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:37:32] Validated: chunk 14 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:37:32] Valid chunk 14/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:37:32] Received chunk size: 10581352 bytes
+[2025-12-18 20:37:32] Chunk 14 saved successfully
+[2025-12-18 20:38:14] === REQUEST START ===
+[2025-12-18 20:38:14] Method: POST
+[2025-12-18 20:38:14] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:38:14] Chunk upload request received
+[2025-12-18 20:38:14] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:38:14] chunkIndex: '15'
+[2025-12-18 20:38:14] totalChunks: '25'
+[2025-12-18 20:38:14] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:38:14] Validated: chunk 15 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:38:14] Valid chunk 15/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:38:14] Received chunk size: 10581352 bytes
+[2025-12-18 20:38:14] Chunk 15 saved successfully
+[2025-12-18 20:38:57] === REQUEST START ===
+[2025-12-18 20:38:57] Method: POST
+[2025-12-18 20:38:57] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:38:57] Chunk upload request received
+[2025-12-18 20:38:57] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:38:57] chunkIndex: '16'
+[2025-12-18 20:38:57] totalChunks: '25'
+[2025-12-18 20:38:57] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:38:57] Validated: chunk 16 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:38:57] Valid chunk 16/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:38:57] Received chunk size: 10581352 bytes
+[2025-12-18 20:38:57] Chunk 16 saved successfully
+[2025-12-18 20:39:41] === REQUEST START ===
+[2025-12-18 20:39:41] Method: POST
+[2025-12-18 20:39:41] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:39:41] Chunk upload request received
+[2025-12-18 20:39:41] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:39:41] chunkIndex: '17'
+[2025-12-18 20:39:41] totalChunks: '25'
+[2025-12-18 20:39:41] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:39:41] Validated: chunk 17 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:39:41] Valid chunk 17/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:39:41] Received chunk size: 10581352 bytes
+[2025-12-18 20:39:41] Chunk 17 saved successfully
+[2025-12-18 20:40:23] === REQUEST START ===
+[2025-12-18 20:40:23] Method: POST
+[2025-12-18 20:40:23] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:40:23] Chunk upload request received
+[2025-12-18 20:40:23] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:40:23] chunkIndex: '18'
+[2025-12-18 20:40:23] totalChunks: '25'
+[2025-12-18 20:40:23] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:40:23] Validated: chunk 18 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:40:23] Valid chunk 18/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:40:23] Received chunk size: 10581352 bytes
+[2025-12-18 20:40:23] Chunk 18 saved successfully
+[2025-12-18 20:41:06] === REQUEST START ===
+[2025-12-18 20:41:06] Method: POST
+[2025-12-18 20:41:06] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:41:06] Chunk upload request received
+[2025-12-18 20:41:06] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:41:06] chunkIndex: '19'
+[2025-12-18 20:41:06] totalChunks: '25'
+[2025-12-18 20:41:06] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:41:06] Validated: chunk 19 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:41:06] Valid chunk 19/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:41:06] Received chunk size: 10581352 bytes
+[2025-12-18 20:41:06] Chunk 19 saved successfully
+[2025-12-18 20:41:48] === REQUEST START ===
+[2025-12-18 20:41:48] Method: POST
+[2025-12-18 20:41:48] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:41:48] Chunk upload request received
+[2025-12-18 20:41:48] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:41:48] chunkIndex: '20'
+[2025-12-18 20:41:48] totalChunks: '25'
+[2025-12-18 20:41:48] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:41:48] Validated: chunk 20 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:41:48] Valid chunk 20/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:41:48] Received chunk size: 10581352 bytes
+[2025-12-18 20:41:48] Chunk 20 saved successfully
+[2025-12-18 20:42:30] === REQUEST START ===
+[2025-12-18 20:42:30] Method: POST
+[2025-12-18 20:42:30] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:42:30] Chunk upload request received
+[2025-12-18 20:42:30] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:42:30] chunkIndex: '21'
+[2025-12-18 20:42:30] totalChunks: '25'
+[2025-12-18 20:42:30] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:42:30] Validated: chunk 21 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:42:30] Valid chunk 21/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:42:30] Received chunk size: 10581352 bytes
+[2025-12-18 20:42:30] Chunk 21 saved successfully
+[2025-12-18 20:43:12] === REQUEST START ===
+[2025-12-18 20:43:12] Method: POST
+[2025-12-18 20:43:12] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:43:12] Chunk upload request received
+[2025-12-18 20:43:12] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:43:12] chunkIndex: '22'
+[2025-12-18 20:43:12] totalChunks: '25'
+[2025-12-18 20:43:12] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:43:12] Validated: chunk 22 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:43:12] Valid chunk 22/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:43:12] Received chunk size: 10581352 bytes
+[2025-12-18 20:43:12] Chunk 22 saved successfully
+[2025-12-18 20:43:55] === REQUEST START ===
+[2025-12-18 20:43:55] Method: POST
+[2025-12-18 20:43:55] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:43:55] Chunk upload request received
+[2025-12-18 20:43:55] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:43:55] chunkIndex: '23'
+[2025-12-18 20:43:55] totalChunks: '25'
+[2025-12-18 20:43:55] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:43:55] Validated: chunk 23 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:43:55] Valid chunk 23/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:43:55] Received chunk size: 10581352 bytes
+[2025-12-18 20:43:55] Chunk 23 saved successfully
+[2025-12-18 20:44:40] === REQUEST START ===
+[2025-12-18 20:44:40] Method: POST
+[2025-12-18 20:44:40] POST data keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:44:40] Chunk upload request received
+[2025-12-18 20:44:40] Raw POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 20:44:40] chunkIndex: '24'
+[2025-12-18 20:44:40] totalChunks: '25'
+[2025-12-18 20:44:40] uploadId: 'upload_1766089592745_rowo7suz49'
+[2025-12-18 20:44:40] Validated: chunk 24 of 25, upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:44:40] Valid chunk 24/25 for upload_id: upload_1766089592745_rowo7suz49
+[2025-12-18 20:44:40] Received chunk size: 10581343 bytes
+[2025-12-18 20:44:40] Chunk 24 saved successfully
+[2025-12-18 20:44:40] === REQUEST START ===
+[2025-12-18 20:44:40] Method: POST
+[2025-12-18 20:44:40] POST data keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 20:44:40] Finalizing upload...
+[2025-12-18 20:54:15] === REQUEST START ===
+[2025-12-18 20:54:15] Method: POST
+[2025-12-18 20:54:15] Chunk upload request received
+[2025-12-18 20:54:15] Saving chunk 0/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:55:00] === REQUEST START ===
+[2025-12-18 20:55:00] Method: POST
+[2025-12-18 20:55:00] Chunk upload request received
+[2025-12-18 20:55:00] Saving chunk 1/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:55:45] === REQUEST START ===
+[2025-12-18 20:55:45] Method: POST
+[2025-12-18 20:55:45] Chunk upload request received
+[2025-12-18 20:55:45] Saving chunk 2/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:56:32] === REQUEST START ===
+[2025-12-18 20:56:32] Method: POST
+[2025-12-18 20:56:32] Chunk upload request received
+[2025-12-18 20:56:32] Saving chunk 3/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:57:19] === REQUEST START ===
+[2025-12-18 20:57:19] Method: POST
+[2025-12-18 20:57:19] Chunk upload request received
+[2025-12-18 20:57:19] Saving chunk 4/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:58:03] === REQUEST START ===
+[2025-12-18 20:58:03] Method: POST
+[2025-12-18 20:58:03] Chunk upload request received
+[2025-12-18 20:58:03] Saving chunk 5/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:58:49] === REQUEST START ===
+[2025-12-18 20:58:49] Method: POST
+[2025-12-18 20:58:49] Chunk upload request received
+[2025-12-18 20:58:49] Saving chunk 6/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 20:59:34] === REQUEST START ===
+[2025-12-18 20:59:34] Method: POST
+[2025-12-18 20:59:34] Chunk upload request received
+[2025-12-18 20:59:34] Saving chunk 7/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:00:44] === REQUEST START ===
+[2025-12-18 21:00:44] Method: POST
+[2025-12-18 21:00:44] Chunk upload request received
+[2025-12-18 21:00:44] Saving chunk 8/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:01:37] === REQUEST START ===
+[2025-12-18 21:01:37] Method: POST
+[2025-12-18 21:02:26] === REQUEST START ===
+[2025-12-18 21:02:26] Method: POST
+[2025-12-18 21:02:26] Chunk upload request received
+[2025-12-18 21:02:26] Saving chunk 9/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:03:20] === REQUEST START ===
+[2025-12-18 21:03:20] Method: POST
+[2025-12-18 21:03:20] Chunk upload request received
+[2025-12-18 21:03:20] Saving chunk 10/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:04:04] === REQUEST START ===
+[2025-12-18 21:04:04] Method: POST
+[2025-12-18 21:04:04] Chunk upload request received
+[2025-12-18 21:04:04] Saving chunk 11/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:04:56] === REQUEST START ===
+[2025-12-18 21:04:56] Method: POST
+[2025-12-18 21:04:56] Chunk upload request received
+[2025-12-18 21:04:56] Saving chunk 12/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:05:38] === REQUEST START ===
+[2025-12-18 21:05:38] Method: POST
+[2025-12-18 21:05:38] Chunk upload request received
+[2025-12-18 21:05:38] Saving chunk 13/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:06:21] === REQUEST START ===
+[2025-12-18 21:06:21] Method: POST
+[2025-12-18 21:06:21] Chunk upload request received
+[2025-12-18 21:06:21] Saving chunk 14/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:07:23] === REQUEST START ===
+[2025-12-18 21:07:23] Method: POST
+[2025-12-18 21:07:23] Chunk upload request received
+[2025-12-18 21:07:23] Saving chunk 15/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:08:08] === REQUEST START ===
+[2025-12-18 21:08:08] Method: POST
+[2025-12-18 21:08:08] Chunk upload request received
+[2025-12-18 21:08:08] Saving chunk 16/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:08:51] === REQUEST START ===
+[2025-12-18 21:08:51] Method: POST
+[2025-12-18 21:08:51] Chunk upload request received
+[2025-12-18 21:08:51] Saving chunk 17/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:09:33] === REQUEST START ===
+[2025-12-18 21:09:33] Method: POST
+[2025-12-18 21:09:33] Chunk upload request received
+[2025-12-18 21:09:33] Saving chunk 18/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:10:14] === REQUEST START ===
+[2025-12-18 21:10:14] Method: POST
+[2025-12-18 21:10:14] Chunk upload request received
+[2025-12-18 21:10:14] Saving chunk 19/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:10:56] === REQUEST START ===
+[2025-12-18 21:10:56] Method: POST
+[2025-12-18 21:10:56] Chunk upload request received
+[2025-12-18 21:10:56] Saving chunk 20/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:11:47] === REQUEST START ===
+[2025-12-18 21:11:47] Method: POST
+[2025-12-18 21:11:47] Chunk upload request received
+[2025-12-18 21:11:47] Saving chunk 21/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:12:28] === REQUEST START ===
+[2025-12-18 21:12:28] Method: POST
+[2025-12-18 21:12:28] Chunk upload request received
+[2025-12-18 21:12:28] Saving chunk 22/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:13:11] === REQUEST START ===
+[2025-12-18 21:13:11] Method: POST
+[2025-12-18 21:13:11] Chunk upload request received
+[2025-12-18 21:13:11] Saving chunk 23/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:13:59] === REQUEST START ===
+[2025-12-18 21:13:59] Method: POST
+[2025-12-18 21:13:59] Chunk upload request received
+[2025-12-18 21:13:59] Saving chunk 24/25 for upload_1766091210902_v74fjcl8lqd
+[2025-12-18 21:13:59] === REQUEST START ===
+[2025-12-18 21:13:59] Method: POST
+[2025-12-18 21:13:59] Finalizing upload...
+[2025-12-18 21:19:20] === NEW REQUEST ===
+[2025-12-18 21:19:20] Method: POST
+[2025-12-18 21:19:20] Saved chunk 0/25
+[2025-12-18 21:20:04] === NEW REQUEST ===
+[2025-12-18 21:20:04] Method: POST
+[2025-12-18 21:20:04] Saved chunk 1/25
+[2025-12-18 21:21:17] === NEW REQUEST ===
+[2025-12-18 21:21:17] Method: POST
+[2025-12-18 21:21:17] Saved chunk 2/25
+[2025-12-18 21:22:06] === NEW REQUEST ===
+[2025-12-18 21:22:06] Method: POST
+[2025-12-18 21:22:06] Saved chunk 3/25
+[2025-12-18 21:22:54] === NEW REQUEST ===
+[2025-12-18 21:22:54] Method: POST
+[2025-12-18 21:22:54] Saved chunk 4/25
+[2025-12-18 21:23:40] === NEW REQUEST ===
+[2025-12-18 21:23:40] Method: POST
+[2025-12-18 21:23:40] Saved chunk 5/25
+[2025-12-18 21:24:21] === NEW REQUEST ===
+[2025-12-18 21:24:21] Method: POST
+[2025-12-18 21:24:21] Saved chunk 6/25
+[2025-12-18 21:25:09] === NEW REQUEST ===
+[2025-12-18 21:25:09] Method: POST
+[2025-12-18 21:25:09] Saved chunk 7/25
+[2025-12-18 21:26:09] === NEW REQUEST ===
+[2025-12-18 21:26:09] Method: POST
+[2025-12-18 21:26:09] Saved chunk 8/25
+[2025-12-18 21:26:58] === NEW REQUEST ===
+[2025-12-18 21:26:58] Method: POST
+[2025-12-18 21:26:58] Saved chunk 9/25
+[2025-12-18 21:27:44] === NEW REQUEST ===
+[2025-12-18 21:27:44] Method: POST
+[2025-12-18 21:27:44] Saved chunk 10/25
+[2025-12-18 21:28:25] === NEW REQUEST ===
+[2025-12-18 21:28:25] Method: POST
+[2025-12-18 21:28:25] Saved chunk 11/25
+[2025-12-18 21:29:07] === NEW REQUEST ===
+[2025-12-18 21:29:07] Method: POST
+[2025-12-18 21:29:07] Saved chunk 12/25
+[2025-12-18 21:29:56] === NEW REQUEST ===
+[2025-12-18 21:29:56] Method: POST
+[2025-12-18 21:29:56] Saved chunk 13/25
+[2025-12-18 21:31:57] === NEW REQUEST ===
+[2025-12-18 21:31:57] Method: POST
+[2025-12-18 21:31:57] Saved chunk 14/25
+[2025-12-18 21:32:45] === NEW REQUEST ===
+[2025-12-18 21:32:45] Method: POST
+[2025-12-18 21:32:45] Saved chunk 14/25
+[2025-12-18 21:33:32] === NEW REQUEST ===
+[2025-12-18 21:33:32] Method: POST
+[2025-12-18 21:33:32] Saved chunk 15/25
+[2025-12-18 21:34:15] === NEW REQUEST ===
+[2025-12-18 21:34:15] Method: POST
+[2025-12-18 21:34:15] Saved chunk 16/25
+[2025-12-18 21:35:01] === NEW REQUEST ===
+[2025-12-18 21:35:01] Method: POST
+[2025-12-18 21:35:01] Saved chunk 17/25
+[2025-12-18 21:35:44] === NEW REQUEST ===
+[2025-12-18 21:35:44] Method: POST
+[2025-12-18 21:35:44] Saved chunk 18/25
+[2025-12-18 21:36:25] === NEW REQUEST ===
+[2025-12-18 21:36:25] Method: POST
+[2025-12-18 21:36:25] Saved chunk 19/25
+[2025-12-18 21:37:06] === NEW REQUEST ===
+[2025-12-18 21:37:06] Method: POST
+[2025-12-18 21:37:06] Saved chunk 20/25
+[2025-12-18 21:37:51] === NEW REQUEST ===
+[2025-12-18 21:37:51] Method: POST
+[2025-12-18 21:37:51] Saved chunk 21/25
+[2025-12-18 21:38:38] === NEW REQUEST ===
+[2025-12-18 21:38:38] Method: POST
+[2025-12-18 21:38:38] Saved chunk 22/25
+[2025-12-18 21:39:19] === NEW REQUEST ===
+[2025-12-18 21:39:19] Method: POST
+[2025-12-18 21:39:19] Saved chunk 23/25
+[2025-12-18 21:40:01] === NEW REQUEST ===
+[2025-12-18 21:40:01] Method: POST
+[2025-12-18 21:40:01] Saved chunk 24/25
+[2025-12-18 21:40:01] === NEW REQUEST ===
+[2025-12-18 21:40:01] Method: POST
+[2025-12-18 21:42:15] === NEW REQUEST ===
+[2025-12-18 21:42:15] Method: GET
+[2025-12-18 21:42:18] === NEW REQUEST ===
+[2025-12-18 21:42:18] Method: GET
+[2025-12-18 21:42:19] === NEW REQUEST ===
+[2025-12-18 21:42:19] Method: GET
+[2025-12-18 21:55:57] === NEW REQUEST START ===
+[2025-12-18 21:55:57] REQUEST_METHOD: POST
+[2025-12-18 21:55:57] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:55:57] FILES: chunk present
+[2025-12-18 21:55:57] handle_chunk_upload called
+[2025-12-18 21:55:57] Chunk 0 saved successfully
+[2025-12-18 21:56:07] === NEW REQUEST START ===
+[2025-12-18 21:56:07] REQUEST_METHOD: POST
+[2025-12-18 21:56:07] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:56:07] FILES: chunk present
+[2025-12-18 21:56:07] handle_chunk_upload called
+[2025-12-18 21:56:07] Chunk 1 saved successfully
+[2025-12-18 21:56:17] === NEW REQUEST START ===
+[2025-12-18 21:56:17] REQUEST_METHOD: POST
+[2025-12-18 21:56:17] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:56:17] FILES: chunk present
+[2025-12-18 21:56:17] handle_chunk_upload called
+[2025-12-18 21:56:17] Chunk 2 saved successfully
+[2025-12-18 21:58:49] === NEW REQUEST START ===
+[2025-12-18 21:58:49] REQUEST_METHOD: POST
+[2025-12-18 21:58:49] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:58:49] FILES: chunk present
+[2025-12-18 21:58:49] handle_chunk_upload called
+[2025-12-18 21:58:49] Chunk 0 saved successfully
+[2025-12-18 21:58:58] === NEW REQUEST START ===
+[2025-12-18 21:58:58] REQUEST_METHOD: POST
+[2025-12-18 21:58:58] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:58:58] FILES: chunk present
+[2025-12-18 21:58:58] handle_chunk_upload called
+[2025-12-18 21:58:58] Chunk 1 saved successfully
+[2025-12-18 21:59:10] === NEW REQUEST START ===
+[2025-12-18 21:59:10] REQUEST_METHOD: POST
+[2025-12-18 21:59:10] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:10] FILES: chunk present
+[2025-12-18 21:59:10] handle_chunk_upload called
+[2025-12-18 21:59:10] Chunk 2 saved successfully
+[2025-12-18 21:59:19] === NEW REQUEST START ===
+[2025-12-18 21:59:19] REQUEST_METHOD: POST
+[2025-12-18 21:59:19] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:19] FILES: chunk present
+[2025-12-18 21:59:19] handle_chunk_upload called
+[2025-12-18 21:59:19] Chunk 3 saved successfully
+[2025-12-18 21:59:25] === NEW REQUEST START ===
+[2025-12-18 21:59:25] REQUEST_METHOD: POST
+[2025-12-18 21:59:25] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:25] FILES: chunk present
+[2025-12-18 21:59:25] handle_chunk_upload called
+[2025-12-18 21:59:25] Chunk 4 saved successfully
+[2025-12-18 21:59:31] === NEW REQUEST START ===
+[2025-12-18 21:59:31] REQUEST_METHOD: POST
+[2025-12-18 21:59:31] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:31] FILES: chunk present
+[2025-12-18 21:59:31] handle_chunk_upload called
+[2025-12-18 21:59:31] Chunk 5 saved successfully
+[2025-12-18 21:59:37] === NEW REQUEST START ===
+[2025-12-18 21:59:37] REQUEST_METHOD: POST
+[2025-12-18 21:59:37] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:37] FILES: chunk present
+[2025-12-18 21:59:37] handle_chunk_upload called
+[2025-12-18 21:59:37] Chunk 6 saved successfully
+[2025-12-18 21:59:43] === NEW REQUEST START ===
+[2025-12-18 21:59:43] REQUEST_METHOD: POST
+[2025-12-18 21:59:43] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:43] FILES: chunk present
+[2025-12-18 21:59:43] handle_chunk_upload called
+[2025-12-18 21:59:43] Chunk 7 saved successfully
+[2025-12-18 21:59:50] === NEW REQUEST START ===
+[2025-12-18 21:59:50] REQUEST_METHOD: POST
+[2025-12-18 21:59:50] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:50] FILES: chunk present
+[2025-12-18 21:59:50] handle_chunk_upload called
+[2025-12-18 21:59:50] Chunk 8 saved successfully
+[2025-12-18 21:59:56] === NEW REQUEST START ===
+[2025-12-18 21:59:56] REQUEST_METHOD: POST
+[2025-12-18 21:59:56] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 21:59:56] FILES: chunk present
+[2025-12-18 21:59:56] handle_chunk_upload called
+[2025-12-18 21:59:56] Chunk 9 saved successfully
+[2025-12-18 22:00:03] === NEW REQUEST START ===
+[2025-12-18 22:00:03] REQUEST_METHOD: POST
+[2025-12-18 22:00:03] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:03] FILES: chunk present
+[2025-12-18 22:00:03] handle_chunk_upload called
+[2025-12-18 22:00:03] Chunk 10 saved successfully
+[2025-12-18 22:00:09] === NEW REQUEST START ===
+[2025-12-18 22:00:09] REQUEST_METHOD: POST
+[2025-12-18 22:00:09] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:09] FILES: chunk present
+[2025-12-18 22:00:09] handle_chunk_upload called
+[2025-12-18 22:00:09] Chunk 11 saved successfully
+[2025-12-18 22:00:16] === NEW REQUEST START ===
+[2025-12-18 22:00:16] REQUEST_METHOD: POST
+[2025-12-18 22:00:16] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:16] FILES: chunk present
+[2025-12-18 22:00:16] handle_chunk_upload called
+[2025-12-18 22:00:16] Chunk 12 saved successfully
+[2025-12-18 22:00:21] === NEW REQUEST START ===
+[2025-12-18 22:00:21] REQUEST_METHOD: POST
+[2025-12-18 22:00:21] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:21] FILES: chunk present
+[2025-12-18 22:00:21] handle_chunk_upload called
+[2025-12-18 22:00:21] Chunk 13 saved successfully
+[2025-12-18 22:00:27] === NEW REQUEST START ===
+[2025-12-18 22:00:27] REQUEST_METHOD: POST
+[2025-12-18 22:00:27] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:27] FILES: chunk present
+[2025-12-18 22:00:27] handle_chunk_upload called
+[2025-12-18 22:00:27] Chunk 14 saved successfully
+[2025-12-18 22:00:34] === NEW REQUEST START ===
+[2025-12-18 22:00:34] REQUEST_METHOD: POST
+[2025-12-18 22:00:34] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:34] FILES: chunk present
+[2025-12-18 22:00:34] handle_chunk_upload called
+[2025-12-18 22:00:34] Chunk 15 saved successfully
+[2025-12-18 22:00:40] === NEW REQUEST START ===
+[2025-12-18 22:00:40] REQUEST_METHOD: POST
+[2025-12-18 22:00:40] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:40] FILES: chunk present
+[2025-12-18 22:00:40] handle_chunk_upload called
+[2025-12-18 22:00:40] Chunk 16 saved successfully
+[2025-12-18 22:00:46] === NEW REQUEST START ===
+[2025-12-18 22:00:46] REQUEST_METHOD: POST
+[2025-12-18 22:00:46] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:46] FILES: chunk present
+[2025-12-18 22:00:46] handle_chunk_upload called
+[2025-12-18 22:00:46] Chunk 17 saved successfully
+[2025-12-18 22:00:52] === NEW REQUEST START ===
+[2025-12-18 22:00:52] REQUEST_METHOD: POST
+[2025-12-18 22:00:52] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:52] FILES: chunk present
+[2025-12-18 22:00:52] handle_chunk_upload called
+[2025-12-18 22:00:52] Chunk 18 saved successfully
+[2025-12-18 22:00:59] === NEW REQUEST START ===
+[2025-12-18 22:00:59] REQUEST_METHOD: POST
+[2025-12-18 22:00:59] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:00:59] FILES: chunk present
+[2025-12-18 22:00:59] handle_chunk_upload called
+[2025-12-18 22:00:59] Chunk 19 saved successfully
+[2025-12-18 22:01:06] === NEW REQUEST START ===
+[2025-12-18 22:01:06] REQUEST_METHOD: POST
+[2025-12-18 22:01:06] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:01:06] FILES: chunk present
+[2025-12-18 22:01:06] handle_chunk_upload called
+[2025-12-18 22:01:06] Chunk 20 saved successfully
+[2025-12-18 22:01:12] === NEW REQUEST START ===
+[2025-12-18 22:01:12] REQUEST_METHOD: POST
+[2025-12-18 22:01:12] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:01:12] FILES: chunk present
+[2025-12-18 22:01:12] handle_chunk_upload called
+[2025-12-18 22:01:12] Chunk 21 saved successfully
+[2025-12-18 22:01:17] === NEW REQUEST START ===
+[2025-12-18 22:01:17] REQUEST_METHOD: POST
+[2025-12-18 22:01:17] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:01:17] FILES: chunk present
+[2025-12-18 22:01:17] handle_chunk_upload called
+[2025-12-18 22:01:17] Chunk 22 saved successfully
+[2025-12-18 22:01:24] === NEW REQUEST START ===
+[2025-12-18 22:01:24] REQUEST_METHOD: POST
+[2025-12-18 22:01:24] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:01:24] FILES: chunk present
+[2025-12-18 22:01:24] handle_chunk_upload called
+[2025-12-18 22:01:24] Chunk 23 saved successfully
+[2025-12-18 22:01:29] === NEW REQUEST START ===
+[2025-12-18 22:01:29] REQUEST_METHOD: POST
+[2025-12-18 22:01:29] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:01:29] FILES: chunk present
+[2025-12-18 22:01:29] handle_chunk_upload called
+[2025-12-18 22:01:29] Chunk 24 saved successfully
+[2025-12-18 22:01:29] === NEW REQUEST START ===
+[2025-12-18 22:01:29] REQUEST_METHOD: POST
+[2025-12-18 22:01:29] POST keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 22:01:29] FILES: no file
+[2025-12-18 22:01:29] handle_finalization started
+[2025-12-18 22:01:29] POST data: {"action":"finalize","uploadId":"upload_1766095117024_410wlat9xzq","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 22:01:29] Looking for chunks in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/
+[2025-12-18 22:01:29] Found 25 chunk files
+[2025-12-18 22:01:29] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_220129_OCT_PAYSLIP_2025.pdf
+[2025-12-18 22:01:29] Appending chunk 0: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00000.tmp
+[2025-12-18 22:01:29] Appending chunk 1: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00001.tmp
+[2025-12-18 22:01:29] Appending chunk 2: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00002.tmp
+[2025-12-18 22:01:29] Appending chunk 3: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00003.tmp
+[2025-12-18 22:01:29] Appending chunk 4: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00004.tmp
+[2025-12-18 22:01:29] Appending chunk 5: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00005.tmp
+[2025-12-18 22:01:29] Appending chunk 6: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00006.tmp
+[2025-12-18 22:01:29] Appending chunk 7: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00007.tmp
+[2025-12-18 22:01:29] Appending chunk 8: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00008.tmp
+[2025-12-18 22:01:29] Appending chunk 9: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00009.tmp
+[2025-12-18 22:01:29] Appending chunk 10: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00010.tmp
+[2025-12-18 22:01:29] Appending chunk 11: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00011.tmp
+[2025-12-18 22:01:29] Appending chunk 12: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00012.tmp
+[2025-12-18 22:01:29] Appending chunk 13: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00013.tmp
+[2025-12-18 22:01:29] Appending chunk 14: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00014.tmp
+[2025-12-18 22:01:29] Appending chunk 15: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00015.tmp
+[2025-12-18 22:01:29] Appending chunk 16: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00016.tmp
+[2025-12-18 22:01:29] Appending chunk 17: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00017.tmp
+[2025-12-18 22:01:29] Appending chunk 18: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00018.tmp
+[2025-12-18 22:01:29] Appending chunk 19: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00019.tmp
+[2025-12-18 22:01:29] Appending chunk 20: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00020.tmp
+[2025-12-18 22:01:29] Appending chunk 21: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00021.tmp
+[2025-12-18 22:01:29] Appending chunk 22: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00022.tmp
+[2025-12-18 22:01:29] Appending chunk 23: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00023.tmp
+[2025-12-18 22:01:29] Appending chunk 24: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095117024_410wlat9xzq/chunk_00024.tmp
+[2025-12-18 22:01:29] File assembled successfully: 252.28 MB
+[2025-12-18 22:01:29] Loading Payslip class from: /home4/uchibada/public_html/payslip/admin/includes/Payslip.php
+[2025-12-18 22:01:29] FATAL ERROR: Class "Database" not found
+[2025-12-18 22:09:02] === NEW REQUEST START ===
+[2025-12-18 22:09:02] REQUEST_METHOD: POST
+[2025-12-18 22:09:02] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:09:02] FILES: chunk present
+[2025-12-18 22:09:02] handle_chunk_upload called
+[2025-12-18 22:09:02] Chunk 0 saved successfully
+[2025-12-18 22:09:12] === NEW REQUEST START ===
+[2025-12-18 22:09:12] REQUEST_METHOD: POST
+[2025-12-18 22:09:12] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:09:12] FILES: chunk present
+[2025-12-18 22:09:12] handle_chunk_upload called
+[2025-12-18 22:09:12] Chunk 1 saved successfully
+[2025-12-18 22:09:23] === NEW REQUEST START ===
+[2025-12-18 22:09:23] REQUEST_METHOD: POST
+[2025-12-18 22:09:23] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:09:23] FILES: chunk present
+[2025-12-18 22:09:23] handle_chunk_upload called
+[2025-12-18 22:09:23] Chunk 2 saved successfully
+[2025-12-18 22:09:33] === NEW REQUEST START ===
+[2025-12-18 22:09:33] REQUEST_METHOD: POST
+[2025-12-18 22:09:33] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:09:33] FILES: chunk present
+[2025-12-18 22:09:33] handle_chunk_upload called
+[2025-12-18 22:09:33] Chunk 3 saved successfully
+[2025-12-18 22:09:42] === NEW REQUEST START ===
+[2025-12-18 22:09:42] REQUEST_METHOD: POST
+[2025-12-18 22:09:42] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:09:42] FILES: chunk present
+[2025-12-18 22:09:42] handle_chunk_upload called
+[2025-12-18 22:09:42] Chunk 4 saved successfully
+[2025-12-18 22:09:52] === NEW REQUEST START ===
+[2025-12-18 22:09:52] REQUEST_METHOD: POST
+[2025-12-18 22:09:52] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:09:52] FILES: chunk present
+[2025-12-18 22:09:52] handle_chunk_upload called
+[2025-12-18 22:09:52] Chunk 5 saved successfully
+[2025-12-18 22:10:02] === NEW REQUEST START ===
+[2025-12-18 22:10:02] REQUEST_METHOD: POST
+[2025-12-18 22:10:02] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:02] FILES: chunk present
+[2025-12-18 22:10:02] handle_chunk_upload called
+[2025-12-18 22:10:02] Chunk 6 saved successfully
+[2025-12-18 22:10:12] === NEW REQUEST START ===
+[2025-12-18 22:10:12] REQUEST_METHOD: POST
+[2025-12-18 22:10:12] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:12] FILES: chunk present
+[2025-12-18 22:10:12] handle_chunk_upload called
+[2025-12-18 22:10:12] Chunk 7 saved successfully
+[2025-12-18 22:10:22] === NEW REQUEST START ===
+[2025-12-18 22:10:22] REQUEST_METHOD: POST
+[2025-12-18 22:10:22] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:22] FILES: chunk present
+[2025-12-18 22:10:22] handle_chunk_upload called
+[2025-12-18 22:10:22] Chunk 8 saved successfully
+[2025-12-18 22:10:30] === NEW REQUEST START ===
+[2025-12-18 22:10:30] REQUEST_METHOD: POST
+[2025-12-18 22:10:30] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:30] FILES: chunk present
+[2025-12-18 22:10:30] handle_chunk_upload called
+[2025-12-18 22:10:30] Chunk 9 saved successfully
+[2025-12-18 22:10:39] === NEW REQUEST START ===
+[2025-12-18 22:10:39] REQUEST_METHOD: POST
+[2025-12-18 22:10:39] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:39] FILES: chunk present
+[2025-12-18 22:10:39] handle_chunk_upload called
+[2025-12-18 22:10:39] Chunk 10 saved successfully
+[2025-12-18 22:10:48] === NEW REQUEST START ===
+[2025-12-18 22:10:48] REQUEST_METHOD: POST
+[2025-12-18 22:10:48] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:48] FILES: chunk present
+[2025-12-18 22:10:48] handle_chunk_upload called
+[2025-12-18 22:10:48] Chunk 11 saved successfully
+[2025-12-18 22:10:56] === NEW REQUEST START ===
+[2025-12-18 22:10:56] REQUEST_METHOD: POST
+[2025-12-18 22:10:56] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:10:56] FILES: chunk present
+[2025-12-18 22:10:56] handle_chunk_upload called
+[2025-12-18 22:10:56] Chunk 12 saved successfully
+[2025-12-18 22:11:05] === NEW REQUEST START ===
+[2025-12-18 22:11:05] REQUEST_METHOD: POST
+[2025-12-18 22:11:05] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:05] FILES: chunk present
+[2025-12-18 22:11:05] handle_chunk_upload called
+[2025-12-18 22:11:05] Chunk 13 saved successfully
+[2025-12-18 22:11:14] === NEW REQUEST START ===
+[2025-12-18 22:11:14] REQUEST_METHOD: POST
+[2025-12-18 22:11:14] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:14] FILES: chunk present
+[2025-12-18 22:11:14] handle_chunk_upload called
+[2025-12-18 22:11:14] Chunk 14 saved successfully
+[2025-12-18 22:11:22] === NEW REQUEST START ===
+[2025-12-18 22:11:22] REQUEST_METHOD: POST
+[2025-12-18 22:11:22] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:22] FILES: chunk present
+[2025-12-18 22:11:22] handle_chunk_upload called
+[2025-12-18 22:11:22] Chunk 15 saved successfully
+[2025-12-18 22:11:31] === NEW REQUEST START ===
+[2025-12-18 22:11:31] REQUEST_METHOD: POST
+[2025-12-18 22:11:31] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:31] FILES: chunk present
+[2025-12-18 22:11:31] handle_chunk_upload called
+[2025-12-18 22:11:31] Chunk 16 saved successfully
+[2025-12-18 22:11:40] === NEW REQUEST START ===
+[2025-12-18 22:11:40] REQUEST_METHOD: POST
+[2025-12-18 22:11:40] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:40] FILES: chunk present
+[2025-12-18 22:11:40] handle_chunk_upload called
+[2025-12-18 22:11:40] Chunk 17 saved successfully
+[2025-12-18 22:11:48] === NEW REQUEST START ===
+[2025-12-18 22:11:48] REQUEST_METHOD: POST
+[2025-12-18 22:11:48] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:48] FILES: chunk present
+[2025-12-18 22:11:48] handle_chunk_upload called
+[2025-12-18 22:11:48] Chunk 18 saved successfully
+[2025-12-18 22:11:56] === NEW REQUEST START ===
+[2025-12-18 22:11:56] REQUEST_METHOD: POST
+[2025-12-18 22:11:56] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:11:56] FILES: chunk present
+[2025-12-18 22:11:56] handle_chunk_upload called
+[2025-12-18 22:11:56] Chunk 19 saved successfully
+[2025-12-18 22:12:05] === NEW REQUEST START ===
+[2025-12-18 22:12:05] REQUEST_METHOD: POST
+[2025-12-18 22:12:05] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:12:05] FILES: chunk present
+[2025-12-18 22:12:05] handle_chunk_upload called
+[2025-12-18 22:12:05] Chunk 20 saved successfully
+[2025-12-18 22:12:19] === NEW REQUEST START ===
+[2025-12-18 22:12:19] REQUEST_METHOD: POST
+[2025-12-18 22:12:19] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:12:19] FILES: chunk present
+[2025-12-18 22:12:19] handle_chunk_upload called
+[2025-12-18 22:12:19] Chunk 21 saved successfully
+[2025-12-18 22:12:28] === NEW REQUEST START ===
+[2025-12-18 22:12:28] REQUEST_METHOD: POST
+[2025-12-18 22:12:28] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:12:28] FILES: chunk present
+[2025-12-18 22:12:28] handle_chunk_upload called
+[2025-12-18 22:12:28] Chunk 22 saved successfully
+[2025-12-18 22:12:37] === NEW REQUEST START ===
+[2025-12-18 22:12:37] REQUEST_METHOD: POST
+[2025-12-18 22:12:37] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:12:37] FILES: chunk present
+[2025-12-18 22:12:37] handle_chunk_upload called
+[2025-12-18 22:12:37] Chunk 23 saved successfully
+[2025-12-18 22:12:46] === NEW REQUEST START ===
+[2025-12-18 22:12:46] REQUEST_METHOD: POST
+[2025-12-18 22:12:46] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:12:46] FILES: chunk present
+[2025-12-18 22:12:46] handle_chunk_upload called
+[2025-12-18 22:12:46] Chunk 24 saved successfully
+[2025-12-18 22:12:46] === NEW REQUEST START ===
+[2025-12-18 22:12:46] REQUEST_METHOD: POST
+[2025-12-18 22:12:46] POST keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 22:12:46] FILES: no file
+[2025-12-18 22:12:46] handle_finalization started
+[2025-12-18 22:12:46] POST data: {"action":"finalize","uploadId":"upload_1766095732270_dfahj4p8pis","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 22:12:46] Looking for chunks in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/
+[2025-12-18 22:12:46] Found 25 chunk files
+[2025-12-18 22:12:46] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_221246_OCT_PAYSLIP_2025.pdf
+[2025-12-18 22:12:46] Appending chunk 0: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00000.tmp
+[2025-12-18 22:12:46] Appending chunk 1: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00001.tmp
+[2025-12-18 22:12:46] Appending chunk 2: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00002.tmp
+[2025-12-18 22:12:46] Appending chunk 3: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00003.tmp
+[2025-12-18 22:12:46] Appending chunk 4: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00004.tmp
+[2025-12-18 22:12:46] Appending chunk 5: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00005.tmp
+[2025-12-18 22:12:46] Appending chunk 6: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00006.tmp
+[2025-12-18 22:12:46] Appending chunk 7: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00007.tmp
+[2025-12-18 22:12:46] Appending chunk 8: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00008.tmp
+[2025-12-18 22:12:46] Appending chunk 9: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00009.tmp
+[2025-12-18 22:12:46] Appending chunk 10: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00010.tmp
+[2025-12-18 22:12:46] Appending chunk 11: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00011.tmp
+[2025-12-18 22:12:46] Appending chunk 12: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00012.tmp
+[2025-12-18 22:12:46] Appending chunk 13: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00013.tmp
+[2025-12-18 22:12:46] Appending chunk 14: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00014.tmp
+[2025-12-18 22:12:46] Appending chunk 15: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00015.tmp
+[2025-12-18 22:12:46] Appending chunk 16: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00016.tmp
+[2025-12-18 22:12:46] Appending chunk 17: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00017.tmp
+[2025-12-18 22:12:46] Appending chunk 18: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00018.tmp
+[2025-12-18 22:12:46] Appending chunk 19: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00019.tmp
+[2025-12-18 22:12:46] Appending chunk 20: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00020.tmp
+[2025-12-18 22:12:46] Appending chunk 21: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00021.tmp
+[2025-12-18 22:12:46] Appending chunk 22: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00022.tmp
+[2025-12-18 22:12:46] Appending chunk 23: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00023.tmp
+[2025-12-18 22:12:46] Appending chunk 24: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766095732270_dfahj4p8pis/chunk_00024.tmp
+[2025-12-18 22:12:46] File assembled successfully: 252.28 MB
+[2025-12-18 22:12:46] Loading Payslip class from: /home4/uchibada/public_html/payslip/includes/Payslip.php
+[2025-12-18 22:12:46] FATAL ERROR: Failed opening required '/home4/uchibada/public_html/payslip/includes/../../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear')
+[2025-12-18 22:31:10] === NEW REQUEST START ===
+[2025-12-18 22:31:10] REQUEST_METHOD: POST
+[2025-12-18 22:31:10] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:31:10] FILES: chunk present
+[2025-12-18 22:31:10] handle_chunk_upload called
+[2025-12-18 22:31:10] Chunk 0 saved successfully
+[2025-12-18 22:32:01] === NEW REQUEST START ===
+[2025-12-18 22:32:01] REQUEST_METHOD: POST
+[2025-12-18 22:32:01] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:32:01] FILES: chunk present
+[2025-12-18 22:32:01] handle_chunk_upload called
+[2025-12-18 22:32:01] Chunk 1 saved successfully
+[2025-12-18 22:32:47] === NEW REQUEST START ===
+[2025-12-18 22:32:47] REQUEST_METHOD: POST
+[2025-12-18 22:32:47] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:32:47] FILES: chunk present
+[2025-12-18 22:32:47] handle_chunk_upload called
+[2025-12-18 22:32:47] Chunk 2 saved successfully
+[2025-12-18 22:33:36] === NEW REQUEST START ===
+[2025-12-18 22:33:36] REQUEST_METHOD: POST
+[2025-12-18 22:33:36] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:33:36] FILES: chunk present
+[2025-12-18 22:33:36] handle_chunk_upload called
+[2025-12-18 22:33:36] Chunk 3 saved successfully
+[2025-12-18 22:34:18] === NEW REQUEST START ===
+[2025-12-18 22:34:18] REQUEST_METHOD: POST
+[2025-12-18 22:34:18] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:34:18] FILES: chunk present
+[2025-12-18 22:34:18] handle_chunk_upload called
+[2025-12-18 22:34:18] Chunk 4 saved successfully
+[2025-12-18 22:35:03] === NEW REQUEST START ===
+[2025-12-18 22:35:03] REQUEST_METHOD: POST
+[2025-12-18 22:35:03] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:35:03] FILES: chunk present
+[2025-12-18 22:35:03] handle_chunk_upload called
+[2025-12-18 22:35:03] Chunk 5 saved successfully
+[2025-12-18 22:35:44] === NEW REQUEST START ===
+[2025-12-18 22:35:44] REQUEST_METHOD: POST
+[2025-12-18 22:35:44] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:35:44] FILES: chunk present
+[2025-12-18 22:35:44] handle_chunk_upload called
+[2025-12-18 22:35:44] Chunk 6 saved successfully
+[2025-12-18 22:36:25] === NEW REQUEST START ===
+[2025-12-18 22:36:25] REQUEST_METHOD: POST
+[2025-12-18 22:36:25] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:36:25] FILES: chunk present
+[2025-12-18 22:36:25] handle_chunk_upload called
+[2025-12-18 22:36:25] Chunk 7 saved successfully
+[2025-12-18 22:37:07] === NEW REQUEST START ===
+[2025-12-18 22:37:07] REQUEST_METHOD: POST
+[2025-12-18 22:37:07] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:37:07] FILES: chunk present
+[2025-12-18 22:37:07] handle_chunk_upload called
+[2025-12-18 22:37:07] Chunk 8 saved successfully
+[2025-12-18 22:37:48] === NEW REQUEST START ===
+[2025-12-18 22:37:48] REQUEST_METHOD: POST
+[2025-12-18 22:37:48] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:37:48] FILES: chunk present
+[2025-12-18 22:37:48] handle_chunk_upload called
+[2025-12-18 22:37:48] Chunk 9 saved successfully
+[2025-12-18 22:38:38] === NEW REQUEST START ===
+[2025-12-18 22:38:38] REQUEST_METHOD: POST
+[2025-12-18 22:38:38] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:38:38] FILES: chunk present
+[2025-12-18 22:38:38] handle_chunk_upload called
+[2025-12-18 22:38:38] Chunk 10 saved successfully
+[2025-12-18 22:39:19] === NEW REQUEST START ===
+[2025-12-18 22:39:19] REQUEST_METHOD: POST
+[2025-12-18 22:39:19] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:39:19] FILES: chunk present
+[2025-12-18 22:39:19] handle_chunk_upload called
+[2025-12-18 22:39:19] Chunk 11 saved successfully
+[2025-12-18 22:40:00] === NEW REQUEST START ===
+[2025-12-18 22:40:00] REQUEST_METHOD: POST
+[2025-12-18 22:40:00] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:40:00] FILES: chunk present
+[2025-12-18 22:40:00] handle_chunk_upload called
+[2025-12-18 22:40:00] Chunk 12 saved successfully
+[2025-12-18 22:40:42] === NEW REQUEST START ===
+[2025-12-18 22:40:42] REQUEST_METHOD: POST
+[2025-12-18 22:40:42] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:40:42] FILES: chunk present
+[2025-12-18 22:40:42] handle_chunk_upload called
+[2025-12-18 22:40:42] Chunk 13 saved successfully
+[2025-12-18 22:41:25] === NEW REQUEST START ===
+[2025-12-18 22:41:25] REQUEST_METHOD: POST
+[2025-12-18 22:41:25] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:41:25] FILES: chunk present
+[2025-12-18 22:41:25] handle_chunk_upload called
+[2025-12-18 22:41:25] Chunk 14 saved successfully
+[2025-12-18 22:42:08] === NEW REQUEST START ===
+[2025-12-18 22:42:08] REQUEST_METHOD: POST
+[2025-12-18 22:42:08] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:42:08] FILES: chunk present
+[2025-12-18 22:42:08] handle_chunk_upload called
+[2025-12-18 22:42:08] Chunk 15 saved successfully
+[2025-12-18 22:42:49] === NEW REQUEST START ===
+[2025-12-18 22:42:49] REQUEST_METHOD: POST
+[2025-12-18 22:42:49] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:42:49] FILES: chunk present
+[2025-12-18 22:42:49] handle_chunk_upload called
+[2025-12-18 22:42:49] Chunk 16 saved successfully
+[2025-12-18 22:43:44] === NEW REQUEST START ===
+[2025-12-18 22:43:44] REQUEST_METHOD: POST
+[2025-12-18 22:43:44] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:43:44] FILES: chunk present
+[2025-12-18 22:43:44] handle_chunk_upload called
+[2025-12-18 22:43:44] Chunk 17 saved successfully
+[2025-12-18 22:44:26] === NEW REQUEST START ===
+[2025-12-18 22:44:26] REQUEST_METHOD: POST
+[2025-12-18 22:44:26] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:44:26] FILES: chunk present
+[2025-12-18 22:44:26] handle_chunk_upload called
+[2025-12-18 22:44:26] Chunk 18 saved successfully
+[2025-12-18 22:45:08] === NEW REQUEST START ===
+[2025-12-18 22:45:08] REQUEST_METHOD: POST
+[2025-12-18 22:45:08] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:45:08] FILES: chunk present
+[2025-12-18 22:45:08] handle_chunk_upload called
+[2025-12-18 22:45:08] Chunk 19 saved successfully
+[2025-12-18 22:45:49] === NEW REQUEST START ===
+[2025-12-18 22:45:49] REQUEST_METHOD: POST
+[2025-12-18 22:45:49] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:45:49] FILES: chunk present
+[2025-12-18 22:45:49] handle_chunk_upload called
+[2025-12-18 22:45:49] Chunk 20 saved successfully
+[2025-12-18 22:46:31] === NEW REQUEST START ===
+[2025-12-18 22:46:31] REQUEST_METHOD: POST
+[2025-12-18 22:46:31] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:46:31] FILES: chunk present
+[2025-12-18 22:46:31] handle_chunk_upload called
+[2025-12-18 22:46:31] Chunk 21 saved successfully
+[2025-12-18 22:47:14] === NEW REQUEST START ===
+[2025-12-18 22:47:14] REQUEST_METHOD: POST
+[2025-12-18 22:47:14] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:47:14] FILES: chunk present
+[2025-12-18 22:47:14] handle_chunk_upload called
+[2025-12-18 22:47:14] Chunk 22 saved successfully
+[2025-12-18 22:47:56] === NEW REQUEST START ===
+[2025-12-18 22:47:56] REQUEST_METHOD: POST
+[2025-12-18 22:47:56] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:47:56] FILES: chunk present
+[2025-12-18 22:47:56] handle_chunk_upload called
+[2025-12-18 22:47:56] Chunk 23 saved successfully
+[2025-12-18 22:48:39] === NEW REQUEST START ===
+[2025-12-18 22:48:39] REQUEST_METHOD: POST
+[2025-12-18 22:48:39] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 22:48:39] FILES: chunk present
+[2025-12-18 22:48:39] handle_chunk_upload called
+[2025-12-18 22:48:39] Chunk 24 saved successfully
+[2025-12-18 22:48:39] === NEW REQUEST START ===
+[2025-12-18 22:48:39] REQUEST_METHOD: POST
+[2025-12-18 22:48:39] POST keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 22:48:39] FILES: no file
+[2025-12-18 22:48:39] handle_finalization started
+[2025-12-18 22:48:39] POST data: {"action":"finalize","uploadId":"upload_1766097028330_wcfzg60ifvh","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 22:48:39] Looking for chunks in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766097028330_wcfzg60ifvh/
+[2025-12-18 22:48:39] Found 25 chunk files
+[2025-12-18 22:48:39] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_224839_OCT_PAYSLIP_2025.pdf
+[2025-12-18 22:48:39] File assembled: 252.28 MB
+[2025-12-18 22:48:39] Starting database insert
+[2025-12-18 23:21:41] === NEW REQUEST START ===
+[2025-12-18 23:21:41] REQUEST_METHOD: POST
+[2025-12-18 23:21:41] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:21:41] FILES: chunk present
+[2025-12-18 23:21:41] handle_chunk_upload called
+[2025-12-18 23:21:41] Chunk 0 saved successfully
+[2025-12-18 23:22:22] === NEW REQUEST START ===
+[2025-12-18 23:22:22] REQUEST_METHOD: POST
+[2025-12-18 23:22:22] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:22:22] FILES: chunk present
+[2025-12-18 23:22:22] handle_chunk_upload called
+[2025-12-18 23:22:22] Chunk 1 saved successfully
+[2025-12-18 23:23:03] === NEW REQUEST START ===
+[2025-12-18 23:23:03] REQUEST_METHOD: POST
+[2025-12-18 23:23:03] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:23:03] FILES: chunk present
+[2025-12-18 23:23:03] handle_chunk_upload called
+[2025-12-18 23:23:03] Chunk 2 saved successfully
+[2025-12-18 23:23:44] === NEW REQUEST START ===
+[2025-12-18 23:23:44] REQUEST_METHOD: POST
+[2025-12-18 23:23:44] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:23:44] FILES: chunk present
+[2025-12-18 23:23:44] handle_chunk_upload called
+[2025-12-18 23:23:44] Chunk 3 saved successfully
+[2025-12-18 23:24:25] === NEW REQUEST START ===
+[2025-12-18 23:24:25] REQUEST_METHOD: POST
+[2025-12-18 23:24:25] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:24:25] FILES: chunk present
+[2025-12-18 23:24:25] handle_chunk_upload called
+[2025-12-18 23:24:25] Chunk 4 saved successfully
+[2025-12-18 23:25:07] === NEW REQUEST START ===
+[2025-12-18 23:25:07] REQUEST_METHOD: POST
+[2025-12-18 23:25:07] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:25:07] FILES: chunk present
+[2025-12-18 23:25:07] handle_chunk_upload called
+[2025-12-18 23:25:07] Chunk 5 saved successfully
+[2025-12-18 23:25:46] === NEW REQUEST START ===
+[2025-12-18 23:25:46] REQUEST_METHOD: POST
+[2025-12-18 23:25:46] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:25:46] FILES: chunk present
+[2025-12-18 23:25:46] handle_chunk_upload called
+[2025-12-18 23:25:46] Chunk 6 saved successfully
+[2025-12-18 23:26:30] === NEW REQUEST START ===
+[2025-12-18 23:26:30] REQUEST_METHOD: POST
+[2025-12-18 23:26:30] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:26:30] FILES: chunk present
+[2025-12-18 23:26:30] handle_chunk_upload called
+[2025-12-18 23:26:30] Chunk 7 saved successfully
+[2025-12-18 23:27:10] === NEW REQUEST START ===
+[2025-12-18 23:27:10] REQUEST_METHOD: POST
+[2025-12-18 23:27:10] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:27:10] FILES: chunk present
+[2025-12-18 23:27:10] handle_chunk_upload called
+[2025-12-18 23:27:10] Chunk 8 saved successfully
+[2025-12-18 23:27:52] === NEW REQUEST START ===
+[2025-12-18 23:27:52] REQUEST_METHOD: POST
+[2025-12-18 23:27:52] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:27:52] FILES: chunk present
+[2025-12-18 23:27:52] handle_chunk_upload called
+[2025-12-18 23:27:52] Chunk 9 saved successfully
+[2025-12-18 23:28:32] === NEW REQUEST START ===
+[2025-12-18 23:28:32] REQUEST_METHOD: POST
+[2025-12-18 23:28:32] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:28:32] FILES: chunk present
+[2025-12-18 23:28:32] handle_chunk_upload called
+[2025-12-18 23:28:32] Chunk 10 saved successfully
+[2025-12-18 23:29:14] === NEW REQUEST START ===
+[2025-12-18 23:29:14] REQUEST_METHOD: POST
+[2025-12-18 23:29:14] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:29:14] FILES: chunk present
+[2025-12-18 23:29:14] handle_chunk_upload called
+[2025-12-18 23:29:14] Chunk 11 saved successfully
+[2025-12-18 23:30:04] === NEW REQUEST START ===
+[2025-12-18 23:30:04] REQUEST_METHOD: POST
+[2025-12-18 23:30:04] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:30:04] FILES: chunk present
+[2025-12-18 23:30:04] handle_chunk_upload called
+[2025-12-18 23:30:04] Chunk 12 saved successfully
+[2025-12-18 23:30:59] === NEW REQUEST START ===
+[2025-12-18 23:30:59] REQUEST_METHOD: POST
+[2025-12-18 23:30:59] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:30:59] FILES: chunk present
+[2025-12-18 23:30:59] handle_chunk_upload called
+[2025-12-18 23:30:59] Chunk 13 saved successfully
+[2025-12-18 23:31:44] === NEW REQUEST START ===
+[2025-12-18 23:31:44] REQUEST_METHOD: POST
+[2025-12-18 23:31:44] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:31:44] FILES: chunk present
+[2025-12-18 23:31:44] handle_chunk_upload called
+[2025-12-18 23:31:44] Chunk 14 saved successfully
+[2025-12-18 23:32:27] === NEW REQUEST START ===
+[2025-12-18 23:32:27] REQUEST_METHOD: POST
+[2025-12-18 23:32:27] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:32:27] FILES: chunk present
+[2025-12-18 23:32:27] handle_chunk_upload called
+[2025-12-18 23:32:27] Chunk 15 saved successfully
+[2025-12-18 23:33:08] === NEW REQUEST START ===
+[2025-12-18 23:33:08] REQUEST_METHOD: POST
+[2025-12-18 23:33:08] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:33:08] FILES: chunk present
+[2025-12-18 23:33:08] handle_chunk_upload called
+[2025-12-18 23:33:08] Chunk 16 saved successfully
+[2025-12-18 23:33:53] === NEW REQUEST START ===
+[2025-12-18 23:33:53] REQUEST_METHOD: POST
+[2025-12-18 23:33:53] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:33:53] FILES: chunk present
+[2025-12-18 23:33:53] handle_chunk_upload called
+[2025-12-18 23:33:53] Chunk 17 saved successfully
+[2025-12-18 23:34:34] === NEW REQUEST START ===
+[2025-12-18 23:34:34] REQUEST_METHOD: POST
+[2025-12-18 23:34:34] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:34:34] FILES: chunk present
+[2025-12-18 23:34:34] handle_chunk_upload called
+[2025-12-18 23:34:34] Chunk 18 saved successfully
+[2025-12-18 23:35:37] === NEW REQUEST START ===
+[2025-12-18 23:35:37] REQUEST_METHOD: POST
+[2025-12-18 23:35:37] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:35:37] FILES: chunk present
+[2025-12-18 23:35:37] handle_chunk_upload called
+[2025-12-18 23:35:37] Chunk 19 saved successfully
+[2025-12-18 23:36:59] === NEW REQUEST START ===
+[2025-12-18 23:36:59] REQUEST_METHOD: POST
+[2025-12-18 23:36:59] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:36:59] FILES: chunk present
+[2025-12-18 23:36:59] handle_chunk_upload called
+[2025-12-18 23:36:59] Chunk 20 saved successfully
+[2025-12-18 23:37:38] === NEW REQUEST START ===
+[2025-12-18 23:37:38] REQUEST_METHOD: POST
+[2025-12-18 23:37:38] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:37:38] FILES: chunk present
+[2025-12-18 23:37:38] handle_chunk_upload called
+[2025-12-18 23:37:38] Chunk 21 saved successfully
+[2025-12-18 23:38:17] === NEW REQUEST START ===
+[2025-12-18 23:38:17] REQUEST_METHOD: POST
+[2025-12-18 23:38:17] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:38:17] FILES: chunk present
+[2025-12-18 23:38:17] handle_chunk_upload called
+[2025-12-18 23:38:17] Chunk 22 saved successfully
+[2025-12-18 23:38:56] === NEW REQUEST START ===
+[2025-12-18 23:38:56] REQUEST_METHOD: POST
+[2025-12-18 23:38:56] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:38:56] FILES: chunk present
+[2025-12-18 23:38:56] handle_chunk_upload called
+[2025-12-18 23:38:56] Chunk 23 saved successfully
+[2025-12-18 23:39:36] === NEW REQUEST START ===
+[2025-12-18 23:39:36] REQUEST_METHOD: POST
+[2025-12-18 23:39:36] POST keys: chunkIndex, totalChunks, uploadId, originalName, fileSize, year, month, category, subCategory
+[2025-12-18 23:39:36] FILES: chunk present
+[2025-12-18 23:39:36] handle_chunk_upload called
+[2025-12-18 23:39:36] Chunk 24 saved successfully
+[2025-12-18 23:39:36] === NEW REQUEST START ===
+[2025-12-18 23:39:36] REQUEST_METHOD: POST
+[2025-12-18 23:39:36] POST keys: action, uploadId, originalName, totalChunks, year, month, category, subCategory
+[2025-12-18 23:39:36] FILES: no file
+[2025-12-18 23:39:36] handle_finalization started
+[2025-12-18 23:39:36] POST data: {"action":"finalize","uploadId":"upload_1766100060978_a8mn47tf4e","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 23:39:36] Looking for chunks in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766100060978_a8mn47tf4e/
+[2025-12-18 23:39:36] Found 25 chunk files
+[2025-12-18 23:39:36] Creating final file: /home4/uchibada/public_html/payslip/admin/uploads/payslips/payslip_20251218_233936_OCT_PAYSLIP_2025.pdf
+[2025-12-18 23:39:36] File assembled: 252.28 MB
+[2025-12-18 23:39:36] Starting database insert

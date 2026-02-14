@@ -1,0 +1,14 @@
+{
+    "name": "payslip-system",
+    "description": "Payslip Management System for UCH Ibadan",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "tecnickcom/tcpdf": "6.6.2",
+        "setasign/fpdi": "2.5.0",
+        "spatie/pdf-to-text": "1.52.0"
+    },
+    "config": {
+        "platform-check": false
+    }
+}

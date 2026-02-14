@@ -1,0 +1,275 @@
+.glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .stat-card {
+            padding: 1.5rem;
+            border-radius: 12px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .stat-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: inherit;
+            z-index: 1;
+        }
+        
+        .stat-card > * {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .stat-card.total { background: var(--primary-gradient); }
+        .stat-card.admins { background: var(--warning-gradient); }
+        .stat-card.logins { background: var(--success-gradient); }
+        .stat-card.ops { background: var(--info-gradient); }
+        
+        .activity-timeline {
+            position: relative;
+            padding-left: 40px;
+        }
+        
+        .activity-timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+        }
+
+/* Activity preview styling */
+.activity-preview {
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.activity-preview:hover {
+    background-color: #f8f9fa;
+}
+
+/* Modal scrollbar */
+#activityDetailsModal .modal-body [style*="overflow-y: auto"]::-webkit-scrollbar {
+    width: 6px;
+}
+
+#activityDetailsModal .modal-body [style*="overflow-y: auto"]::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+#activityDetailsModal .modal-body [style*="overflow-y: auto"]::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+/* Add to your CSS */
+.activity-details-content {
+    max-width: 100%;
+    word-wrap: break-word;
+}
+
+.detail-item {
+    line-height: 1.5;
+}
+
+.detail-label {
+    font-weight: 500;
+    min-width: 120px;
+    display: inline-block;
+}
+
+.detail-value {
+    font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+    background: #f8f9fa;
+    padding: 2px 6px;
+    border-radius: 3px;
+    border: 1px solid #e9ecef;
+}
+
+.json-details {
+    font-size: 0.9rem;
+}
+
+.text-details {
+    white-space: pre-wrap;
+    word-break: break-word;
+    line-height: 1.5;
+}
+
+.all-details {
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.all-details .json-view div,
+.all-details .array-view div,
+.all-details .text-view div {
+    margin-bottom: 4px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid #eee;
+}
+
+.all-details .json-view div:last-child,
+.all-details .array-view div:last-child,
+.all-details .text-view div:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.full-details-container {
+    max-width: 100%;
+}
+
+.full-details-container .details-preview,
+.full-details-container .full-details {
+    transition: all 0.3s ease;
+}
+
+/* Smooth modal animation */
+.modal.fade .modal-dialog {
+    transform: translateY(-20px);
+    transition: transform 0.3s ease-out;
+}
+
+.modal.show .modal-dialog {
+    transform: translateY(0);
+}
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            border-radius: 10px;
+            background: white;
+            border: 1px solid #e9ecef;
+            transition: all 0.3s;
+        }
+        
+        .timeline-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -30px;
+            top: 20px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 3px solid #667eea;
+            background: white;
+        }
+        
+        .admin-avatar {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 12px;
+            background: var(--primary-gradient);
+        }
+        
+        .badge-type {
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: 500;
+        }
+        
+        .badge-login { background: #e3f2fd; color: #1976d2; }
+        .badge-logout { background: #fce4ec; color: #c2185b; }
+        .badge-operation { background: #e8f5e9; color: #388e3c; }
+        
+        .change-item {
+            padding: 6px 10px;
+            margin-bottom: 4px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            border-left: 3px solid #667eea;
+        }
+        
+        .ip-tag {
+            font-family: 'Consolas', monospace;
+            background: #f1f3f4;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+        }
+        
+        .duration-badge {
+            background: #6c757d;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-size: 0.75em;
+        }
+        
+        .filter-tag {
+            display: inline-flex;
+            align-items: center;
+            background: #e9ecef;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin: 2px;
+            font-size: 0.9em;
+        }
+        
+        .export-btn {
+            background: var(--primary-gradient);
+            color: white;
+            border: none;
+            padding: 8px 24px;
+            border-radius: 25px;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.3s;
+        }
+        
+        .export-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        
+        .pagination .page-link {
+            border-radius: 8px;
+            margin: 0 2px;
+            border: none;
+            color: #667eea;
+        }
+        
+        .pagination .page-item.active .page-link {
+            background: var(--primary-gradient);
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .activity-timeline {
+                padding-left: 30px;
+            }
+            
+            .timeline-item::before {
+                left: -20px;
+            }
+        }

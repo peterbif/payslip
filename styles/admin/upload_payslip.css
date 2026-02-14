@@ -1,0 +1,663 @@
+  body {
+            background-color: #f8f9fa;
+        }
+        .form-container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            max-width: 800px;
+            margin: 30px auto;
+        }
+        .form-title {
+            color: #2c3e50;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 600;
+        }
+        .required-field::after {
+            content: " *";
+            color: red;
+        }
+        .file-upload-wrapper {
+    position: relative;
+    border: 2px dashed #d1d5db;
+    border-radius: 12px;
+    background-color: #f8f9fa;
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.file-upload-wrapper:hover {
+    border-color: rgba(35, 195, 120, 0.94);
+    background-color: #f0f7ff;
+}
+
+.file-upload-wrapper.dragover {
+    border-color: rgba(35, 195, 120, 0.94);
+    background-color: #ebf4ff;
+}
+
+.file-upload-input {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.file-upload-content {
+    padding: 2rem;
+}
+
+.file-upload-icon {
+    color: rgba(35, 195, 120, 0.94);
+    transition: transform 0.2s;
+}
+
+.file-upload-title {
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.file-upload-text {
+    color: #6b7280;
+    margin-bottom: 1rem;
+}
+
+.file-upload-preview {
+    background: #fff;
+    border-radius: 8px;
+    padding: 12px;
+    border: 1px solid #e5e7eb;
+    margin-top: 1rem;
+}
+
+.file-name {
+    font-weight: 500;
+    color: #111827;
+}
+
+.file-size {
+    font-size: 0.8rem;
+}
+
+/* Animation when file is selected */
+.file-upload-wrapper.has-file .file-upload-icon {
+    transform: translateY(-5px);
+}
+
+.file-upload-wrapper.has-file .file-upload-title {
+    color:rgba(35, 195, 120, 0.94);
+}
+
+/* Responsive adjustments */
+@media (max-width: 576px) {
+    .file-upload-content {
+        padding: 1.5rem;
+    }
+    
+    .file-upload-icon i {
+        font-size: 3rem;
+    }
+}
+      /* Modern Loading Overlay Styles */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 9999;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    pointer-events: none; /* Allow clicks through when hidden */
+}
+
+.loading-overlay.show {
+    display: flex;
+    opacity: 1;
+    pointer-events: auto; /* Block clicks when shown */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    background: rgba(15, 23, 42, 0.95); /* Dark semi-transparent background */
+}
+
+/* Background with Particles */
+.overlay-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    overflow: hidden;
+}
+
+.gradient-bg {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center, rgba(14, 167, 91, 0.1) 0%, transparent 70%);
+    animation: rotate 20s linear infinite;
+}
+
+.particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+.particles::before,
+.particles::after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    animation: float 3s infinite ease-in-out;
+}
+
+.particles::before {
+    top: 20%;
+    left: 30%;
+    animation-delay: 0s;
+}
+
+.particles::after {
+    top: 60%;
+    left: 70%;
+    animation-delay: 1.5s;
+}
+
+/* Modern Simplified Loading Overlay */
+.loading-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgb(230, 250, 239);
+    /* background: rgba(15, 23, 42, 0.95); */
+    backdrop-filter: blur(10px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 6;
+    transition: opacity 0.3s ease;
+}
+
+.loading-overlay.show {
+    display: flex;
+    opacity: 1;
+}
+
+/* Overlay Content */
+.overlay-content {
+    width: 90%;
+    max-width: 450px;
+    background: rgba(43, 189, 157, 0);
+    border-radius: 20px;
+    border: 1px solid rgba(23, 141, 72, 0.1);
+    padding: 30px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    animation: slideUp 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Brand Section */
+.loader-brand {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.brand-circle {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #0ea75b, #4361ee);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    color: white;
+    font-size: 24px;
+    box-shadow: 0 8px 25px rgba(14, 167, 91, 0.3);
+}
+
+.brand-text {
+    font-size: 18px;
+    font-weight: 600;
+    color: white;
+    letter-spacing: 0.5px;
+}
+
+/* Modern Spinner */
+.spinner-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.modern-spinner {
+    position: relative;
+    width: 40px;
+    height: 40px;
+}
+
+.spinner-ring {
+    width: 100%;
+    height: 100%;
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-top-color: #0ea75b;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.spinner-dot {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 8px;
+    height: 8px;
+    background: #13af4f;
+    border-radius: 50%;
+    box-shadow: 0 0 10px rgba(35, 139, 66, 0.5);
+}
+
+/* Status Section */
+.status-section {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.status-main {
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 5px;
+}
+
+.status-sub {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* Progress Section */
+.progress-section {
+    margin: 25px 0;
+}
+
+/* Circular Progress */
+.circular-progress-wrapper {
+    position: relative;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+}
+
+.circular-progress {
+    transform: rotate(-90deg);
+}
+
+.circular-progress-wrapper svg {
+    width: 100%;
+    height: 100%;
+}
+.progress-background {
+    stroke: #e9ecef;
+}
+.progress-bg {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.1);
+    stroke-width: 4;
+}
+
+.progress-fill {
+    stroke: var(--primary-color);
+    transition: stroke-dashoffset 0.3s ease;
+}
+
+.progress-percent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--light-color);
+}
+
+/* Linear Progress Bar */
+.linear-progress {
+    margin-top: 30px;
+}
+
+.progress-track {
+    height: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #0ea75b, #4361ee);
+    border-radius: 3px;
+    width: 0%;
+    transition: width 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress-bar::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, 
+        transparent, 
+        rgba(255, 255, 255, 0.4), 
+        transparent);
+    animation: shimmer 2s infinite;
+}
+
+.progress-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #94a3b8;
+}
+
+/* File Information */
+.file-info-section {
+    margin: 25px 0;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, rgba(14, 167, 91, 0.2), rgba(67, 97, 238, 0.2));
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0ea75b;
+    font-size: 14px;
+}
+
+.info-content {
+    flex: 1;
+}
+
+.info-label {
+    font-size: 11px;
+    color: #94a3b8;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 2px;
+}
+
+.info-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: white;
+}
+
+/* Chunk Info */
+.chunk-info {
+    margin: 20px 0;
+    padding: 15px;
+    background: rgba(14, 167, 91, 0.1);
+    border-radius: 12px;
+    border: 1px solid rgba(14, 167, 91, 0.2);
+    display: none;
+}
+
+.chunk-info.show {
+    display: block;
+    animation: fadeIn 0.3s ease;
+}
+
+.chunk-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0ea75b;
+    margin-bottom: 10px;
+}
+
+.chunk-progress {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.chunk-bar {
+    flex: 1;
+    height: 4px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.chunk-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #0ea75b, #4361ee);
+    border-radius: 2px;
+    width: 0%;
+    transition: width 0.3s ease;
+}
+
+.chunk-text {
+    font-size: 12px;
+    color: #94a3b8;
+    min-width: 70px;
+    text-align: right;
+}
+/* Add to your CSS */
+#chunkInfo {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    background: var(--primary-light);
+    border-radius: var(--border-radius-md);
+}
+
+#chunkInfo.show {
+    display: block;
+}
+
+/* Action Buttons */
+.action-section {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0 20px;
+}
+
+.btn-action {
+    padding: 12px 24px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-pause {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.btn-pause:hover {
+    background: rgba(255, 255, 255, 0.15);
+    transform: translateY(-2px);
+}
+
+.btn-pause.paused {
+    background: rgba(14, 167, 91, 0.2);
+    border-color: rgba(14, 167, 91, 0.3);
+}
+
+.btn-pause.paused i::before {
+    content: "\f04b"; /* fa-play icon */
+}
+
+.btn-cancel {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: white;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+
+.btn-cancel:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* Tips Section */
+.tips-section {
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+}
+
+.tip-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+.tip-item i {
+    color: #0ea75b;
+    font-size: 14px;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Gradient Definition for SVG */
+.progress-fill {
+    stroke: url(#progressGradient);
+}
+
+/* Add this inside the SVG */
+/* <defs>
+    <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#0ea75b" />
+        <stop offset="100%" stop-color="#4361ee" />
+    </linearGradient>
+</defs> */
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .overlay-content {
+        width: 95%;
+        padding: 25px 20px;
+        max-width: 400px;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .action-section {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .btn-action {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .overlay-content {
+        padding: 20px 15px;
+        border-radius: 16px;
+    }
+    
+    .brand-text {
+        font-size: 16px;
+    }
+    
+    .status-main {
+        font-size: 15px;
+    }
+    
+    .status-sub {
+        font-size: 13px;
+    }
+    
+    .circular-progress-wrapper {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 20px;
+    }
+    
+    .progress-percent {
+        font-size: 18px;
+    }
+}

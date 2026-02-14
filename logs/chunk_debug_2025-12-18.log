@@ -1,0 +1,1239 @@
+[2025-12-18 13:30:07] Raw input length: 0
+[2025-12-18 13:30:07] Request method: POST
+[2025-12-18 13:30:07] Content type: multipart/form-data; boundary=----WebKitFormBoundaryTLQEjzu2B8uZD4io
+[2025-12-18 13:30:07] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:07] POST data: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:07] FILES data count: 1
+[2025-12-18 13:30:07] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='0', totalChunks='25'
+[2025-12-18 13:30:07] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0000.tmp (10581352 bytes)
+[2025-12-18 13:30:07] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:11] Raw input length: 0
+[2025-12-18 13:30:11] Request method: POST
+[2025-12-18 13:30:11] Content type: multipart/form-data; boundary=----WebKitFormBoundarybDpp5Yr78glkBa7R
+[2025-12-18 13:30:11] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:11] POST data: {"chunkIndex":"1","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:11] FILES data count: 1
+[2025-12-18 13:30:11] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='1', totalChunks='25'
+[2025-12-18 13:30:11] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0001.tmp (10581352 bytes)
+[2025-12-18 13:30:11] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:15] Raw input length: 0
+[2025-12-18 13:30:15] Request method: POST
+[2025-12-18 13:30:15] Content type: multipart/form-data; boundary=----WebKitFormBoundaryDCFm0YbcJbG8p8ZU
+[2025-12-18 13:30:15] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:15] POST data: {"chunkIndex":"2","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:15] FILES data count: 1
+[2025-12-18 13:30:15] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='2', totalChunks='25'
+[2025-12-18 13:30:15] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0002.tmp (10581352 bytes)
+[2025-12-18 13:30:15] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:18] Raw input length: 0
+[2025-12-18 13:30:18] Request method: POST
+[2025-12-18 13:30:18] Content type: multipart/form-data; boundary=----WebKitFormBoundarym8lUIiv4rOBVybFd
+[2025-12-18 13:30:18] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:18] POST data: {"chunkIndex":"3","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:18] FILES data count: 1
+[2025-12-18 13:30:18] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='3', totalChunks='25'
+[2025-12-18 13:30:18] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0003.tmp (10581352 bytes)
+[2025-12-18 13:30:18] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:22] Raw input length: 0
+[2025-12-18 13:30:22] Request method: POST
+[2025-12-18 13:30:22] Content type: multipart/form-data; boundary=----WebKitFormBoundaryIPDPIMh4rq0wMCPN
+[2025-12-18 13:30:22] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:22] POST data: {"chunkIndex":"4","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:22] FILES data count: 1
+[2025-12-18 13:30:22] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='4', totalChunks='25'
+[2025-12-18 13:30:22] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0004.tmp (10581352 bytes)
+[2025-12-18 13:30:22] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:26] Raw input length: 0
+[2025-12-18 13:30:26] Request method: POST
+[2025-12-18 13:30:26] Content type: multipart/form-data; boundary=----WebKitFormBoundarydHG748NVOFaPsl4N
+[2025-12-18 13:30:26] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:26] POST data: {"chunkIndex":"5","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:26] FILES data count: 1
+[2025-12-18 13:30:26] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='5', totalChunks='25'
+[2025-12-18 13:30:27] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0005.tmp (10581352 bytes)
+[2025-12-18 13:30:27] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:30] Raw input length: 0
+[2025-12-18 13:30:30] Request method: POST
+[2025-12-18 13:30:30] Content type: multipart/form-data; boundary=----WebKitFormBoundaryNr3scrJZBKojMHCB
+[2025-12-18 13:30:30] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:30] POST data: {"chunkIndex":"6","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:30] FILES data count: 1
+[2025-12-18 13:30:30] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='6', totalChunks='25'
+[2025-12-18 13:30:30] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0006.tmp (10581352 bytes)
+[2025-12-18 13:30:30] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:34] Raw input length: 0
+[2025-12-18 13:30:34] Request method: POST
+[2025-12-18 13:30:34] Content type: multipart/form-data; boundary=----WebKitFormBoundaryGMXox6U7m54hXYSz
+[2025-12-18 13:30:34] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:34] POST data: {"chunkIndex":"7","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:34] FILES data count: 1
+[2025-12-18 13:30:34] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='7', totalChunks='25'
+[2025-12-18 13:30:34] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0007.tmp (10581352 bytes)
+[2025-12-18 13:30:34] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:38] Raw input length: 0
+[2025-12-18 13:30:38] Request method: POST
+[2025-12-18 13:30:38] Content type: multipart/form-data; boundary=----WebKitFormBoundaryuIwYZAbdN6racz6K
+[2025-12-18 13:30:38] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:38] POST data: {"chunkIndex":"8","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:38] FILES data count: 1
+[2025-12-18 13:30:38] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='8', totalChunks='25'
+[2025-12-18 13:30:38] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0008.tmp (10581352 bytes)
+[2025-12-18 13:30:38] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:43] Raw input length: 0
+[2025-12-18 13:30:43] Request method: POST
+[2025-12-18 13:30:43] Content type: multipart/form-data; boundary=----WebKitFormBoundaryKLs0rVEwQSlhDIT0
+[2025-12-18 13:30:43] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:43] POST data: {"chunkIndex":"9","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:43] FILES data count: 1
+[2025-12-18 13:30:43] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='9', totalChunks='25'
+[2025-12-18 13:30:43] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0009.tmp (10581352 bytes)
+[2025-12-18 13:30:43] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:47] Raw input length: 0
+[2025-12-18 13:30:47] Request method: POST
+[2025-12-18 13:30:47] Content type: multipart/form-data; boundary=----WebKitFormBoundaryx8JdgzSQMFyuRGta
+[2025-12-18 13:30:47] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:47] POST data: {"chunkIndex":"10","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:47] FILES data count: 1
+[2025-12-18 13:30:47] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='10', totalChunks='25'
+[2025-12-18 13:30:47] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0010.tmp (10581352 bytes)
+[2025-12-18 13:30:47] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:51] Raw input length: 0
+[2025-12-18 13:30:51] Request method: POST
+[2025-12-18 13:30:51] Content type: multipart/form-data; boundary=----WebKitFormBoundaryqIVLDltFCDwoYxq9
+[2025-12-18 13:30:51] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:51] POST data: {"chunkIndex":"11","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:51] FILES data count: 1
+[2025-12-18 13:30:51] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='11', totalChunks='25'
+[2025-12-18 13:30:51] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0011.tmp (10581352 bytes)
+[2025-12-18 13:30:51] === CHUNK UPLOAD END ===
+[2025-12-18 13:30:55] Raw input length: 0
+[2025-12-18 13:30:55] Request method: POST
+[2025-12-18 13:30:55] Content type: multipart/form-data; boundary=----WebKitFormBoundaryUcZFMWAPoQnBUQRO
+[2025-12-18 13:30:55] === CHUNK UPLOAD START ===
+[2025-12-18 13:30:55] POST data: {"chunkIndex":"12","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:30:55] FILES data count: 1
+[2025-12-18 13:30:55] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='12', totalChunks='25'
+[2025-12-18 13:30:55] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0012.tmp (10581352 bytes)
+[2025-12-18 13:30:55] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:00] Raw input length: 0
+[2025-12-18 13:31:00] Request method: POST
+[2025-12-18 13:31:00] Content type: multipart/form-data; boundary=----WebKitFormBoundaryV20pB3pdQXluXx2B
+[2025-12-18 13:31:00] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:00] POST data: {"chunkIndex":"13","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:00] FILES data count: 1
+[2025-12-18 13:31:00] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='13', totalChunks='25'
+[2025-12-18 13:31:00] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0013.tmp (10581352 bytes)
+[2025-12-18 13:31:00] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:05] Raw input length: 0
+[2025-12-18 13:31:05] Request method: POST
+[2025-12-18 13:31:05] Content type: multipart/form-data; boundary=----WebKitFormBoundaryn0Kxq97AbeQQVvlj
+[2025-12-18 13:31:05] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:05] POST data: {"chunkIndex":"14","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:05] FILES data count: 1
+[2025-12-18 13:31:05] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='14', totalChunks='25'
+[2025-12-18 13:31:05] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0014.tmp (10581352 bytes)
+[2025-12-18 13:31:05] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:10] Raw input length: 0
+[2025-12-18 13:31:10] Request method: POST
+[2025-12-18 13:31:10] Content type: multipart/form-data; boundary=----WebKitFormBoundary4cAwQ9UVDmAzCmKp
+[2025-12-18 13:31:10] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:10] POST data: {"chunkIndex":"15","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:10] FILES data count: 1
+[2025-12-18 13:31:10] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='15', totalChunks='25'
+[2025-12-18 13:31:10] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0015.tmp (10581352 bytes)
+[2025-12-18 13:31:10] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:14] Raw input length: 0
+[2025-12-18 13:31:14] Request method: POST
+[2025-12-18 13:31:14] Content type: multipart/form-data; boundary=----WebKitFormBoundaryHTfA47NW0JfdyB0o
+[2025-12-18 13:31:14] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:14] POST data: {"chunkIndex":"16","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:14] FILES data count: 1
+[2025-12-18 13:31:14] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='16', totalChunks='25'
+[2025-12-18 13:31:14] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0016.tmp (10581352 bytes)
+[2025-12-18 13:31:14] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:19] Raw input length: 0
+[2025-12-18 13:31:19] Request method: POST
+[2025-12-18 13:31:19] Content type: multipart/form-data; boundary=----WebKitFormBoundarylguTWppvnvCABd9x
+[2025-12-18 13:31:19] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:19] POST data: {"chunkIndex":"17","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:19] FILES data count: 1
+[2025-12-18 13:31:19] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='17', totalChunks='25'
+[2025-12-18 13:31:19] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0017.tmp (10581352 bytes)
+[2025-12-18 13:31:19] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:23] Raw input length: 0
+[2025-12-18 13:31:23] Request method: POST
+[2025-12-18 13:31:23] Content type: multipart/form-data; boundary=----WebKitFormBoundaryixGW6upfS6o8StR4
+[2025-12-18 13:31:23] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:23] POST data: {"chunkIndex":"18","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:23] FILES data count: 1
+[2025-12-18 13:31:23] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='18', totalChunks='25'
+[2025-12-18 13:31:23] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0018.tmp (10581352 bytes)
+[2025-12-18 13:31:23] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:27] Raw input length: 0
+[2025-12-18 13:31:27] Request method: POST
+[2025-12-18 13:31:27] Content type: multipart/form-data; boundary=----WebKitFormBoundary3CBT8UuCZf0HRbO6
+[2025-12-18 13:31:27] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:27] POST data: {"chunkIndex":"19","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:27] FILES data count: 1
+[2025-12-18 13:31:27] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='19', totalChunks='25'
+[2025-12-18 13:31:27] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0019.tmp (10581352 bytes)
+[2025-12-18 13:31:27] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:31] Raw input length: 0
+[2025-12-18 13:31:31] Request method: POST
+[2025-12-18 13:31:31] Content type: multipart/form-data; boundary=----WebKitFormBoundaryiok2Y1W2hG10Hhv5
+[2025-12-18 13:31:31] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:31] POST data: {"chunkIndex":"20","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:31] FILES data count: 1
+[2025-12-18 13:31:31] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='20', totalChunks='25'
+[2025-12-18 13:31:31] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0020.tmp (10581352 bytes)
+[2025-12-18 13:31:31] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:43] Raw input length: 0
+[2025-12-18 13:31:43] Request method: POST
+[2025-12-18 13:31:43] Content type: multipart/form-data; boundary=----WebKitFormBoundarykvXKdkXhEknRDInX
+[2025-12-18 13:31:43] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:43] POST data: {"chunkIndex":"21","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:43] FILES data count: 1
+[2025-12-18 13:31:43] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='21', totalChunks='25'
+[2025-12-18 13:31:43] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0021.tmp (10581352 bytes)
+[2025-12-18 13:31:43] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:48] Raw input length: 0
+[2025-12-18 13:31:48] Request method: POST
+[2025-12-18 13:31:48] Content type: multipart/form-data; boundary=----WebKitFormBoundaryvBR4UBFbcnbvNIfI
+[2025-12-18 13:31:48] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:48] POST data: {"chunkIndex":"22","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:48] FILES data count: 1
+[2025-12-18 13:31:48] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='22', totalChunks='25'
+[2025-12-18 13:31:48] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0022.tmp (10581352 bytes)
+[2025-12-18 13:31:48] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:52] Raw input length: 0
+[2025-12-18 13:31:52] Request method: POST
+[2025-12-18 13:31:52] Content type: multipart/form-data; boundary=----WebKitFormBoundarybMUABfVA731sVC11
+[2025-12-18 13:31:52] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:52] POST data: {"chunkIndex":"23","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:52] FILES data count: 1
+[2025-12-18 13:31:52] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='23', totalChunks='25'
+[2025-12-18 13:31:52] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0023.tmp (10581352 bytes)
+[2025-12-18 13:31:52] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:58] Raw input length: 0
+[2025-12-18 13:31:58] Request method: POST
+[2025-12-18 13:31:58] Content type: multipart/form-data; boundary=----WebKitFormBoundaryb1bCOoauCDbffSy4
+[2025-12-18 13:31:58] === CHUNK UPLOAD START ===
+[2025-12-18 13:31:58] POST data: {"chunkIndex":"24","totalChunks":"25","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:58] FILES data count: 1
+[2025-12-18 13:31:58] Received: uploadId='upload_1766064596316_hz4niydpdfo', chunkIndex='24', totalChunks='25'
+[2025-12-18 13:31:58] Chunk saved: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766064596316_hz4niydpdfo/chunk_0024.tmp (10581343 bytes)
+[2025-12-18 13:31:58] === CHUNK UPLOAD END ===
+[2025-12-18 13:31:58] Raw input length: 155
+[2025-12-18 13:31:58] Request method: POST
+[2025-12-18 13:31:58] Content type: application/x-www-form-urlencoded; charset=UTF-8
+[2025-12-18 13:31:58] === FINALIZE START ===
+[2025-12-18 13:31:58] Finalize POST: {"action":"finalize","uploadId":"upload_1766064596316_hz4niydpdfo","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:31:58] Database error: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'uchibada_payslip_db.payslips' doesn't exist
+[2025-12-18 13:31:58] === FINALIZE END ===
+[2025-12-18 13:55:55] Raw input length: 0
+[2025-12-18 13:55:55] Request method: POST
+[2025-12-18 13:55:55] Content type: multipart/form-data; boundary=----WebKitFormBoundaryZ6nActl1DS6YUClx
+[2025-12-18 13:55:55] === CHUNK UPLOAD START ===
+[2025-12-18 13:55:55] POST data: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:55:55] FILES data count: 1
+[2025-12-18 13:55:55] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='0', totalChunks='25'
+[2025-12-18 13:55:55] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0000.tmp (10581352 bytes)
+[2025-12-18 13:55:55] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:03] Raw input length: 0
+[2025-12-18 13:56:03] Request method: POST
+[2025-12-18 13:56:03] Content type: multipart/form-data; boundary=----WebKitFormBoundaryZskronEdixa609AF
+[2025-12-18 13:56:03] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:03] POST data: {"chunkIndex":"1","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:03] FILES data count: 1
+[2025-12-18 13:56:03] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='1', totalChunks='25'
+[2025-12-18 13:56:03] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0001.tmp (10581352 bytes)
+[2025-12-18 13:56:03] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:09] Raw input length: 0
+[2025-12-18 13:56:09] Request method: POST
+[2025-12-18 13:56:09] Content type: multipart/form-data; boundary=----WebKitFormBoundaryldr9AFwNvs4IdJNY
+[2025-12-18 13:56:09] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:09] POST data: {"chunkIndex":"2","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:09] FILES data count: 1
+[2025-12-18 13:56:09] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='2', totalChunks='25'
+[2025-12-18 13:56:09] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0002.tmp (10581352 bytes)
+[2025-12-18 13:56:09] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:16] Raw input length: 0
+[2025-12-18 13:56:16] Request method: POST
+[2025-12-18 13:56:16] Content type: multipart/form-data; boundary=----WebKitFormBoundary1tIOR6GLV8bJBoLg
+[2025-12-18 13:56:16] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:16] POST data: {"chunkIndex":"3","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:16] FILES data count: 1
+[2025-12-18 13:56:16] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='3', totalChunks='25'
+[2025-12-18 13:56:16] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0003.tmp (10581352 bytes)
+[2025-12-18 13:56:16] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:23] Raw input length: 0
+[2025-12-18 13:56:23] Request method: POST
+[2025-12-18 13:56:23] Content type: multipart/form-data; boundary=----WebKitFormBoundaryBO9NlpNfw18KuUc6
+[2025-12-18 13:56:23] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:23] POST data: {"chunkIndex":"4","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:23] FILES data count: 1
+[2025-12-18 13:56:23] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='4', totalChunks='25'
+[2025-12-18 13:56:23] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0004.tmp (10581352 bytes)
+[2025-12-18 13:56:23] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:31] Raw input length: 0
+[2025-12-18 13:56:31] Request method: POST
+[2025-12-18 13:56:31] Content type: multipart/form-data; boundary=----WebKitFormBoundarypBcRbRdPifWBT87I
+[2025-12-18 13:56:31] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:31] POST data: {"chunkIndex":"5","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:31] FILES data count: 1
+[2025-12-18 13:56:31] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='5', totalChunks='25'
+[2025-12-18 13:56:31] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0005.tmp (10581352 bytes)
+[2025-12-18 13:56:31] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:38] Raw input length: 0
+[2025-12-18 13:56:38] Request method: POST
+[2025-12-18 13:56:38] Content type: multipart/form-data; boundary=----WebKitFormBoundaryvUm4Mkaia33maOMz
+[2025-12-18 13:56:38] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:38] POST data: {"chunkIndex":"6","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:38] FILES data count: 1
+[2025-12-18 13:56:38] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='6', totalChunks='25'
+[2025-12-18 13:56:38] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0006.tmp (10581352 bytes)
+[2025-12-18 13:56:38] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:45] Raw input length: 0
+[2025-12-18 13:56:45] Request method: POST
+[2025-12-18 13:56:45] Content type: multipart/form-data; boundary=----WebKitFormBoundaryniePB0Q5JqsRQpd4
+[2025-12-18 13:56:45] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:45] POST data: {"chunkIndex":"7","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:45] FILES data count: 1
+[2025-12-18 13:56:45] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='7', totalChunks='25'
+[2025-12-18 13:56:45] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0007.tmp (10581352 bytes)
+[2025-12-18 13:56:45] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:51] Raw input length: 0
+[2025-12-18 13:56:51] Request method: POST
+[2025-12-18 13:56:51] Content type: multipart/form-data; boundary=----WebKitFormBoundary6ad7sTvv5QmB9dN9
+[2025-12-18 13:56:51] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:51] POST data: {"chunkIndex":"8","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:51] FILES data count: 1
+[2025-12-18 13:56:51] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='8', totalChunks='25'
+[2025-12-18 13:56:51] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0008.tmp (10581352 bytes)
+[2025-12-18 13:56:51] === CHUNK UPLOAD END ===
+[2025-12-18 13:56:58] Raw input length: 0
+[2025-12-18 13:56:58] Request method: POST
+[2025-12-18 13:56:58] Content type: multipart/form-data; boundary=----WebKitFormBoundaryEq2ZBxCjdBPjX9ap
+[2025-12-18 13:56:58] === CHUNK UPLOAD START ===
+[2025-12-18 13:56:58] POST data: {"chunkIndex":"9","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:56:58] FILES data count: 1
+[2025-12-18 13:56:58] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='9', totalChunks='25'
+[2025-12-18 13:56:58] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0009.tmp (10581352 bytes)
+[2025-12-18 13:56:58] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:08] Raw input length: 0
+[2025-12-18 13:57:08] Request method: POST
+[2025-12-18 13:57:08] Content type: multipart/form-data; boundary=----WebKitFormBoundarylQjHPWslJhKHIMDg
+[2025-12-18 13:57:08] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:08] POST data: {"chunkIndex":"10","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:08] FILES data count: 1
+[2025-12-18 13:57:08] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='10', totalChunks='25'
+[2025-12-18 13:57:08] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0010.tmp (10581352 bytes)
+[2025-12-18 13:57:08] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:15] Raw input length: 0
+[2025-12-18 13:57:15] Request method: POST
+[2025-12-18 13:57:15] Content type: multipart/form-data; boundary=----WebKitFormBoundaryMdJAwsNq3ANFgwIt
+[2025-12-18 13:57:15] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:15] POST data: {"chunkIndex":"11","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:15] FILES data count: 1
+[2025-12-18 13:57:15] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='11', totalChunks='25'
+[2025-12-18 13:57:15] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0011.tmp (10581352 bytes)
+[2025-12-18 13:57:15] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:22] Raw input length: 0
+[2025-12-18 13:57:22] Request method: POST
+[2025-12-18 13:57:22] Content type: multipart/form-data; boundary=----WebKitFormBoundaryqvstGAShu7ucst6X
+[2025-12-18 13:57:22] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:22] POST data: {"chunkIndex":"12","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:22] FILES data count: 1
+[2025-12-18 13:57:22] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='12', totalChunks='25'
+[2025-12-18 13:57:22] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0012.tmp (10581352 bytes)
+[2025-12-18 13:57:22] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:29] Raw input length: 0
+[2025-12-18 13:57:29] Request method: POST
+[2025-12-18 13:57:29] Content type: multipart/form-data; boundary=----WebKitFormBoundary0GJhWxpBKac9pQDz
+[2025-12-18 13:57:29] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:29] POST data: {"chunkIndex":"13","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:29] FILES data count: 1
+[2025-12-18 13:57:29] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='13', totalChunks='25'
+[2025-12-18 13:57:29] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0013.tmp (10581352 bytes)
+[2025-12-18 13:57:29] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:35] Raw input length: 0
+[2025-12-18 13:57:35] Request method: POST
+[2025-12-18 13:57:35] Content type: multipart/form-data; boundary=----WebKitFormBoundarym2vDo4HNh10sR0BQ
+[2025-12-18 13:57:35] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:35] POST data: {"chunkIndex":"14","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:35] FILES data count: 1
+[2025-12-18 13:57:35] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='14', totalChunks='25'
+[2025-12-18 13:57:35] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0014.tmp (10581352 bytes)
+[2025-12-18 13:57:35] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:42] Raw input length: 0
+[2025-12-18 13:57:42] Request method: POST
+[2025-12-18 13:57:42] Content type: multipart/form-data; boundary=----WebKitFormBoundaryy2ujAyBg0qVY9rt8
+[2025-12-18 13:57:42] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:42] POST data: {"chunkIndex":"15","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:42] FILES data count: 1
+[2025-12-18 13:57:42] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='15', totalChunks='25'
+[2025-12-18 13:57:42] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0015.tmp (10581352 bytes)
+[2025-12-18 13:57:42] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:48] Raw input length: 0
+[2025-12-18 13:57:48] Request method: POST
+[2025-12-18 13:57:48] Content type: multipart/form-data; boundary=----WebKitFormBoundarydxTTRnUAIOKqNJV6
+[2025-12-18 13:57:48] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:48] POST data: {"chunkIndex":"16","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:48] FILES data count: 1
+[2025-12-18 13:57:48] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='16', totalChunks='25'
+[2025-12-18 13:57:48] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0016.tmp (10581352 bytes)
+[2025-12-18 13:57:48] === CHUNK UPLOAD END ===
+[2025-12-18 13:57:54] Raw input length: 0
+[2025-12-18 13:57:54] Request method: POST
+[2025-12-18 13:57:54] Content type: multipart/form-data; boundary=----WebKitFormBoundaryJkghb9v8B7yDamBK
+[2025-12-18 13:57:54] === CHUNK UPLOAD START ===
+[2025-12-18 13:57:54] POST data: {"chunkIndex":"17","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:57:54] FILES data count: 1
+[2025-12-18 13:57:54] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='17', totalChunks='25'
+[2025-12-18 13:57:54] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0017.tmp (10581352 bytes)
+[2025-12-18 13:57:54] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:00] Raw input length: 0
+[2025-12-18 13:58:00] Request method: POST
+[2025-12-18 13:58:00] Content type: multipart/form-data; boundary=----WebKitFormBoundaryP3jfIquA9moiaF01
+[2025-12-18 13:58:00] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:00] POST data: {"chunkIndex":"18","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:00] FILES data count: 1
+[2025-12-18 13:58:00] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='18', totalChunks='25'
+[2025-12-18 13:58:00] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0018.tmp (10581352 bytes)
+[2025-12-18 13:58:00] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:06] Raw input length: 0
+[2025-12-18 13:58:06] Request method: POST
+[2025-12-18 13:58:06] Content type: multipart/form-data; boundary=----WebKitFormBoundarykWcrbiMUple1c5Lc
+[2025-12-18 13:58:06] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:06] POST data: {"chunkIndex":"19","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:06] FILES data count: 1
+[2025-12-18 13:58:06] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='19', totalChunks='25'
+[2025-12-18 13:58:06] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0019.tmp (10581352 bytes)
+[2025-12-18 13:58:06] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:12] Raw input length: 0
+[2025-12-18 13:58:12] Request method: POST
+[2025-12-18 13:58:12] Content type: multipart/form-data; boundary=----WebKitFormBoundaryXrMigztoE2BuKzjp
+[2025-12-18 13:58:12] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:12] POST data: {"chunkIndex":"20","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:12] FILES data count: 1
+[2025-12-18 13:58:12] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='20', totalChunks='25'
+[2025-12-18 13:58:12] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0020.tmp (10581352 bytes)
+[2025-12-18 13:58:12] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:23] Raw input length: 0
+[2025-12-18 13:58:23] Request method: POST
+[2025-12-18 13:58:23] Content type: multipart/form-data; boundary=----WebKitFormBoundaryvVoSCf0hJSxBmsli
+[2025-12-18 13:58:23] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:23] POST data: {"chunkIndex":"21","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:23] FILES data count: 1
+[2025-12-18 13:58:23] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='21', totalChunks='25'
+[2025-12-18 13:58:23] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0021.tmp (10581352 bytes)
+[2025-12-18 13:58:23] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:29] Raw input length: 0
+[2025-12-18 13:58:29] Request method: POST
+[2025-12-18 13:58:29] Content type: multipart/form-data; boundary=----WebKitFormBoundaryrrRyGTQKHQCouMHW
+[2025-12-18 13:58:29] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:29] POST data: {"chunkIndex":"22","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:29] FILES data count: 1
+[2025-12-18 13:58:29] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='22', totalChunks='25'
+[2025-12-18 13:58:29] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0022.tmp (10581352 bytes)
+[2025-12-18 13:58:29] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:34] Raw input length: 0
+[2025-12-18 13:58:34] Request method: POST
+[2025-12-18 13:58:34] Content type: multipart/form-data; boundary=----WebKitFormBoundary7YaxXTe05hBDjXV9
+[2025-12-18 13:58:34] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:34] POST data: {"chunkIndex":"23","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:34] FILES data count: 1
+[2025-12-18 13:58:34] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='23', totalChunks='25'
+[2025-12-18 13:58:34] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0023.tmp (10581352 bytes)
+[2025-12-18 13:58:34] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:41] Raw input length: 0
+[2025-12-18 13:58:41] Request method: POST
+[2025-12-18 13:58:41] Content type: multipart/form-data; boundary=----WebKitFormBoundaryeCBaDn1irhzjDBrO
+[2025-12-18 13:58:41] === CHUNK UPLOAD START ===
+[2025-12-18 13:58:41] POST data: {"chunkIndex":"24","totalChunks":"25","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:41] FILES data count: 1
+[2025-12-18 13:58:41] Received: uploadId='upload_1766066148635_0u71wfa9a55o', chunkIndex='24', totalChunks='25'
+[2025-12-18 13:58:41] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066148635_0u71wfa9a55o/chunk_0024.tmp (10581343 bytes)
+[2025-12-18 13:58:41] === CHUNK UPLOAD END ===
+[2025-12-18 13:58:41] Raw input length: 156
+[2025-12-18 13:58:41] Request method: POST
+[2025-12-18 13:58:41] Content type: application/x-www-form-urlencoded; charset=UTF-8
+[2025-12-18 13:58:41] === FINALIZE START ===
+[2025-12-18 13:58:41] Finalize POST: {"action":"finalize","uploadId":"upload_1766066148635_0u71wfa9a55o","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 13:58:41] Chunk mismatch: Expected 25, found 0
+[2025-12-18 14:01:34] Raw input length: 0
+[2025-12-18 14:01:34] Request method: POST
+[2025-12-18 14:01:34] Content type: multipart/form-data; boundary=----WebKitFormBoundaryecRl4iV6Of5d1SA4
+[2025-12-18 14:01:34] === CHUNK UPLOAD START ===
+[2025-12-18 14:01:34] POST data: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:01:34] FILES data count: 1
+[2025-12-18 14:01:34] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='0', totalChunks='25'
+[2025-12-18 14:01:34] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0000.tmp (10581352 bytes)
+[2025-12-18 14:01:34] === CHUNK UPLOAD END ===
+[2025-12-18 14:01:41] Raw input length: 0
+[2025-12-18 14:01:41] Request method: POST
+[2025-12-18 14:01:41] Content type: multipart/form-data; boundary=----WebKitFormBoundarywZQsQmsOxtLrjLBE
+[2025-12-18 14:01:41] === CHUNK UPLOAD START ===
+[2025-12-18 14:01:41] POST data: {"chunkIndex":"1","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:01:41] FILES data count: 1
+[2025-12-18 14:01:41] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='1', totalChunks='25'
+[2025-12-18 14:01:41] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0001.tmp (10581352 bytes)
+[2025-12-18 14:01:41] === CHUNK UPLOAD END ===
+[2025-12-18 14:01:48] Raw input length: 0
+[2025-12-18 14:01:48] Request method: POST
+[2025-12-18 14:01:48] Content type: multipart/form-data; boundary=----WebKitFormBoundaryQKgHEgBmWnArQiAx
+[2025-12-18 14:01:48] === CHUNK UPLOAD START ===
+[2025-12-18 14:01:48] POST data: {"chunkIndex":"2","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:01:48] FILES data count: 1
+[2025-12-18 14:01:48] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='2', totalChunks='25'
+[2025-12-18 14:01:48] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0002.tmp (10581352 bytes)
+[2025-12-18 14:01:48] === CHUNK UPLOAD END ===
+[2025-12-18 14:01:54] Raw input length: 0
+[2025-12-18 14:01:54] Request method: POST
+[2025-12-18 14:01:54] Content type: multipart/form-data; boundary=----WebKitFormBoundary3SaXeqvGI8DBkNJv
+[2025-12-18 14:01:54] === CHUNK UPLOAD START ===
+[2025-12-18 14:01:54] POST data: {"chunkIndex":"3","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:01:54] FILES data count: 1
+[2025-12-18 14:01:54] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='3', totalChunks='25'
+[2025-12-18 14:01:54] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0003.tmp (10581352 bytes)
+[2025-12-18 14:01:54] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:00] Raw input length: 0
+[2025-12-18 14:02:00] Request method: POST
+[2025-12-18 14:02:00] Content type: multipart/form-data; boundary=----WebKitFormBoundarysRq9Ja6LhGTo6nBA
+[2025-12-18 14:02:00] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:00] POST data: {"chunkIndex":"4","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:00] FILES data count: 1
+[2025-12-18 14:02:00] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='4', totalChunks='25'
+[2025-12-18 14:02:00] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0004.tmp (10581352 bytes)
+[2025-12-18 14:02:00] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:07] Raw input length: 0
+[2025-12-18 14:02:07] Request method: POST
+[2025-12-18 14:02:07] Content type: multipart/form-data; boundary=----WebKitFormBoundarypMokJF2K9I6nzsrQ
+[2025-12-18 14:02:07] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:07] POST data: {"chunkIndex":"5","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:07] FILES data count: 1
+[2025-12-18 14:02:07] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='5', totalChunks='25'
+[2025-12-18 14:02:07] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0005.tmp (10581352 bytes)
+[2025-12-18 14:02:07] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:13] Raw input length: 0
+[2025-12-18 14:02:13] Request method: POST
+[2025-12-18 14:02:13] Content type: multipart/form-data; boundary=----WebKitFormBoundaryAMQEcPyqBZN6wULt
+[2025-12-18 14:02:13] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:13] POST data: {"chunkIndex":"6","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:13] FILES data count: 1
+[2025-12-18 14:02:13] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='6', totalChunks='25'
+[2025-12-18 14:02:13] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0006.tmp (10581352 bytes)
+[2025-12-18 14:02:13] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:19] Raw input length: 0
+[2025-12-18 14:02:19] Request method: POST
+[2025-12-18 14:02:19] Content type: multipart/form-data; boundary=----WebKitFormBoundarybTeGx4AV2CTbdZt3
+[2025-12-18 14:02:19] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:19] POST data: {"chunkIndex":"7","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:19] FILES data count: 1
+[2025-12-18 14:02:19] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='7', totalChunks='25'
+[2025-12-18 14:02:19] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0007.tmp (10581352 bytes)
+[2025-12-18 14:02:19] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:25] Raw input length: 0
+[2025-12-18 14:02:25] Request method: POST
+[2025-12-18 14:02:25] Content type: multipart/form-data; boundary=----WebKitFormBoundarybyB4EMWNkJsw9Ag9
+[2025-12-18 14:02:25] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:25] POST data: {"chunkIndex":"8","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:25] FILES data count: 1
+[2025-12-18 14:02:25] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='8', totalChunks='25'
+[2025-12-18 14:02:25] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0008.tmp (10581352 bytes)
+[2025-12-18 14:02:25] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:31] Raw input length: 0
+[2025-12-18 14:02:31] Request method: POST
+[2025-12-18 14:02:31] Content type: multipart/form-data; boundary=----WebKitFormBoundaryuyb3ewVwVj7o7Jxa
+[2025-12-18 14:02:31] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:31] POST data: {"chunkIndex":"9","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:31] FILES data count: 1
+[2025-12-18 14:02:31] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='9', totalChunks='25'
+[2025-12-18 14:02:31] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0009.tmp (10581352 bytes)
+[2025-12-18 14:02:31] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:38] Raw input length: 0
+[2025-12-18 14:02:38] Request method: POST
+[2025-12-18 14:02:38] Content type: multipart/form-data; boundary=----WebKitFormBoundaryVZKPiR5BT1F7tcmD
+[2025-12-18 14:02:38] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:38] POST data: {"chunkIndex":"10","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:38] FILES data count: 1
+[2025-12-18 14:02:38] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='10', totalChunks='25'
+[2025-12-18 14:02:38] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0010.tmp (10581352 bytes)
+[2025-12-18 14:02:38] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:45] Raw input length: 0
+[2025-12-18 14:02:45] Request method: POST
+[2025-12-18 14:02:45] Content type: multipart/form-data; boundary=----WebKitFormBoundaryzSATboyfKQRyq8gz
+[2025-12-18 14:02:45] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:45] POST data: {"chunkIndex":"11","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:45] FILES data count: 1
+[2025-12-18 14:02:45] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='11', totalChunks='25'
+[2025-12-18 14:02:45] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0011.tmp (10581352 bytes)
+[2025-12-18 14:02:45] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:51] Raw input length: 0
+[2025-12-18 14:02:51] Request method: POST
+[2025-12-18 14:02:51] Content type: multipart/form-data; boundary=----WebKitFormBoundary9njs59N7VK8fVpSb
+[2025-12-18 14:02:51] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:51] POST data: {"chunkIndex":"12","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:51] FILES data count: 1
+[2025-12-18 14:02:51] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='12', totalChunks='25'
+[2025-12-18 14:02:51] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0012.tmp (10581352 bytes)
+[2025-12-18 14:02:51] === CHUNK UPLOAD END ===
+[2025-12-18 14:02:58] Raw input length: 0
+[2025-12-18 14:02:58] Request method: POST
+[2025-12-18 14:02:58] Content type: multipart/form-data; boundary=----WebKitFormBoundaryX6wcFAP9g2HZrkVB
+[2025-12-18 14:02:58] === CHUNK UPLOAD START ===
+[2025-12-18 14:02:58] POST data: {"chunkIndex":"13","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:02:58] FILES data count: 1
+[2025-12-18 14:02:58] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='13', totalChunks='25'
+[2025-12-18 14:02:58] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0013.tmp (10581352 bytes)
+[2025-12-18 14:02:58] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:04] Raw input length: 0
+[2025-12-18 14:03:04] Request method: POST
+[2025-12-18 14:03:04] Content type: multipart/form-data; boundary=----WebKitFormBoundaryenu6YqNa48Ji495D
+[2025-12-18 14:03:04] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:04] POST data: {"chunkIndex":"14","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:04] FILES data count: 1
+[2025-12-18 14:03:04] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='14', totalChunks='25'
+[2025-12-18 14:03:04] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0014.tmp (10581352 bytes)
+[2025-12-18 14:03:04] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:12] Raw input length: 0
+[2025-12-18 14:03:12] Request method: POST
+[2025-12-18 14:03:12] Content type: multipart/form-data; boundary=----WebKitFormBoundaryvYDwmsYftHl8wJ25
+[2025-12-18 14:03:12] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:12] POST data: {"chunkIndex":"15","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:12] FILES data count: 1
+[2025-12-18 14:03:12] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='15', totalChunks='25'
+[2025-12-18 14:03:12] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0015.tmp (10581352 bytes)
+[2025-12-18 14:03:12] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:19] Raw input length: 0
+[2025-12-18 14:03:19] Request method: POST
+[2025-12-18 14:03:19] Content type: multipart/form-data; boundary=----WebKitFormBoundarytCabMY8HtX5Wu7AQ
+[2025-12-18 14:03:19] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:19] POST data: {"chunkIndex":"16","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:19] FILES data count: 1
+[2025-12-18 14:03:19] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='16', totalChunks='25'
+[2025-12-18 14:03:19] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0016.tmp (10581352 bytes)
+[2025-12-18 14:03:19] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:26] Raw input length: 0
+[2025-12-18 14:03:26] Request method: POST
+[2025-12-18 14:03:26] Content type: multipart/form-data; boundary=----WebKitFormBoundaryDwGPrzeMw3AW6bAY
+[2025-12-18 14:03:26] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:26] POST data: {"chunkIndex":"17","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:26] FILES data count: 1
+[2025-12-18 14:03:26] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='17', totalChunks='25'
+[2025-12-18 14:03:26] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0017.tmp (10581352 bytes)
+[2025-12-18 14:03:26] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:33] Raw input length: 0
+[2025-12-18 14:03:33] Request method: POST
+[2025-12-18 14:03:33] Content type: multipart/form-data; boundary=----WebKitFormBoundaryMlZKPYJuXIt5CWIf
+[2025-12-18 14:03:33] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:33] POST data: {"chunkIndex":"18","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:33] FILES data count: 1
+[2025-12-18 14:03:33] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='18', totalChunks='25'
+[2025-12-18 14:03:33] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0018.tmp (10581352 bytes)
+[2025-12-18 14:03:33] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:39] Raw input length: 0
+[2025-12-18 14:03:39] Request method: POST
+[2025-12-18 14:03:39] Content type: multipart/form-data; boundary=----WebKitFormBoundaryvMxNl0D5rcXX5V5T
+[2025-12-18 14:03:39] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:39] POST data: {"chunkIndex":"19","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:39] FILES data count: 1
+[2025-12-18 14:03:39] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='19', totalChunks='25'
+[2025-12-18 14:03:39] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0019.tmp (10581352 bytes)
+[2025-12-18 14:03:39] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:45] Raw input length: 0
+[2025-12-18 14:03:45] Request method: POST
+[2025-12-18 14:03:45] Content type: multipart/form-data; boundary=----WebKitFormBoundaryF7rJcaxUMdo92Oeu
+[2025-12-18 14:03:45] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:45] POST data: {"chunkIndex":"20","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:45] FILES data count: 1
+[2025-12-18 14:03:45] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='20', totalChunks='25'
+[2025-12-18 14:03:45] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0020.tmp (10581352 bytes)
+[2025-12-18 14:03:45] === CHUNK UPLOAD END ===
+[2025-12-18 14:03:57] Raw input length: 0
+[2025-12-18 14:03:57] Request method: POST
+[2025-12-18 14:03:57] Content type: multipart/form-data; boundary=----WebKitFormBoundaryQsJUsB3STdPzqkg7
+[2025-12-18 14:03:57] === CHUNK UPLOAD START ===
+[2025-12-18 14:03:57] POST data: {"chunkIndex":"21","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:03:57] FILES data count: 1
+[2025-12-18 14:03:57] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='21', totalChunks='25'
+[2025-12-18 14:03:57] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0021.tmp (10581352 bytes)
+[2025-12-18 14:03:57] === CHUNK UPLOAD END ===
+[2025-12-18 14:04:04] Raw input length: 0
+[2025-12-18 14:04:04] Request method: POST
+[2025-12-18 14:04:04] Content type: multipart/form-data; boundary=----WebKitFormBoundary0ngLCCZi8X9buqz4
+[2025-12-18 14:04:04] === CHUNK UPLOAD START ===
+[2025-12-18 14:04:04] POST data: {"chunkIndex":"22","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:04:04] FILES data count: 1
+[2025-12-18 14:04:04] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='22', totalChunks='25'
+[2025-12-18 14:04:04] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0022.tmp (10581352 bytes)
+[2025-12-18 14:04:04] === CHUNK UPLOAD END ===
+[2025-12-18 14:04:12] Raw input length: 0
+[2025-12-18 14:04:12] Request method: POST
+[2025-12-18 14:04:12] Content type: multipart/form-data; boundary=----WebKitFormBoundary8JfvCtNNCG9h9QUI
+[2025-12-18 14:04:12] === CHUNK UPLOAD START ===
+[2025-12-18 14:04:12] POST data: {"chunkIndex":"23","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:04:12] FILES data count: 1
+[2025-12-18 14:04:12] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='23', totalChunks='25'
+[2025-12-18 14:04:12] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0023.tmp (10581352 bytes)
+[2025-12-18 14:04:12] === CHUNK UPLOAD END ===
+[2025-12-18 14:04:18] Raw input length: 0
+[2025-12-18 14:04:18] Request method: POST
+[2025-12-18 14:04:18] Content type: multipart/form-data; boundary=----WebKitFormBoundaryo5BPni1p2YPBU0Xb
+[2025-12-18 14:04:18] === CHUNK UPLOAD START ===
+[2025-12-18 14:04:18] POST data: {"chunkIndex":"24","totalChunks":"25","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:04:18] FILES data count: 1
+[2025-12-18 14:04:18] Received: uploadId='upload_1766066483916_59h9dbfxxvq', chunkIndex='24', totalChunks='25'
+[2025-12-18 14:04:18] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766066483916_59h9dbfxxvq/chunk_0024.tmp (10581343 bytes)
+[2025-12-18 14:04:18] === CHUNK UPLOAD END ===
+[2025-12-18 14:04:19] Raw input length: 155
+[2025-12-18 14:04:19] Request method: POST
+[2025-12-18 14:04:19] Content type: application/x-www-form-urlencoded; charset=UTF-8
+[2025-12-18 14:04:19] === FINALIZE START ===
+[2025-12-18 14:04:19] Finalize POST: {"action":"finalize","uploadId":"upload_1766066483916_59h9dbfxxvq","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:04:19] Chunk mismatch: Expected 25, found 0
+[2025-12-18 14:12:37] Raw input length: 0
+[2025-12-18 14:12:37] Request method: POST
+[2025-12-18 14:12:37] Content type: multipart/form-data; boundary=----WebKitFormBoundaryxSHgwLfyo2f5rjJp
+[2025-12-18 14:12:37] === CHUNK UPLOAD START ===
+[2025-12-18 14:12:37] POST data: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:12:37] FILES data count: 1
+[2025-12-18 14:12:37] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='0', totalChunks='25'
+[2025-12-18 14:12:37] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0000.tmp (10581352 bytes)
+[2025-12-18 14:12:37] === CHUNK UPLOAD END ===
+[2025-12-18 14:12:42] Raw input length: 0
+[2025-12-18 14:12:42] Request method: POST
+[2025-12-18 14:12:42] Content type: multipart/form-data; boundary=----WebKitFormBoundarywC0ASDnBckUoB9tG
+[2025-12-18 14:12:42] === CHUNK UPLOAD START ===
+[2025-12-18 14:12:42] POST data: {"chunkIndex":"1","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:12:42] FILES data count: 1
+[2025-12-18 14:12:42] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='1', totalChunks='25'
+[2025-12-18 14:12:42] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0001.tmp (10581352 bytes)
+[2025-12-18 14:12:42] === CHUNK UPLOAD END ===
+[2025-12-18 14:12:47] Raw input length: 0
+[2025-12-18 14:12:47] Request method: POST
+[2025-12-18 14:12:47] Content type: multipart/form-data; boundary=----WebKitFormBoundaryARMo2Aqh1k8xae2a
+[2025-12-18 14:12:47] === CHUNK UPLOAD START ===
+[2025-12-18 14:12:47] POST data: {"chunkIndex":"2","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:12:47] FILES data count: 1
+[2025-12-18 14:12:47] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='2', totalChunks='25'
+[2025-12-18 14:12:47] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0002.tmp (10581352 bytes)
+[2025-12-18 14:12:47] === CHUNK UPLOAD END ===
+[2025-12-18 14:12:51] Raw input length: 0
+[2025-12-18 14:12:51] Request method: POST
+[2025-12-18 14:12:51] Content type: multipart/form-data; boundary=----WebKitFormBoundaryCTW92zvYtAlkokYo
+[2025-12-18 14:12:51] === CHUNK UPLOAD START ===
+[2025-12-18 14:12:51] POST data: {"chunkIndex":"3","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:12:51] FILES data count: 1
+[2025-12-18 14:12:51] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='3', totalChunks='25'
+[2025-12-18 14:12:51] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0003.tmp (10581352 bytes)
+[2025-12-18 14:12:51] === CHUNK UPLOAD END ===
+[2025-12-18 14:12:56] Raw input length: 0
+[2025-12-18 14:12:56] Request method: POST
+[2025-12-18 14:12:56] Content type: multipart/form-data; boundary=----WebKitFormBoundary3BkCCLcmqOBAVp8D
+[2025-12-18 14:12:56] === CHUNK UPLOAD START ===
+[2025-12-18 14:12:56] POST data: {"chunkIndex":"4","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:12:56] FILES data count: 1
+[2025-12-18 14:12:56] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='4', totalChunks='25'
+[2025-12-18 14:12:56] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0004.tmp (10581352 bytes)
+[2025-12-18 14:12:56] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:00] Raw input length: 0
+[2025-12-18 14:13:00] Request method: POST
+[2025-12-18 14:13:00] Content type: multipart/form-data; boundary=----WebKitFormBoundaryf2zkG52Q102Ee101
+[2025-12-18 14:13:00] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:00] POST data: {"chunkIndex":"5","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:00] FILES data count: 1
+[2025-12-18 14:13:00] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='5', totalChunks='25'
+[2025-12-18 14:13:01] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0005.tmp (10581352 bytes)
+[2025-12-18 14:13:01] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:06] Raw input length: 0
+[2025-12-18 14:13:06] Request method: POST
+[2025-12-18 14:13:06] Content type: multipart/form-data; boundary=----WebKitFormBoundaryqk3EGSRJU65DRAkJ
+[2025-12-18 14:13:06] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:06] POST data: {"chunkIndex":"6","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:06] FILES data count: 1
+[2025-12-18 14:13:06] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='6', totalChunks='25'
+[2025-12-18 14:13:06] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0006.tmp (10581352 bytes)
+[2025-12-18 14:13:06] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:10] Raw input length: 0
+[2025-12-18 14:13:10] Request method: POST
+[2025-12-18 14:13:10] Content type: multipart/form-data; boundary=----WebKitFormBoundaryheRuozbgYqVrvew9
+[2025-12-18 14:13:10] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:10] POST data: {"chunkIndex":"7","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:10] FILES data count: 1
+[2025-12-18 14:13:10] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='7', totalChunks='25'
+[2025-12-18 14:13:10] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0007.tmp (10581352 bytes)
+[2025-12-18 14:13:10] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:16] Raw input length: 0
+[2025-12-18 14:13:16] Request method: POST
+[2025-12-18 14:13:16] Content type: multipart/form-data; boundary=----WebKitFormBoundarybp9wgnxVBTHDhzAX
+[2025-12-18 14:13:16] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:16] POST data: {"chunkIndex":"8","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:16] FILES data count: 1
+[2025-12-18 14:13:16] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='8', totalChunks='25'
+[2025-12-18 14:13:16] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0008.tmp (10581352 bytes)
+[2025-12-18 14:13:16] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:20] Raw input length: 0
+[2025-12-18 14:13:20] Request method: POST
+[2025-12-18 14:13:20] Content type: multipart/form-data; boundary=----WebKitFormBoundaryDWRUQLdrmjSsxt4B
+[2025-12-18 14:13:20] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:20] POST data: {"chunkIndex":"9","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:20] FILES data count: 1
+[2025-12-18 14:13:20] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='9', totalChunks='25'
+[2025-12-18 14:13:20] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0009.tmp (10581352 bytes)
+[2025-12-18 14:13:20] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:25] Raw input length: 0
+[2025-12-18 14:13:25] Request method: POST
+[2025-12-18 14:13:25] Content type: multipart/form-data; boundary=----WebKitFormBoundaryTSmRDDqAq4tzWUi2
+[2025-12-18 14:13:25] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:25] POST data: {"chunkIndex":"10","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:25] FILES data count: 1
+[2025-12-18 14:13:25] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='10', totalChunks='25'
+[2025-12-18 14:13:25] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0010.tmp (10581352 bytes)
+[2025-12-18 14:13:25] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:30] Raw input length: 0
+[2025-12-18 14:13:30] Request method: POST
+[2025-12-18 14:13:30] Content type: multipart/form-data; boundary=----WebKitFormBoundarymepJgoynP4OPXMoK
+[2025-12-18 14:13:30] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:30] POST data: {"chunkIndex":"11","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:30] FILES data count: 1
+[2025-12-18 14:13:30] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='11', totalChunks='25'
+[2025-12-18 14:13:30] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0011.tmp (10581352 bytes)
+[2025-12-18 14:13:30] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:36] Raw input length: 0
+[2025-12-18 14:13:36] Request method: POST
+[2025-12-18 14:13:36] Content type: multipart/form-data; boundary=----WebKitFormBoundaryoIG49oCyOlknjw3a
+[2025-12-18 14:13:36] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:36] POST data: {"chunkIndex":"12","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:36] FILES data count: 1
+[2025-12-18 14:13:36] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='12', totalChunks='25'
+[2025-12-18 14:13:36] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0012.tmp (10581352 bytes)
+[2025-12-18 14:13:36] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:48] Raw input length: 0
+[2025-12-18 14:13:48] Request method: POST
+[2025-12-18 14:13:48] Content type: multipart/form-data; boundary=----WebKitFormBoundaryt37i42VtZXkauBpQ
+[2025-12-18 14:13:48] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:48] POST data: {"chunkIndex":"13","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:48] FILES data count: 1
+[2025-12-18 14:13:48] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='13', totalChunks='25'
+[2025-12-18 14:13:48] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0013.tmp (10581352 bytes)
+[2025-12-18 14:13:48] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:54] Raw input length: 0
+[2025-12-18 14:13:54] Request method: POST
+[2025-12-18 14:13:54] Content type: multipart/form-data; boundary=----WebKitFormBoundary56o5IAPBjAQ3uKC9
+[2025-12-18 14:13:54] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:54] POST data: {"chunkIndex":"14","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:54] FILES data count: 1
+[2025-12-18 14:13:54] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='14', totalChunks='25'
+[2025-12-18 14:13:54] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0014.tmp (10581352 bytes)
+[2025-12-18 14:13:54] === CHUNK UPLOAD END ===
+[2025-12-18 14:13:59] Raw input length: 0
+[2025-12-18 14:13:59] Request method: POST
+[2025-12-18 14:13:59] Content type: multipart/form-data; boundary=----WebKitFormBoundaryRkLmcKKAEhWgWpl4
+[2025-12-18 14:13:59] === CHUNK UPLOAD START ===
+[2025-12-18 14:13:59] POST data: {"chunkIndex":"15","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:13:59] FILES data count: 1
+[2025-12-18 14:13:59] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='15', totalChunks='25'
+[2025-12-18 14:13:59] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0015.tmp (10581352 bytes)
+[2025-12-18 14:13:59] === CHUNK UPLOAD END ===
+[2025-12-18 14:14:04] Raw input length: 0
+[2025-12-18 14:14:04] Request method: POST
+[2025-12-18 14:14:04] Content type: multipart/form-data; boundary=----WebKitFormBoundaryAXTDQozjUc5ik2pW
+[2025-12-18 14:14:04] === CHUNK UPLOAD START ===
+[2025-12-18 14:14:04] POST data: {"chunkIndex":"16","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:14:04] FILES data count: 1
+[2025-12-18 14:14:04] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='16', totalChunks='25'
+[2025-12-18 14:14:04] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0016.tmp (10581352 bytes)
+[2025-12-18 14:14:04] === CHUNK UPLOAD END ===
+[2025-12-18 14:14:17] Raw input length: 0
+[2025-12-18 14:14:17] Request method: POST
+[2025-12-18 14:14:17] Content type: multipart/form-data; boundary=----WebKitFormBoundarygt9nswLghEBoZLrU
+[2025-12-18 14:14:17] === CHUNK UPLOAD START ===
+[2025-12-18 14:14:17] POST data: {"chunkIndex":"17","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:14:17] FILES data count: 1
+[2025-12-18 14:14:17] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='17', totalChunks='25'
+[2025-12-18 14:14:17] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0017.tmp (10581352 bytes)
+[2025-12-18 14:14:17] === CHUNK UPLOAD END ===
+[2025-12-18 14:14:31] Raw input length: 0
+[2025-12-18 14:14:31] Request method: POST
+[2025-12-18 14:14:31] Content type: multipart/form-data; boundary=----WebKitFormBoundarygYGY0JbpBkh1P63L
+[2025-12-18 14:14:31] === CHUNK UPLOAD START ===
+[2025-12-18 14:14:31] POST data: {"chunkIndex":"18","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:14:31] FILES data count: 1
+[2025-12-18 14:14:31] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='18', totalChunks='25'
+[2025-12-18 14:14:31] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0018.tmp (10581352 bytes)
+[2025-12-18 14:14:31] === CHUNK UPLOAD END ===
+[2025-12-18 14:14:42] Raw input length: 0
+[2025-12-18 14:14:42] Request method: POST
+[2025-12-18 14:14:42] Content type: multipart/form-data; boundary=----WebKitFormBoundaryEBL0o86CHzF7YV4Y
+[2025-12-18 14:14:42] === CHUNK UPLOAD START ===
+[2025-12-18 14:14:42] POST data: {"chunkIndex":"19","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:14:42] FILES data count: 1
+[2025-12-18 14:14:42] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='19', totalChunks='25'
+[2025-12-18 14:14:42] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0019.tmp (10581352 bytes)
+[2025-12-18 14:14:42] === CHUNK UPLOAD END ===
+[2025-12-18 14:14:55] Raw input length: 0
+[2025-12-18 14:14:55] Request method: POST
+[2025-12-18 14:14:55] Content type: multipart/form-data; boundary=----WebKitFormBoundaryp4eyWjpsekqkmCQA
+[2025-12-18 14:14:55] === CHUNK UPLOAD START ===
+[2025-12-18 14:14:55] POST data: {"chunkIndex":"20","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:14:55] FILES data count: 1
+[2025-12-18 14:14:55] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='20', totalChunks='25'
+[2025-12-18 14:14:55] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0020.tmp (10581352 bytes)
+[2025-12-18 14:14:55] === CHUNK UPLOAD END ===
+[2025-12-18 14:15:07] Raw input length: 0
+[2025-12-18 14:15:07] Request method: POST
+[2025-12-18 14:15:07] Content type: multipart/form-data; boundary=----WebKitFormBoundary7DDuaCBSVikexig4
+[2025-12-18 14:15:07] === CHUNK UPLOAD START ===
+[2025-12-18 14:15:07] POST data: {"chunkIndex":"21","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:15:07] FILES data count: 1
+[2025-12-18 14:15:07] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='21', totalChunks='25'
+[2025-12-18 14:15:07] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0021.tmp (10581352 bytes)
+[2025-12-18 14:15:07] === CHUNK UPLOAD END ===
+[2025-12-18 14:15:20] Raw input length: 0
+[2025-12-18 14:15:20] Request method: POST
+[2025-12-18 14:15:20] Content type: multipart/form-data; boundary=----WebKitFormBoundaryP94mYfrh2YRyn11c
+[2025-12-18 14:15:20] === CHUNK UPLOAD START ===
+[2025-12-18 14:15:20] POST data: {"chunkIndex":"22","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:15:20] FILES data count: 1
+[2025-12-18 14:15:20] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='22', totalChunks='25'
+[2025-12-18 14:15:20] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0022.tmp (10581352 bytes)
+[2025-12-18 14:15:20] === CHUNK UPLOAD END ===
+[2025-12-18 14:15:30] Raw input length: 0
+[2025-12-18 14:15:30] Request method: POST
+[2025-12-18 14:15:30] Content type: multipart/form-data; boundary=----WebKitFormBoundaryEYTIQd3lq8TAv1Cy
+[2025-12-18 14:15:30] === CHUNK UPLOAD START ===
+[2025-12-18 14:15:30] POST data: {"chunkIndex":"23","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:15:30] FILES data count: 1
+[2025-12-18 14:15:30] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='23', totalChunks='25'
+[2025-12-18 14:15:30] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0023.tmp (10581352 bytes)
+[2025-12-18 14:15:30] === CHUNK UPLOAD END ===
+[2025-12-18 14:15:34] Raw input length: 0
+[2025-12-18 14:15:34] Request method: POST
+[2025-12-18 14:15:34] Content type: multipart/form-data; boundary=----WebKitFormBoundaryhBJKTUakTt6Oxvs0
+[2025-12-18 14:15:34] === CHUNK UPLOAD START ===
+[2025-12-18 14:15:34] POST data: {"chunkIndex":"24","totalChunks":"25","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:15:34] FILES data count: 1
+[2025-12-18 14:15:34] Received: uploadId='upload_1766067151879_sr7v1vj81ss', chunkIndex='24', totalChunks='25'
+[2025-12-18 14:15:34] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067151879_sr7v1vj81ss/chunk_0024.tmp (10581343 bytes)
+[2025-12-18 14:15:34] === CHUNK UPLOAD END ===
+[2025-12-18 14:15:34] Raw input length: 155
+[2025-12-18 14:15:34] Request method: POST
+[2025-12-18 14:15:34] Content type: application/x-www-form-urlencoded; charset=UTF-8
+[2025-12-18 14:15:34] === FINALIZE START ===
+[2025-12-18 14:15:34] Finalize POST: {"action":"finalize","uploadId":"upload_1766067151879_sr7v1vj81ss","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:15:34] Looking for chunks in: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766067151879_sr7v1vj81ss/
+[2025-12-18 14:15:34] ERROR: Upload directory doesn't exist: /home4/uchibada/public_html/payslip/uploads/chunks/upload_1766067151879_sr7v1vj81ss/
+[2025-12-18 14:17:43] Raw input length: 0
+[2025-12-18 14:17:43] Request method: POST
+[2025-12-18 14:17:43] Content type: multipart/form-data; boundary=----WebKitFormBoundaryTG8fI2TEz4Cypadi
+[2025-12-18 14:17:43] === CHUNK UPLOAD START ===
+[2025-12-18 14:17:43] POST data: {"chunkIndex":"0","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:17:43] FILES data count: 1
+[2025-12-18 14:17:43] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='0', totalChunks='25'
+[2025-12-18 14:17:43] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0000.tmp (10581352 bytes)
+[2025-12-18 14:17:43] === CHUNK UPLOAD END ===
+[2025-12-18 14:17:46] Raw input length: 0
+[2025-12-18 14:17:46] Request method: POST
+[2025-12-18 14:17:46] Content type: multipart/form-data; boundary=----WebKitFormBoundaryXzCyddFlBPhsCFnv
+[2025-12-18 14:17:46] === CHUNK UPLOAD START ===
+[2025-12-18 14:17:46] POST data: {"chunkIndex":"1","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:17:46] FILES data count: 1
+[2025-12-18 14:17:46] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='1', totalChunks='25'
+[2025-12-18 14:17:46] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0001.tmp (10581352 bytes)
+[2025-12-18 14:17:46] === CHUNK UPLOAD END ===
+[2025-12-18 14:17:50] Raw input length: 0
+[2025-12-18 14:17:50] Request method: POST
+[2025-12-18 14:17:50] Content type: multipart/form-data; boundary=----WebKitFormBoundaryQwUXrrZjoui4ZBCe
+[2025-12-18 14:17:50] === CHUNK UPLOAD START ===
+[2025-12-18 14:17:50] POST data: {"chunkIndex":"2","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:17:50] FILES data count: 1
+[2025-12-18 14:17:50] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='2', totalChunks='25'
+[2025-12-18 14:17:50] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0002.tmp (10581352 bytes)
+[2025-12-18 14:17:50] === CHUNK UPLOAD END ===
+[2025-12-18 14:17:54] Raw input length: 0
+[2025-12-18 14:17:54] Request method: POST
+[2025-12-18 14:17:54] Content type: multipart/form-data; boundary=----WebKitFormBoundaryqm61chCV75sa4M8H
+[2025-12-18 14:17:54] === CHUNK UPLOAD START ===
+[2025-12-18 14:17:54] POST data: {"chunkIndex":"3","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:17:54] FILES data count: 1
+[2025-12-18 14:17:54] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='3', totalChunks='25'
+[2025-12-18 14:17:55] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0003.tmp (10581352 bytes)
+[2025-12-18 14:17:55] === CHUNK UPLOAD END ===
+[2025-12-18 14:18:02] Raw input length: 0
+[2025-12-18 14:18:02] Request method: POST
+[2025-12-18 14:18:02] Content type: multipart/form-data; boundary=----WebKitFormBoundaryACl44m7tIAtsexcL
+[2025-12-18 14:18:02] === CHUNK UPLOAD START ===
+[2025-12-18 14:18:02] POST data: {"chunkIndex":"4","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:18:02] FILES data count: 1
+[2025-12-18 14:18:02] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='4', totalChunks='25'
+[2025-12-18 14:18:02] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0004.tmp (10581352 bytes)
+[2025-12-18 14:18:02] === CHUNK UPLOAD END ===
+[2025-12-18 14:18:07] Raw input length: 0
+[2025-12-18 14:18:07] Request method: POST
+[2025-12-18 14:18:07] Content type: multipart/form-data; boundary=----WebKitFormBoundaryly3Bca82eHLgNHWf
+[2025-12-18 14:18:07] === CHUNK UPLOAD START ===
+[2025-12-18 14:18:07] POST data: {"chunkIndex":"5","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:18:07] FILES data count: 1
+[2025-12-18 14:18:07] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='5', totalChunks='25'
+[2025-12-18 14:18:07] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0005.tmp (10581352 bytes)
+[2025-12-18 14:18:07] === CHUNK UPLOAD END ===
+[2025-12-18 14:18:25] Raw input length: 0
+[2025-12-18 14:18:25] Request method: POST
+[2025-12-18 14:18:25] Content type: multipart/form-data; boundary=----WebKitFormBoundaryGWfknzffkQmB8axD
+[2025-12-18 14:18:25] === CHUNK UPLOAD START ===
+[2025-12-18 14:18:25] POST data: {"chunkIndex":"6","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:18:25] FILES data count: 1
+[2025-12-18 14:18:25] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='6', totalChunks='25'
+[2025-12-18 14:18:25] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0006.tmp (10581352 bytes)
+[2025-12-18 14:18:25] === CHUNK UPLOAD END ===
+[2025-12-18 14:18:37] Raw input length: 0
+[2025-12-18 14:18:37] Request method: POST
+[2025-12-18 14:18:37] Content type: multipart/form-data; boundary=----WebKitFormBoundaryXNThzd7DKz4FMQ5V
+[2025-12-18 14:18:37] === CHUNK UPLOAD START ===
+[2025-12-18 14:18:37] POST data: {"chunkIndex":"7","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:18:37] FILES data count: 1
+[2025-12-18 14:18:37] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='7', totalChunks='25'
+[2025-12-18 14:18:37] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0007.tmp (10581352 bytes)
+[2025-12-18 14:18:37] === CHUNK UPLOAD END ===
+[2025-12-18 14:18:49] Raw input length: 0
+[2025-12-18 14:18:49] Request method: POST
+[2025-12-18 14:18:49] Content type: multipart/form-data; boundary=----WebKitFormBoundaryBJl0ycSBJtEDPAOc
+[2025-12-18 14:18:49] === CHUNK UPLOAD START ===
+[2025-12-18 14:18:49] POST data: {"chunkIndex":"8","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:18:49] FILES data count: 1
+[2025-12-18 14:18:49] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='8', totalChunks='25'
+[2025-12-18 14:18:49] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0008.tmp (10581352 bytes)
+[2025-12-18 14:18:49] === CHUNK UPLOAD END ===
+[2025-12-18 14:19:00] Raw input length: 0
+[2025-12-18 14:19:00] Request method: POST
+[2025-12-18 14:19:00] Content type: multipart/form-data; boundary=----WebKitFormBoundary8D4NAAfTmt0KOEyS
+[2025-12-18 14:19:00] === CHUNK UPLOAD START ===
+[2025-12-18 14:19:00] POST data: {"chunkIndex":"9","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:19:00] FILES data count: 1
+[2025-12-18 14:19:00] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='9', totalChunks='25'
+[2025-12-18 14:19:00] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0009.tmp (10581352 bytes)
+[2025-12-18 14:19:00] === CHUNK UPLOAD END ===
+[2025-12-18 14:19:12] Raw input length: 0
+[2025-12-18 14:19:12] Request method: POST
+[2025-12-18 14:19:12] Content type: multipart/form-data; boundary=----WebKitFormBoundarylx1MO3SirAw49tSZ
+[2025-12-18 14:19:12] === CHUNK UPLOAD START ===
+[2025-12-18 14:19:12] POST data: {"chunkIndex":"10","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:19:12] FILES data count: 1
+[2025-12-18 14:19:12] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='10', totalChunks='25'
+[2025-12-18 14:19:12] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0010.tmp (10581352 bytes)
+[2025-12-18 14:19:12] === CHUNK UPLOAD END ===
+[2025-12-18 14:19:23] Raw input length: 0
+[2025-12-18 14:19:23] Request method: POST
+[2025-12-18 14:19:23] Content type: multipart/form-data; boundary=----WebKitFormBoundaryDueU7Rlqs4wyNy5a
+[2025-12-18 14:19:23] === CHUNK UPLOAD START ===
+[2025-12-18 14:19:23] POST data: {"chunkIndex":"11","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:19:23] FILES data count: 1
+[2025-12-18 14:19:23] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='11', totalChunks='25'
+[2025-12-18 14:19:23] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0011.tmp (10581352 bytes)
+[2025-12-18 14:19:23] === CHUNK UPLOAD END ===
+[2025-12-18 14:19:34] Raw input length: 0
+[2025-12-18 14:19:34] Request method: POST
+[2025-12-18 14:19:34] Content type: multipart/form-data; boundary=----WebKitFormBoundaryACRGURT76pGW6nLT
+[2025-12-18 14:19:34] === CHUNK UPLOAD START ===
+[2025-12-18 14:19:34] POST data: {"chunkIndex":"12","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:19:34] FILES data count: 1
+[2025-12-18 14:19:34] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='12', totalChunks='25'
+[2025-12-18 14:19:35] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0012.tmp (10581352 bytes)
+[2025-12-18 14:19:35] === CHUNK UPLOAD END ===
+[2025-12-18 14:19:48] Raw input length: 0
+[2025-12-18 14:19:48] Request method: POST
+[2025-12-18 14:19:48] Content type: multipart/form-data; boundary=----WebKitFormBoundaryfA59oSiyZQoBn51u
+[2025-12-18 14:19:48] === CHUNK UPLOAD START ===
+[2025-12-18 14:19:48] POST data: {"chunkIndex":"13","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:19:48] FILES data count: 1
+[2025-12-18 14:19:48] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='13', totalChunks='25'
+[2025-12-18 14:19:48] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0013.tmp (10581352 bytes)
+[2025-12-18 14:19:48] === CHUNK UPLOAD END ===
+[2025-12-18 14:19:59] Raw input length: 0
+[2025-12-18 14:19:59] Request method: POST
+[2025-12-18 14:19:59] Content type: multipart/form-data; boundary=----WebKitFormBoundaryHeVrlZvdvfC0PJNf
+[2025-12-18 14:19:59] === CHUNK UPLOAD START ===
+[2025-12-18 14:19:59] POST data: {"chunkIndex":"14","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:19:59] FILES data count: 1
+[2025-12-18 14:19:59] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='14', totalChunks='25'
+[2025-12-18 14:19:59] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0014.tmp (10581352 bytes)
+[2025-12-18 14:19:59] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:08] Raw input length: 0
+[2025-12-18 14:20:08] Request method: POST
+[2025-12-18 14:20:08] Content type: multipart/form-data; boundary=----WebKitFormBoundarysZIe0ep9Z4sVzO0A
+[2025-12-18 14:20:08] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:08] POST data: {"chunkIndex":"15","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:08] FILES data count: 1
+[2025-12-18 14:20:08] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='15', totalChunks='25'
+[2025-12-18 14:20:08] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0015.tmp (10581352 bytes)
+[2025-12-18 14:20:08] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:12] Raw input length: 0
+[2025-12-18 14:20:12] Request method: POST
+[2025-12-18 14:20:12] Content type: multipart/form-data; boundary=----WebKitFormBoundary8MTG3DY4q9kEAqwz
+[2025-12-18 14:20:12] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:12] POST data: {"chunkIndex":"16","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:12] FILES data count: 1
+[2025-12-18 14:20:12] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='16', totalChunks='25'
+[2025-12-18 14:20:12] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0016.tmp (10581352 bytes)
+[2025-12-18 14:20:12] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:16] Raw input length: 0
+[2025-12-18 14:20:16] Request method: POST
+[2025-12-18 14:20:16] Content type: multipart/form-data; boundary=----WebKitFormBoundary0AMGwvjdjTSGW7QA
+[2025-12-18 14:20:16] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:16] POST data: {"chunkIndex":"17","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:16] FILES data count: 1
+[2025-12-18 14:20:16] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='17', totalChunks='25'
+[2025-12-18 14:20:16] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0017.tmp (10581352 bytes)
+[2025-12-18 14:20:16] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:20] Raw input length: 0
+[2025-12-18 14:20:20] Request method: POST
+[2025-12-18 14:20:20] Content type: multipart/form-data; boundary=----WebKitFormBoundary8CBbbSv6nqWHJ7EZ
+[2025-12-18 14:20:20] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:20] POST data: {"chunkIndex":"18","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:20] FILES data count: 1
+[2025-12-18 14:20:20] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='18', totalChunks='25'
+[2025-12-18 14:20:20] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0018.tmp (10581352 bytes)
+[2025-12-18 14:20:20] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:24] Raw input length: 0
+[2025-12-18 14:20:24] Request method: POST
+[2025-12-18 14:20:24] Content type: multipart/form-data; boundary=----WebKitFormBoundaryEJTABvLvTKtAN2gl
+[2025-12-18 14:20:24] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:24] POST data: {"chunkIndex":"19","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:24] FILES data count: 1
+[2025-12-18 14:20:24] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='19', totalChunks='25'
+[2025-12-18 14:20:24] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0019.tmp (10581352 bytes)
+[2025-12-18 14:20:24] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:27] Raw input length: 0
+[2025-12-18 14:20:27] Request method: POST
+[2025-12-18 14:20:27] Content type: multipart/form-data; boundary=----WebKitFormBoundaryJS8rhXOhwNfvyRnB
+[2025-12-18 14:20:27] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:27] POST data: {"chunkIndex":"20","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:27] FILES data count: 1
+[2025-12-18 14:20:27] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='20', totalChunks='25'
+[2025-12-18 14:20:27] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0020.tmp (10581352 bytes)
+[2025-12-18 14:20:27] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:34] Raw input length: 0
+[2025-12-18 14:20:34] Request method: POST
+[2025-12-18 14:20:34] Content type: multipart/form-data; boundary=----WebKitFormBoundaryBEEwnu0H0d2tYB49
+[2025-12-18 14:20:34] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:34] POST data: {"chunkIndex":"21","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:34] FILES data count: 1
+[2025-12-18 14:20:34] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='21', totalChunks='25'
+[2025-12-18 14:20:34] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0021.tmp (10581352 bytes)
+[2025-12-18 14:20:34] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:39] Raw input length: 0
+[2025-12-18 14:20:39] Request method: POST
+[2025-12-18 14:20:39] Content type: multipart/form-data; boundary=----WebKitFormBoundaryuDrZrXtJtTTwA2tq
+[2025-12-18 14:20:39] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:39] POST data: {"chunkIndex":"22","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:39] FILES data count: 1
+[2025-12-18 14:20:39] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='22', totalChunks='25'
+[2025-12-18 14:20:39] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0022.tmp (10581352 bytes)
+[2025-12-18 14:20:39] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:44] Raw input length: 0
+[2025-12-18 14:20:44] Request method: POST
+[2025-12-18 14:20:44] Content type: multipart/form-data; boundary=----WebKitFormBoundaryM3KG1HStWR5TqHDU
+[2025-12-18 14:20:44] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:44] POST data: {"chunkIndex":"23","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:44] FILES data count: 1
+[2025-12-18 14:20:44] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='23', totalChunks='25'
+[2025-12-18 14:20:44] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0023.tmp (10581352 bytes)
+[2025-12-18 14:20:44] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:48] Raw input length: 0
+[2025-12-18 14:20:48] Request method: POST
+[2025-12-18 14:20:48] Content type: multipart/form-data; boundary=----WebKitFormBoundaryuu4BeEAANuYUsncU
+[2025-12-18 14:20:48] === CHUNK UPLOAD START ===
+[2025-12-18 14:20:48] POST data: {"chunkIndex":"24","totalChunks":"25","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","fileSize":"264533791","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:48] FILES data count: 1
+[2025-12-18 14:20:48] Received: uploadId='upload_1766067450683_adnflqzhan', chunkIndex='24', totalChunks='25'
+[2025-12-18 14:20:48] Chunk saved: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0024.tmp (10581343 bytes)
+[2025-12-18 14:20:48] === CHUNK UPLOAD END ===
+[2025-12-18 14:20:48] Raw input length: 154
+[2025-12-18 14:20:48] Request method: POST
+[2025-12-18 14:20:48] Content type: application/x-www-form-urlencoded; charset=UTF-8
+[2025-12-18 14:20:48] === FINALIZE START ===
+[2025-12-18 14:20:48] Finalize POST: {"action":"finalize","uploadId":"upload_1766067450683_adnflqzhan","originalName":"OCT PAYSLIP 2025.pdf","totalChunks":"25","year":"2025","month":"October","category":"1","subCategory":"7"}
+[2025-12-18 14:20:48] Looking for chunks in: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/
+[2025-12-18 14:20:48] Found 25 chunks (expected 25)
+[2025-12-18 14:20:48] Chunk files: Array
+(
+    [0] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0000.tmp
+    [1] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0001.tmp
+    [2] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0002.tmp
+    [3] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0003.tmp
+    [4] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0004.tmp
+    [5] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0005.tmp
+    [6] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0006.tmp
+    [7] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0007.tmp
+    [8] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0008.tmp
+    [9] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0009.tmp
+    [10] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0010.tmp
+    [11] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0011.tmp
+    [12] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0012.tmp
+    [13] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0013.tmp
+    [14] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0014.tmp
+    [15] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0015.tmp
+    [16] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0016.tmp
+    [17] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0017.tmp
+    [18] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0018.tmp
+    [19] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0019.tmp
+    [20] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0020.tmp
+    [21] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0021.tmp
+    [22] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0022.tmp
+    [23] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0023.tmp
+    [24] => /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0024.tmp
+)
+
+[2025-12-18 14:20:48] Combining chunks to: /home4/uchibada/public_html/payslip/admin/uploads/payslips/OCT PAYSLIP 2025_20251218_142048.pdf
+[2025-12-18 14:20:48] Processing chunk 0: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0000.tmp
+[2025-12-18 14:20:48] Chunk 0 size: 10581352 bytes, total so far: 10581352 bytes
+[2025-12-18 14:20:48] Processing chunk 1: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0001.tmp
+[2025-12-18 14:20:48] Chunk 1 size: 10581352 bytes, total so far: 21162704 bytes
+[2025-12-18 14:20:48] Processing chunk 2: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0002.tmp
+[2025-12-18 14:20:48] Chunk 2 size: 10581352 bytes, total so far: 31744056 bytes
+[2025-12-18 14:20:48] Processing chunk 3: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0003.tmp
+[2025-12-18 14:20:48] Chunk 3 size: 10581352 bytes, total so far: 42325408 bytes
+[2025-12-18 14:20:48] Processing chunk 4: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0004.tmp
+[2025-12-18 14:20:48] Chunk 4 size: 10581352 bytes, total so far: 52906760 bytes
+[2025-12-18 14:20:48] Processing chunk 5: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0005.tmp
+[2025-12-18 14:20:48] Chunk 5 size: 10581352 bytes, total so far: 63488112 bytes
+[2025-12-18 14:20:48] Processing chunk 6: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0006.tmp
+[2025-12-18 14:20:48] Chunk 6 size: 10581352 bytes, total so far: 74069464 bytes
+[2025-12-18 14:20:48] Processing chunk 7: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0007.tmp
+[2025-12-18 14:20:48] Chunk 7 size: 10581352 bytes, total so far: 84650816 bytes
+[2025-12-18 14:20:48] Processing chunk 8: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0008.tmp
+[2025-12-18 14:20:48] Chunk 8 size: 10581352 bytes, total so far: 95232168 bytes
+[2025-12-18 14:20:48] Processing chunk 9: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0009.tmp
+[2025-12-18 14:20:48] Chunk 9 size: 10581352 bytes, total so far: 105813520 bytes
+[2025-12-18 14:20:48] Processing chunk 10: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0010.tmp
+[2025-12-18 14:20:48] Chunk 10 size: 10581352 bytes, total so far: 116394872 bytes
+[2025-12-18 14:20:48] Processing chunk 11: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0011.tmp
+[2025-12-18 14:20:48] Chunk 11 size: 10581352 bytes, total so far: 126976224 bytes
+[2025-12-18 14:20:48] Processing chunk 12: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0012.tmp
+[2025-12-18 14:20:48] Chunk 12 size: 10581352 bytes, total so far: 137557576 bytes
+[2025-12-18 14:20:48] Processing chunk 13: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0013.tmp
+[2025-12-18 14:20:48] Chunk 13 size: 10581352 bytes, total so far: 148138928 bytes
+[2025-12-18 14:20:48] Processing chunk 14: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0014.tmp
+[2025-12-18 14:20:48] Chunk 14 size: 10581352 bytes, total so far: 158720280 bytes
+[2025-12-18 14:20:48] Processing chunk 15: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0015.tmp
+[2025-12-18 14:20:48] Chunk 15 size: 10581352 bytes, total so far: 169301632 bytes
+[2025-12-18 14:20:48] Processing chunk 16: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0016.tmp
+[2025-12-18 14:20:48] Chunk 16 size: 10581352 bytes, total so far: 179882984 bytes
+[2025-12-18 14:20:48] Processing chunk 17: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0017.tmp
+[2025-12-18 14:20:48] Chunk 17 size: 10581352 bytes, total so far: 190464336 bytes
+[2025-12-18 14:20:48] Processing chunk 18: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0018.tmp
+[2025-12-18 14:20:48] Chunk 18 size: 10581352 bytes, total so far: 201045688 bytes
+[2025-12-18 14:20:48] Processing chunk 19: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0019.tmp
+[2025-12-18 14:20:48] Chunk 19 size: 10581352 bytes, total so far: 211627040 bytes
+[2025-12-18 14:20:48] Processing chunk 20: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0020.tmp
+[2025-12-18 14:20:48] Chunk 20 size: 10581352 bytes, total so far: 222208392 bytes
+[2025-12-18 14:20:48] Processing chunk 21: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0021.tmp
+[2025-12-18 14:20:48] Chunk 21 size: 10581352 bytes, total so far: 232789744 bytes
+[2025-12-18 14:20:48] Processing chunk 22: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0022.tmp
+[2025-12-18 14:20:49] Chunk 22 size: 10581352 bytes, total so far: 243371096 bytes
+[2025-12-18 14:20:49] Processing chunk 23: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0023.tmp
+[2025-12-18 14:20:49] Chunk 23 size: 10581352 bytes, total so far: 253952448 bytes
+[2025-12-18 14:20:49] Processing chunk 24: /home4/uchibada/public_html/payslip/admin/uploads/chunks/upload_1766067450683_adnflqzhan/chunk_0024.tmp
+[2025-12-18 14:20:49] Chunk 24 size: 10581343 bytes, total so far: 264533791 bytes
+[2025-12-18 14:20:49] Final file created: /home4/uchibada/public_html/payslip/admin/uploads/payslips/OCT PAYSLIP 2025_20251218_142048.pdf (264533791 bytes)
