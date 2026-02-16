@@ -155085,3 +155085,18 @@
 [2026-02-14 17:21:50] [INFO] [127.0.0.1] [/staff/staff_dashboard.php] STEP: COMPLETE sendIndividualPayslip - SUCCESS | Context: {"identifier":"202050","email":"peterbifme@gmail.com","page":1475}
 [2026-02-14 17:21:50] [INFO] [127.0.0.1] [/staff/staff_dashboard.php] Temp file cleaned up | Context: {"file":"/tmp/payslip_202050_1771089706.pdf"}
 [2026-02-14 17:22:02] [INFO] [127.0.0.1] [/staff/staff_dashboard.php] Payslip class initialized | Context: {"php_version":"8.3.6","memory_limit":"128M"}
+[2026-02-14 19:46:42] [INFO] [105.119.37.238] [/staff/staff_dashboard.php] Payslip class initialized | Context: {"php_version":"8.3.11","memory_limit":"128M"}
+[2026-02-14 19:56:24] [INFO] [105.119.37.238] [/staff/staff_dashboard.php] Payslip class initialized | Context: {"php_version":"8.3.11","memory_limit":"128M"}
+[2026-02-16 03:37:55] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.11","memory_limit":"128M"}
+[2026-02-16 03:50:07] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"128M"}
+[2026-02-16 03:50:34] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"128M"}
+[2026-02-16 03:50:39] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"128M"}
+[2026-02-16 04:03:56] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:10:45] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:11:11] [INFO] [105.113.22.87] [/admin/payslip/manage_payslips.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:11:22] [INFO] [105.113.22.87] [/admin/payslip/manage_payslips.php?search=&limit=25&page=2] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:11:27] [INFO] [105.113.22.87] [/admin/payslip/manage_payslips.php?search=&limit=25&page=3] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:11:31] [INFO] [105.113.22.87] [/admin/payslip/manage_payslips.php?search=&limit=25&page=5] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:11:34] [INFO] [105.113.22.87] [/admin/payslip/manage_payslips.php?search=&limit=25&page=6] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:12:00] [INFO] [105.113.22.87] [/admin/payslip/manage_payslips.php?search=&limit=10] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
+[2026-02-16 04:12:19] [INFO] [105.113.22.87] [/admin/payslip/upload_payslip.php] Payslip class initialized | Context: {"php_version":"8.3.30","memory_limit":"12800M"}
